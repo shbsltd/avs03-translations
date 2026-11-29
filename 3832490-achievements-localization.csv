@@ -1,6 +1,6 @@
 ﻿api_name (required; must match an api_name from the definitions CSV),field (name or description),brazilian,english,finnish,french,german,hungarian,indonesian,italian,japanese,norwegian,polish,russian,schinese,spanish,tchinese,thai,turkish,ukrainian
 boss_beachball,name,,Spinning Beach Ball of Death File,,,,,,,,,,,死亡旋转沙滩球文件,,死亡旋轉海灘球檔案,,,
-boss_beachball,description,,Defeat Spinning Beach Ball of Death,,,,,,,,,,,击败“死亡旋转沙滩球”,,擊敗死亡旋轉海灘球,,,
+boss_beachball,description,,Defeat Spinning Beach Ball of Death,,,,,,,,,,,击败“死亡旋转沙滩球”,,擊敗 死亡旋轉海灘球,,,
 boss_recycle,name,,Recycle Bin File,,,,,,,,,,,回收站文件,,資源回收桶檔案,,,
 boss_recycle,description,,Defeat Recycle Bin,,,,,,,,,,,击败“回收站”,,擊敗資源回收桶,,,
 class_admin,name,,Admin,,,,,,,,,,,管理员,,管理員,,,
