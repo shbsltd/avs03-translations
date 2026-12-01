@@ -789,7 +789,7 @@ msgstr "武器刷新乘 2.0x。\n武器尺寸乘 0.75x。"
 #. Plugin - name (raid_0)
 #. source: RAID 0
 msgid "PLUGIN.raid_0.name"
-msgstr "RAID 0"
+msgstr ""
 
 #. Plugin - description (raid_0)
 #. source: Multiply Zip and RAM rewards 2.0x.\nDecrease Zip and RAM success chance.
@@ -1020,7 +1020,7 @@ msgstr "處理速度"
 #. Stat display - description (upgrade_player_proc_speed)
 #. source: Multiplies the speed that all files process at, including .zip, .bat, LemWire etc. (Exponential)
 msgid "STAT.upgrade_player_proc_speed.description"
-msgstr "提高所有檔案處理速度（指數級），包括 .zip，.bat，LemWire 等。"
+msgstr "提高所有檔案處理速度（指數級），包括 .zip、.bat、LemWire 等。"
 
 #. Stat display - name (upgrade_player_refresh_multi)
 #. source: Weapon Refresh
@@ -1773,7 +1773,7 @@ msgstr "大型盾"
 #. Enemy sniper-feed name - name (memory_leak)
 #. source: Memory Leak
 msgid "ENEMY.memory_leak.name"
-msgstr "記憶體洩漏！"
+msgstr "記憶體洩漏"
 
 #. Enemy sniper-feed name
 #. source: memory_leak.reg
@@ -2049,7 +2049,7 @@ msgstr "重新綁定 %s"
 #. Settings menu
 #. source: Waiting for input...
 msgid "SETTINGS.rebind_prompt"
-msgstr "正在等待輸入…"
+msgstr "正在等待輸入……"
 
 #. Settings menu
 #. source: Primary
@@ -2249,7 +2249,7 @@ msgstr "等級提升！"
 #. UI (script-driven)
 #. source: Collecting any loose Data.
 msgid "UI.collecting_data"
-msgstr "正在收集遺失的數據"
+msgstr "正在收集遺失的數據。"
 
 #. Login screen - create profile entry name
 #. source: New user
@@ -2587,7 +2587,7 @@ msgstr ""
 #. Credits window - role title
 #. source: Development, Art, Music etc.
 msgid "CREDITS.solo_developer"
-msgstr "開發，美術，音樂等"
+msgstr "開發、美術、音樂等"
 
 #. Credits window - role title
 #. source: Producer
@@ -3253,13 +3253,13 @@ msgstr "點擊啟用生成"
 #. source: Complete %s or higher once to enable Policies.
 #. Keep placeholders unchanged: %s
 msgid "UI.policies_locked"
-msgstr "完成 %s 或更高難度一次即可解鎖原則。"
+msgstr "完成%s或更高難度一次即可解鎖原則。"
 
 #. Domain Policies locked until 3 distinct policies completed on the chosen protocol or higher
 #. source: Complete 3 different Policies on %s or higher to enable Domain Policies.
 #. Keep placeholders unchanged: %s
 msgid "UI.domain_policies_locked"
-msgstr "完成 %s 或更高難度的 3 種不同原則即可解鎖網域原則。"
+msgstr "完成%s或更高難度的 3 種不同原則即可解鎖網域原則。"
 
 #. UI (script-driven)
 #. source: Run Beanz: x%.2f
@@ -3369,7 +3369,7 @@ msgstr "任務完成"
 #. source: %s Unlock
 #. Keep placeholders unchanged: %s
 msgid "UI.task_unlocks_category"
-msgstr "解鎖 %s"
+msgstr "解鎖%s"
 
 #. Task tooltip - category line with Beanz amount
 #. source: %s +%d Beanz
@@ -3381,7 +3381,7 @@ msgstr ""
 #. source: Reach level {amount} with {weapon} in a single run
 #. Keep placeholders unchanged: {amount}, {weapon}
 msgid "UI.unlock_driver_req"
-msgstr "在單輪遊戲中使用{weapon}達到 {amount} 級"
+msgstr "在單輪遊戲中使用 {weapon} 達到 {amount} 級"
 
 #. Weapon driver unlock reward template
 #. source: {weapon} Drivers
@@ -3403,7 +3403,7 @@ msgstr "商店"
 #. Shop screen - speech
 #. source: Purchase some upgrades! Please, I need Coin...
 msgid "UI.shop_speech"
-msgstr "購買一些升級！\n拜託，我需要硬幣…"
+msgstr "購買一些升級！\n拜託，我需要硬幣……"
 
 #. UI (script-driven)
 #. source: Defragmented
@@ -3518,7 +3518,7 @@ msgstr "快速入門指南"
 #. source: Welcome to {game}!\n\nI'm Virry, and I'm going to take you through some basics of how to play.
 #. Keep placeholders unchanged: {game}
 msgid "UI.tutorial_1_body"
-msgstr "歡迎來到 {game}！\n\n我是 Virry，我將帶你了解一些遊戲的基本玩法。"
+msgstr "歡迎來到{game}！\n\n我是 Virry，我將帶你了解一些遊戲的基本玩法。"
 
 #. Tutorial page 2 - {move} {click} {drag} become input icons
 #. source: First, let's get moving.\n\nUse {move} to move around the screen.\n\nClick with {click}, and don't forget to double-click to open files.\n\nYou can also hold {drag} to drag files and move them around the folder.
@@ -3553,7 +3553,7 @@ msgstr "生存之道：\n躲避敵人，收集經驗值和硬幣，獲得升級�
 #. source: Earn Beanz for clearing enemies and making it to the {safe} in time.\n\nGet extra Beanz for completing Tasks.\n\nSpend your Beanz on new Cursor Classes, Weapons, Stat Upgrades, Plugins, Files, {vapor} items and more!
 #. Keep placeholders unchanged: {safe}, {vapor}
 msgid "UI.tutorial_7_body"
-msgstr "消滅敵人並及時到達{safe}即可獲得 Beanz。\n\n完成任務可獲得額外 Beanz。\n\n使用 Beanz 購買新的遊標類型、武器、屬性升級、插件、檔案、{vapor} 物品等等！"
+msgstr "消滅敵人並及時到達{safe}即可獲得 Beanz。\n\n完成任務可獲得額外 Beanz。\n\n使用 Beanz 購買新的遊標類型、武器、屬性升級、插件、檔案、{vapor}物品等等！"
 
 #. Tutorial page 8
 #. source: That's everything for now!\n\nPick your first weapon, play, survive, and have fun :)
@@ -3581,17 +3581,17 @@ msgstr "%d Plus! 敵人"
 #. Normal installer window title
 #. source: Plugin Suite Installation
 msgid "UI.installer_title"
-msgstr "外掛套件安裝"
+msgstr "插件安裝"
 
 #. Installer splash wait label
 #. source: Please wait...
 msgid "UI.installer_please_wait"
-msgstr "請稍後…"
+msgstr "請稍後……"
 
 #. Cracked installer window title
 #. source: Cracked Plugin Setup
 msgid "UI.installer_title_cracked"
-msgstr "破解版外掛安裝程式"
+msgstr "破解版插件安裝程式"
 
 #. Legendary installer window title
 #. source: PluginInstaller LEGENDARY
@@ -3633,7 +3633,7 @@ msgstr "分割檔 %d / %d"
 #. Vapidshare window extracting status
 #. source: Extracting...
 msgid "UI.vapidshare_extracting"
-msgstr "正在解壓縮…"
+msgstr "正在解壓縮……"
 
 #. Vapidshare window extract finished status
 #. source: Done
@@ -3739,7 +3739,7 @@ msgstr "你贏了！"
 #. source: A fatal exception has occurred and the system has been terminated to prevent corruption.\n\nCODE_HALTED: SYSTEM_COHERENCE_FAILURE\n\nIf this is the first time you've seen this termination screen, restart your system.\nIf this screen appears again, internal modules may have been compromised.\n\nPlease verify the integrity of your installed components. Unexpected behavior may\nindicate corrupted memory, invalid packet injection, or unauthorized script execution.\n\nIf the issue persists, perform a secure reboot or contact your system's internal administrator.\n\nTechnical Dump:\nSTOP: 0x0000000d (0xFF0000Fa, 0x00000023, 0x00000022, 0x820ea23b)\n\nBeginning forced shutdown...\nMemory cache flushed.\n\nPress {click} to continue. {tab} for stats
 #. Keep placeholders unchanged: {click}, {tab}
 msgid "UI.bluescreen_text"
-msgstr "發生嚴重例外錯誤，系統已終止以防止資料損毀。\n\nCODE_HALTED: SYSTEM_COHERENCE_FAILURE\n\n如果這是你第一次看到此終止畫面，請重新啟動系統。\n如果此畫面再次出現，內部模組可能已遭到破壞。\n\n請驗證已安裝的配件之完整性。異常行為可能\n表示記憶體損毀、無效封包注入，或未經授權的腳本正在執行。\n\n如果問題持續存在，請執行安全重新啟動，或聯絡系統內部管理員。\n\n技術傾印：\nSTOP: 0x0000000d (0xFF0000Fa, 0x00000023, 0x00000022, 0x820ea23b)\n\n正在強制關機…\n記憶體快取已清除。\n\n按下 {click} 以繼續。{tab} 查看統計"
+msgstr "發生嚴重例外錯誤，系統已終止以防止資料損毀。\n\nCODE_HALTED: SYSTEM_COHERENCE_FAILURE\n\n如果這是你第一次看到此終止畫面，請重新啟動系統。\n如果此畫面再次出現，內部模組可能已遭到破壞。\n\n請驗證已安裝的配件之完整性。異常行為可能\n表示記憶體損毀、無效封包注入，或未經授權的腳本正在執行。\n\n如果問題持續存在，請執行安全重新啟動，或聯絡系統內部管理員。\n\n技術傾印：\nSTOP: 0x0000000d (0xFF0000Fa, 0x00000023, 0x00000022, 0x820ea23b)\n\n正在強制關機……\n記憶體快取已清除。\n\n按下 {click} 以繼續。{tab} 查看統計"
 
 #. Browser address-bar caption
 #. source: Address
@@ -3764,7 +3764,7 @@ msgstr "跳過"
 #. Vapor window cache-validation status
 #. source: Validating cache files...
 msgid "UI.vapor_cache"
-msgstr "正在驗證快取檔案…"
+msgstr "正在驗證快取檔案……"
 
 #. Clearzone archive window title
 #. source: Clearzone Archive
@@ -3875,7 +3875,7 @@ msgstr "已停止（%d）"
 #. source: Press {close} to reboot to main menu...
 #. Keep placeholders unchanged: {close}
 msgid "UI.end_screen_exit_prompt"
-msgstr "按下{close}重新啟動至主選單…"
+msgstr "按下 {close} 重新啟動至主選單……"
 
 #. HUD - health label
 #. source: HP: %d/%d
@@ -3893,13 +3893,13 @@ msgstr "消滅 {amount} 個敵人"
 #. source: Clear {amount} enemies with {weapon}
 #. Keep placeholders unchanged: {amount}, {weapon}
 msgid "UI.unlock_clear_with_weapon"
-msgstr "使用{weapon}消滅 {amount} 個敵人"
+msgstr "使用 {weapon} 消滅 {amount} 個敵人"
 
 #. Unlock requirement - get a weapon to a level
 #. source: Get {weapon} to level {amount}
 #. Keep placeholders unchanged: {weapon}, {amount}
 msgid "UI.unlock_weapon_level"
-msgstr "將{weapon}提升至 {amount} 等"
+msgstr "將 {weapon} 提升至 {amount} 等"
 
 #. Unlock requirement - reach a player level in one run
 #. source: Reach level {amount} in a single run
@@ -4097,7 +4097,7 @@ msgstr "觸發 {amount} 次垃圾廣告攻擊"
 #. source: Defeat {boss}
 #. Keep placeholders unchanged: {boss}
 msgid "UI.unlock_defeat_boss"
-msgstr "擊敗{boss}"
+msgstr "擊敗 {boss}"
 
 #. Unlock requirement - defeat any boss
 #. source: Defeat any boss
@@ -4392,7 +4392,7 @@ msgstr "記憶體不足"
 #. Optional extra difficulty policy - description (low_memory)
 #. source: No new weapons at level 8, 16, or 24.
 msgid "POLICY.low_memory.description"
-msgstr "不會在 8，16 和 24 等出現新武器。"
+msgstr "不會在 8 等、16 等和 24 等出現新武器。"
 
 #. Optional extra difficulty policy - name (unsigned_driver)
 #. source: Activation Required
@@ -4498,7 +4498,7 @@ msgstr "一次套用所有標準原則。\n敵人速度更快、更強韌，數�
 #. source: Complete any protocol using {policy}
 #. Keep placeholders unchanged: {policy}
 msgid "UI.unlock_policy_win"
-msgstr "以{policy}完成任意協定。"
+msgstr "以 {policy} 完成任意協定"
 
 #. Policy complete unlock description template
 #. source: Complete any protocol with {policy} enabled.
@@ -4790,12 +4790,12 @@ msgstr "此檔案已使用。"
 #. Ethanol 130% idle panel title
 #. source: Ready to Distill...
 msgid "UI.ethanol_ready"
-msgstr "準備蒸餾…"
+msgstr "準備蒸餾……"
 
 #. Ethanol 130% copying panel title
 #. source: Copying Plugin...
 msgid "UI.ethanol_copying"
-msgstr "複製插件中…"
+msgstr "複製插件中……"
 
 #. Desktop icon tooltip when another Special File is already open
 #. source: Another Special File is open
@@ -4963,7 +4963,7 @@ msgstr "數量：%.1f"
 #. source: Speed: %.2fs
 #. Keep placeholders unchanged: %.2f
 msgid "TOOLTIP.speed"
-msgstr "速度：%.2f 每秒"
+msgstr "速度：%.2f 秒"
 
 #. Stat tooltip
 #. source: Refresh: %.2fs
@@ -5104,7 +5104,7 @@ msgstr "傳奇安裝程式.exe"
 #. Desktop icon tooltip
 #. source: MorganAV.pgi
 msgid "CLICKABLE.filename.morgan_av"
-msgstr "MorganAV 防毒軟體.pgi"
+msgstr ""
 
 #. Run stats panel row
 #. source: Difficulty
@@ -5979,7 +5979,7 @@ msgstr "記憶體下載器專業版（合法）"
 #. Scene label
 #. screens: download_ram_window.tscn
 msgid "Your RAM is now downloading..."
-msgstr "你的記憶體正在下載…"
+msgstr "你的記憶體正在下載……"
 
 #. Scene label
 #. screens: keygen_window.tscn
@@ -6029,7 +6029,7 @@ msgstr "位元率"
 #. Scene label
 #. screens: spam_ad_2.tscn
 msgid "(3) \"hey x \"  HOT!!! Singles"
-msgstr "（3）\"嘿\"超火辣單身男女"
+msgstr "（3）\"嘿 你\"超火辣單身男女"
 
 #. Scene label
 #. screens: spam_ad_3.tscn
@@ -6039,7 +6039,7 @@ msgstr "！！！！！ 贏家出現了！！！！！"
 #. Scene label
 #. screens: spam_ad_4.tscn
 msgid "FREE AVDs CLI..."
-msgstr "免費AVDs CLI…"
+msgstr "免費AVDs CLI……"
 
 #. Scene label
 #. screens: spam_ad_5.tscn
@@ -6054,7 +6054,7 @@ msgstr "一鍵即可獲得便宜印表機"
 #. Scene label
 #. screens: spam_ad_7.tscn
 msgid "Before you go, did you kno.."
-msgstr "在你離開前，你知不知道…"
+msgstr "在你離開前，你知不知道……"
 
 #. Scene label
 #. screens: spam_ad_8.tscn
@@ -6064,7 +6064,7 @@ msgstr "嘿 笨蛋！！"
 #. Scene label
 #. screens: spam_ad_9.tscn
 msgid "UH OHHHHHHHHH WARNING YOU MIG..."
-msgstr "呃喔喔喔喔喔——警告，你可能會…"
+msgstr "呃喔喔喔喔喔——警告，你可能會……"
 
 #. Scene label
 #. screens: spam_ad_10.tscn
@@ -6114,7 +6114,7 @@ msgstr "健康狀況危急！"
 #. Scene label
 #. screens: starter_folder.tscn
 msgid "Welcome..."
-msgstr "歡迎…"
+msgstr "歡迎……"
 
 #. Scene label
 #. screens: starter_folder.tscn
@@ -6129,7 +6129,7 @@ msgstr ""
 #. Scene label
 #. screens: starter_folder.tscn
 msgid "Weapons..."
-msgstr "武器…"
+msgstr "武器……"
 
 #. Scene label
 #. screens: starter_folder.tscn
@@ -6204,7 +6204,7 @@ msgstr "插件安裝程式 v2.03 r2"
 #. Scene label
 #. screens: installer_window.tscn
 msgid "Preparing to Install..."
-msgstr "準備安裝…"
+msgstr "準備安裝……"
 
 #. Scene label
 #. screens: installer_window.tscn
@@ -6214,7 +6214,7 @@ msgstr "插件安裝程式\n正在準備尋找此應用程式的所有適用插�
 #. Scene label
 #. screens: installer_window.tscn
 msgid "Checking Plugin Compatibility Layer..."
-msgstr "檢查插件相容性…"
+msgstr "檢查插件相容性……"
 
 #. Scene label
 #. screens: installer_window.tscn
@@ -6424,7 +6424,7 @@ msgstr "速度"
 #. Scene label
 #. screens: torrent_window.tscn
 msgid "Downloads complete, click to continue..."
-msgstr "下載完成，點擊繼續…"
+msgstr "下載完成，點擊繼續……"
 
 #. Scene label
 #. screens: upgrade_screen.tscn
