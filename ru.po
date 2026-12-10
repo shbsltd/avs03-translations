@@ -3986,7 +3986,7 @@ msgstr "{retry} чтобы попробовать снова"
 #. Continue button tooltip on the main menu
 #. source: Continue from your last Restore Point.
 msgid "UI.continue_run"
-msgstr "Продолжите с вашей последней точки восстановления."
+msgstr "Продолжите с последней точки восстановления."
 
 #. Pause menu quit tooltip when a run save exists
 #. source: Restore Point created at last opened Safe Folder.
@@ -4008,7 +4008,7 @@ msgstr "Точка восстановления"
 #. Safe folder hub restore point icon tooltip
 #. source: Double-Click to quit and save this run.
 msgid "UI.restore_point_run"
-msgstr "Нажмите дважды для сохранения этого забега и выхода в меню."
+msgstr "Нажмите дважды для сохранения и выхода в меню."
 
 #. Safe folder hub restore point icon tooltip when there is no save
 #. source: Restore Point used. Open the Next Folder to save this run.
