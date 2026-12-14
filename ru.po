@@ -1744,10 +1744,10 @@ msgstr "колец"
 msgid "BOSS.recycle_bin.name"
 msgstr "Корзина"
 
-#. BOSS - name (bonzi)
-#. source: Caesar Chimp
-msgid "BOSS.bonzi.name"
-msgstr "Шимпанзе \"Цезарь\""
+#. Boss name. This is Cedar Chimp, not Caesar Chimp.
+#. source: Cedar Chimp
+msgid "BOSS.cedar.name"
+msgstr "Кедровый Шимпанзе"
 
 #. BOSS - name (beachball)
 #. source: Spinning Beach Ball of Death
@@ -2329,6 +2329,7 @@ msgstr "%d КБ/с"
 
 #. UI (script-driven)
 #. source: Vapor - Validating files - {0}% complete
+#. Keep placeholders unchanged: {0}
 msgid "UI.vapor_validating"
 msgstr "Vapor - Проверка файлов - {0}% завершено"
 
@@ -4010,13 +4011,6 @@ msgstr "Точка восстановления"
 msgid "UI.restore_point_run"
 msgstr "Нажмите дважды для сохранения и выхода в меню."
 
-#. Safe folder hub restore point icon tooltip when there is no save
-#. source: Restore Point used. Open the Next Folder to save this run.
-msgid "UI.restore_point_disabled"
-msgstr ""
-"Точка восстановления уже использована. Дойдите до следующей безопасной папки "
-"для сохранения."
-
 #. Browser address-bar caption
 #. source: Address
 msgid "UI.browser_address"
@@ -4316,6 +4310,12 @@ msgstr "Нанесите {amount} хэдшотов"
 msgid "UI.unlock_apply_heat"
 msgstr "Нанесите эффект пламени врагам {amount} раз"
 
+#. UI (script-driven)
+#. source: Apply {amount} Lag stacks to enemies
+#. Keep placeholders unchanged: {amount}
+msgid "UI.unlock_apply_lag"
+msgstr "Нанесите эффект лага врагам {amount} раз"
+
 #. Unlock requirement - reach 2x Processing Speed
 #. source: Reach 2.00× Processing Speed
 msgid "UI.unlock_reach_proc_2x"
@@ -4567,6 +4567,29 @@ msgstr ""
 "Плюс! врагов."
 
 #. UI (script-driven)
+#. source: Apply {amount} Lag stacks to enemies
+#. Keep placeholders unchanged: {amount}
+msgid "UI.unlock_file_stop_responding"
+msgstr "Нанесите эффект лага врагам {amount} раз"
+
+#. UI (script-driven)
+#. source: Freezes every enemy on screen.
+msgid "UI.unlock_file_stop_responding_desc"
+msgstr "Останавливает всех видимых врагов."
+
+#. UI (script-driven)
+#. source: Clear {amount} enemies with Internet Cruiser
+#. Keep placeholders unchanged: {amount}
+msgid "UI.unlock_file_weehee_toolbar"
+msgstr "Убейте {amount} врагов с оружием \"Интернет Серфер\""
+
+#. UI (script-driven)
+#. source: Drops a toolbar and hits every enemy on screen.
+msgid "UI.unlock_file_weehee_toolbar_desc"
+msgstr ""
+"Сбрасывает панель инструментов и наносит удар по всем врагам на экране."
+
+#. UI (script-driven)
 #. source: Bonus Beanz
 msgid "UI.unlock_general_reward"
 msgstr "Бонусные Баобы"
@@ -4812,6 +4835,69 @@ msgstr "Пройдите пакет V с включенной политикой
 #. source: keyBuy
 msgid "UI.keybuy_title"
 msgstr "keyBuy"
+
+#. Last Stop window and desktop icon title
+#. source: Last Stop
+msgid "UI.last_stop_title"
+msgstr "Конечная"
+
+#. Last Stop description after it is unlocked
+#. source: Your final chance to spend some Coin.
+msgid "UI.last_stop_desc"
+msgstr "Твой последний шанс потратить свои монеты."
+
+#. Last Stop upgrade offer button
+#. source: Lucky Upgrades
+msgid "UI.last_stop_upgrades"
+msgstr "Везучие апгрейды"
+
+#. Last Stop upgrade offer tooltip
+#. source: Choose 1 of 3 Rare or higher stat upgrades.
+msgid "UI.last_stop_upgrades_tooltip"
+msgstr "Выберите 1 из 3 апгрейдов с редкостью \"Редкая\" и выше."
+
+#. Last Stop random file offer button
+#. source: Create Random File
+msgid "UI.last_stop_file"
+msgstr "Создать случайный файл"
+
+#. Last Stop random file offer tooltip
+#. source: Drop a random Battle File beside you.
+msgid "UI.last_stop_file_tooltip"
+msgstr "Создаёт случайный файл возле курсора."
+
+#. Last Stop coin to Beanz button
+#. source: %d Coin >>> %d Beanz
+#. Keep placeholders unchanged: %d
+msgid "UI.last_stop_beanz"
+msgstr "%d монет >>> %d Баобов"
+
+#. Last Stop coin to Beanz tooltip
+#. source: Convert all remaining Coin into Beanz.
+msgid "UI.last_stop_beanz_tooltip"
+msgstr "Конвертирует все оставшиеся монеты в Баобы."
+
+#. Last Stop upgrade picker title
+#. source: Last Stop - Pick Your Upgrade
+msgid "UI.last_stop_upgrade_title"
+msgstr "Конечная - выберите апгрейд"
+
+#. Unlock requirement - finish a run with N Coin leftover
+#. source: Finish a run with {amount} Coin leftover
+#. Keep placeholders unchanged: {amount}
+msgid "UI.unlock_coin_leftover"
+msgstr "Закончите забег, оставив при себе {amount} монет."
+
+#. Unlock reward name - Last Stop
+#. source: Last Stop
+msgid "UI.unlock_file_last_stop_reward"
+msgstr "Конечная"
+
+#. Last Stop description before it is unlocked
+#. source: Your final chance to spend some Coin, or turn it into Beanz.
+msgid "UI.unlock_file_last_stop_desc"
+msgstr ""
+"Твой последний шанс потратить свои монеты, или конвертировать их в Баобы."
 
 #. KeyBuy buy button
 #. source: Buy a Key
@@ -5678,6 +5764,52 @@ msgstr "vapor.exe"
 msgid "frenzy.exe"
 msgstr "безумие.exe"
 
+#. Desktop icon tooltip
+#. source: Stop Responding
+msgid "CLICKABLE.filename.stop_responding"
+msgstr "Перестать отвечать"
+
+#. Desktop icon tooltip
+#. source: Weehee! Toolbar
+msgid "CLICKABLE.filename.weehee_toolbar"
+msgstr "Панель Weehee!"
+
+#. Desktop icon tooltip
+#. source: Every enemy on screen stops responding.
+msgid "CLICKABLE.stop_responding_warning"
+msgstr "Все враги на экране перестают отвечать."
+
+#. Stop Responding window - top line. {0} is the enemy count
+#. source: {0} enemies have encountered a problem and need to close. We are sorry for the inconvenience.
+#. Keep placeholders unchanged: {0}
+msgid "CLICKABLE.stop_responding_headline"
+msgstr ""
+"{0} врагов столкнулись с проблемой и будут закрыты. Просим прощения за "
+"неудобства."
+
+#. Stop Responding window - lower paragraph
+#. source: If you were in the middle of something, the information you were working on might be lost.\n\nPlease tell us about this problem. An error report has been created.
+msgid "CLICKABLE.stop_responding_body"
+msgstr ""
+"Если вы над чем-либо работали, вы могли потерять свои данные.\n"
+"\n"
+"Создан отчёт об ошибке. Пожалуйста, расскажите нам об этой проблеме."
+
+#. Stop Responding window - Send Error Report button
+#. source: Send Error Report
+msgid "CLICKABLE.stop_responding_send"
+msgstr "Отправить отчёт"
+
+#. Stop Responding window - Don't Send button
+#. source: Don't Send
+msgid "CLICKABLE.stop_responding_dont_send"
+msgstr "Не отправлять"
+
+#. Desktop icon tooltip
+#. source: Drops and hits every enemy on screen.
+msgid "CLICKABLE.weehee_warning"
+msgstr "Падает и наносит удар всем врагам на экране."
+
 #. Vapidshare
 msgid "Vapidshare.exe"
 msgstr "Vapidshare"
@@ -5720,6 +5852,7 @@ msgstr "Пусто"
 
 #. Vapor window
 #. source: {0} files failed to validate and will be reaquired.
+#. Keep placeholders unchanged: {0}
 msgid "VAPOR.validate_fail"
 msgstr "{0} файлов не прошли проверку и будут переустановлены."
 
@@ -6522,16 +6655,6 @@ msgid "Great, now just pick a weapon you want to start with."
 msgstr "Отлично, теперь просто выбери оружие, с которым ты хочешь начать игру."
 
 #. Scene label
-#. screens: starter_folder.tscn
-msgid "Folder Evolution"
-msgstr "Эволюция папок"
-
-#. Scene label
-#. screens: starter_folder.tscn
-msgid "Locked Weapons - Coming Soon"
-msgstr "Закрытые оружия - скоро"
-
-#. Scene label
 #. screens: stat_list.tscn
 msgid "StatsManager V0.1b"
 msgstr "СтатоДиспетчер V0.1b"
@@ -6540,6 +6663,11 @@ msgstr "СтатоДиспетчер V0.1b"
 #. screens: stat_list.tscn
 msgid "A"
 msgstr "A"
+
+#. Scene label
+#. screens: stat_list.tscn
+msgid "Tasks Completed - 0"
+msgstr "Заданий завершено - 0"
 
 #. Scene label
 #. screens: stat_list.tscn
@@ -6552,6 +6680,11 @@ msgid "Installed Plugins"
 msgstr "Установленные расширения"
 
 #. Scene label
+#. screens: stat_list.tscn
+msgid "C"
+msgstr "C"
+
+#. Scene label
 #. screens: stat_upgrade_item.tscn
 msgid "Firewall Size"
 msgstr "Размер файерволла"
@@ -6560,46 +6693,6 @@ msgstr "Размер файерволла"
 #. screens: basic_window.tscn; window.tscn
 msgid "Antivirus Survivors 2003 Professional ©"
 msgstr "Антивирус Выживатели 2003 Профессиональный ©"
-
-#. Scene label
-#. screens: end_screen.tscn
-msgid "Victory!"
-msgstr "Победа!"
-
-#. Scene label
-#. screens: end_screen.tscn
-msgid ""
-"You did it! I'm proud of you! I hope you had fun.\n"
-"\n"
-"However I am very sorry that this is such a boring and uninspired win "
-"screen. You deserve better and you will get better - in the full release.\n"
-"\n"
-"In the meantime, enjoy trying some of the harder difficulties, go spend "
-"those Beanz on some upgrades and try out some different builds.\n"
-"\n"
-"If you had fun during this demo be sure to give it a wishlist or follow on "
-"Steam - there's so much more to come!"
-msgstr ""
-"Ты сделал это! Я горжусь тобой! Надеюсь, было весело.\n"
-"\n"
-"Но извини за такой скучный и нудный экран победы. Ты заслуживаешь большего - "
-"это большее и будет в полной игре.\n"
-"\n"
-"А пока, попробуй сыграть на других сложностях, потрать заработанные Баобы на "
-"апгрейды и попробуй сделать другие билды.\n"
-"\n"
-"Если эта демо тебе понравилась, добавь в желаемое в Steam, ведь дальше - "
-"больше!"
-
-#. Scene label
-#. screens: end_screen.tscn
-msgid "Open Steam Page"
-msgstr "Открыть страницу в Steam"
-
-#. Scene label
-#. screens: end_screen.tscn
-msgid "Exit to Menu"
-msgstr "Выход в меню"
 
 #. Scene label
 #. screens: installer_window.tscn
@@ -6645,14 +6738,9 @@ msgid "Start Exploring"
 msgstr "Начать игру"
 
 #. Scene label
-#. screens: main_menu.tscn
+#. screens: main_menu.tscn; meta_upgrades_menu.tscn
 msgid "Upgrades"
 msgstr "Апгрейды"
-
-#. Scene label
-#. screens: main_menu.tscn
-msgid "Statistics"
-msgstr "Статистика"
 
 #. Scene label
 #. screens: main_menu.tscn
@@ -6698,11 +6786,6 @@ msgstr ""
 
 #. Scene label
 #. screens: meta_upgrades_menu.tscn
-msgid "UpgradeManager 2003 rc2"
-msgstr "ДиспетчерАпгрейдов 2003 rc2"
-
-#. Scene label
-#. screens: meta_upgrades_menu.tscn
 msgid "Refund All"
 msgstr "Сбросить всё"
 
@@ -6712,19 +6795,14 @@ msgid "This is"
 msgstr "Это"
 
 #. Scene label
-#. screens: options_menu.tscn; pause_menu.tscn; torrent_window.tscn
-msgid "Options"
-msgstr "Настройки"
-
-#. Scene label
-#. screens: options_menu.tscn
-msgid "Back"
-msgstr "Назад"
-
-#. Scene label
 #. screens: pause_menu.tscn
 msgid "Resume"
 msgstr "Продолжить"
+
+#. Scene label
+#. screens: pause_menu.tscn; torrent_window.tscn
+msgid "Options"
+msgstr "Настройки"
 
 #. Scene label
 #. screens: pause_menu.tscn
@@ -6739,76 +6817,6 @@ msgid ""
 msgstr ""
 "Антивирус Выживатели 2003 Профессиональный\n"
 "ООО Бизнес Решения Shaun Hammond"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Vsync:"
-msgstr "Верт. синхронизация:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Toggle"
-msgstr "Перекл."
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "FPS Cap:"
-msgstr "Лимит кадров:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Cycle"
-msgstr "Далее"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Language:"
-msgstr "Язык:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Window Mode:"
-msgstr "Режим окна:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Display Zoom:"
-msgstr "Приближ. экрана:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "-"
-msgstr "-"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "+"
-msgstr "+"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Animation Speed:"
-msgstr "Скорость аним.:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Master Volume:"
-msgstr "Общая громкость:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Music Volume:"
-msgstr "Громкость музыки:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Keygen Volume:"
-msgstr "Громкость ключгена:"
-
-#. Scene label
-#. screens: shop_screen.tscn
-msgid "Upgrade Shop"
-msgstr "Магазин апгрейдов"
 
 #. Scene label
 #. screens: sound_button.tscn
@@ -6892,6 +6900,104 @@ msgstr "Окно"
 #. Scene label
 msgid "Antivirus Survivors 2003 Professional"
 msgstr "Антивирус Выживатели 2003 Профессиональный"
+
+#~ msgid "BOSS.bonzi.name"
+#~ msgstr "Шимпанзе \"Цезарь\""
+
+#~ msgid "UI.restore_point_disabled"
+#~ msgstr ""
+#~ "Точка восстановления уже использована. Дойдите до следующей безопасной "
+#~ "папки для сохранения."
+
+#~ msgid "Folder Evolution"
+#~ msgstr "Эволюция папок"
+
+#~ msgid "Locked Weapons - Coming Soon"
+#~ msgstr "Закрытые оружия - скоро"
+
+#~ msgid "Victory!"
+#~ msgstr "Победа!"
+
+#~ msgid ""
+#~ "You did it! I'm proud of you! I hope you had fun.\n"
+#~ "\n"
+#~ "However I am very sorry that this is such a boring and uninspired win "
+#~ "screen. You deserve better and you will get better - in the full "
+#~ "release.\n"
+#~ "\n"
+#~ "In the meantime, enjoy trying some of the harder difficulties, go spend "
+#~ "those Beanz on some upgrades and try out some different builds.\n"
+#~ "\n"
+#~ "If you had fun during this demo be sure to give it a wishlist or follow "
+#~ "on Steam - there's so much more to come!"
+#~ msgstr ""
+#~ "Ты сделал это! Я горжусь тобой! Надеюсь, было весело.\n"
+#~ "\n"
+#~ "Но извини за такой скучный и нудный экран победы. Ты заслуживаешь "
+#~ "большего - это большее и будет в полной игре.\n"
+#~ "\n"
+#~ "А пока, попробуй сыграть на других сложностях, потрать заработанные Баобы "
+#~ "на апгрейды и попробуй сделать другие билды.\n"
+#~ "\n"
+#~ "Если эта демо тебе понравилась, добавь в желаемое в Steam, ведь дальше - "
+#~ "больше!"
+
+#~ msgid "Open Steam Page"
+#~ msgstr "Открыть страницу в Steam"
+
+#~ msgid "Exit to Menu"
+#~ msgstr "Выход в меню"
+
+#~ msgid "Statistics"
+#~ msgstr "Статистика"
+
+#~ msgid "UpgradeManager 2003 rc2"
+#~ msgstr "ДиспетчерАпгрейдов 2003 rc2"
+
+#~ msgid "Back"
+#~ msgstr "Назад"
+
+#~ msgid "Vsync:"
+#~ msgstr "Верт. синхронизация:"
+
+#~ msgid "Toggle"
+#~ msgstr "Перекл."
+
+#~ msgid "FPS Cap:"
+#~ msgstr "Лимит кадров:"
+
+#~ msgid "Cycle"
+#~ msgstr "Далее"
+
+#~ msgid "Language:"
+#~ msgstr "Язык:"
+
+#~ msgid "Window Mode:"
+#~ msgstr "Режим окна:"
+
+#~ msgid "Display Zoom:"
+#~ msgstr "Приближ. экрана:"
+
+#~ msgid "-"
+#~ msgstr "-"
+
+#~ msgid "+"
+#~ msgstr "+"
+
+#~ msgid "Animation Speed:"
+#~ msgstr "Скорость аним.:"
+
+#~ msgid "Master Volume:"
+#~ msgstr "Общая громкость:"
+
+#~ msgid "Music Volume:"
+#~ msgstr "Громкость музыки:"
+
+#~ msgid "Keygen Volume:"
+#~ msgstr "Громкость ключгена:"
+
+#~ msgid "Upgrade Shop"
+#~ msgstr "Магазин апгрейдов"
 
 #~ msgid "SFX Volume"
 #~ msgstr "Громкость SFX"
