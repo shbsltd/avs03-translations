@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Antivirus Survivors 2003Language: hr\n"
+"Project-Id-Version: Antivirus Survivors 2003\n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #. Class select - name (brick)
 #. source: Brick
@@ -24,8 +24,7 @@ msgstr ""
 "Dodaje +12 Oklopa.\n"
 "Pomnožuje Brzina Kursora 0,8x.\n"
 "Pomnožuje Šteta od Oružja za 0,85x.\n"
-"Pomnožuje Šteta od Oružja za 1,1x prilikom primanja štete (Traje 8s, steka "
-"se do 3)."
+"Pomnožuje Šteta od Oružja za 1,1x prilikom primanja štete (Traje 8s, steka se do 3)."
 
 #. Class select - name (default)
 #. source: Default
@@ -66,8 +65,7 @@ msgstr ""
 "Dodaje +15 Gubitak Paketa.\n"
 "Smanjuje Maks. HP -25.\n"
 "Pomnožuje Štetu Oružja 0,9x.\n"
-"Pomnožuje Brzinu Kursora 1,25x i Osvježavanja Oružja 1,2x pri Gubitku Paketa "
-"(traje 4s)."
+"Pomnožuje Brzinu Kursora 1,25x i Osvježavanja Oružja 1,2x pri Gubitku Paketa (traje 4s)."
 
 #. Class select - name (breakpoint)
 #. source: Breakpoint
@@ -122,9 +120,7 @@ msgstr "Kaos"
 #. Folder evolution mode - description (chaos)
 #. source: A inconsistent unpredictable mess of difficulty. I couldn't tell you what to expect.
 msgid "EVO.chaos.description"
-msgstr ""
-"Nedosljedan nepredvidiv nered teškoća. Ne bih ti mogao reći što možeš "
-"očekivati."
+msgstr "Nedosljedan nepredvidiv nered teškoća. Ne bih ti mogao reći što možeš očekivati."
 
 #. Folder evolution mode - name (linear)
 #. source: Linear
@@ -144,9 +140,7 @@ msgstr "Varijabilan"
 #. Folder evolution mode - description (variable)
 #. source: A varied level of enemies that ramps up and down to give more moments of peace but harder increases.
 msgid "EVO.variable.description"
-msgstr ""
-"Varijalna razina neprijatelja koja se pojačava i smanjuje kako bi pružila "
-"više trenutaka mira, ali se i težina povećava."
+msgstr "Varijalna razina neprijatelja koja se pojačava i smanjuje kako bi pružila više trenutaka mira, ali se i težina povećava."
 
 #. Meta upgrade menu - description (armor)
 #. source: Adds +1 Armo(u)r per Rank.
@@ -468,8 +462,7 @@ msgstr "Automatski Oporavak"
 #. Plugin - description (hp_on_heal)
 #. source: 7% Chance to Add +3 Max HP when Healed. (5s Cooldown).
 msgid "PLUGIN.hp_on_heal.description"
-msgstr ""
-"7% šanse za dodavanje +3 Maks. HP-a prilikom liječenja. (5 sekundi hlađenja)."
+msgstr "7% šanse za dodavanje +3 Maks. HP-a prilikom liječenja. (5 sekundi hlađenja)."
 
 #. Plugin - name (locate_pointer)
 #. source: Locate Pointer
@@ -479,9 +472,7 @@ msgstr "Prikaži mjesto Pokazivača"
 #. Plugin - description (locate_pointer)
 #. source: Trigger a Blast when taking damage (20s cooldown, reduced per stack).
 msgid "PLUGIN.locate_pointer.description"
-msgstr ""
-"Aktiviraj Eksploziju prilikom primanja štete (vrijeme hlađenja 20 s, "
-"smanjuje se po stacku)."
+msgstr "Aktiviraj Eksploziju prilikom primanja štete (vrijeme hlađenja 20 s, smanjuje se po stacku)."
 
 #. Plugin - name (luck_boost)
 #. source: Luck Boost
@@ -923,9 +914,7 @@ msgstr "Protokol I"
 #. Difficulty protocol - description (protocol_1)
 #. source: The beginner difficulty. Earn 16 Beanz per Safe Folder opened + cleared enemies.
 msgid "PROTOCOL.protocol_1.description"
-msgstr ""
-"Početnička težina. Zaradite 16 Beanz-a po otvorenom Sigurnom Folderu + "
-"očišćenim neprijateljima."
+msgstr "Početnička težina. Zaradite 16 Beanz-a po otvorenom Sigurnom Folderu + očišćenim neprijateljima."
 
 #. Difficulty protocol - name (protocol_2)
 #. source: Protocol II
@@ -935,9 +924,7 @@ msgstr "Protokol II"
 #. Difficulty protocol - description (protocol_2)
 #. source: The sophomore difficulty. Earn 24 Beanz per Safe Folder opened + cleared enemies.
 msgid "PROTOCOL.protocol_2.description"
-msgstr ""
-"Teža težina. Zaradite 24 Beanz-a po otvorenom Sigurnom Folderu + očišćenim "
-"neprijateljima."
+msgstr "Teža težina. Zaradite 24 Beanz-a po otvorenom Sigurnom Folderu + očišćenim neprijateljima."
 
 #. Difficulty protocol - name (protocol_3)
 #. source: Protocol III
@@ -947,9 +934,7 @@ msgstr "Protokol III"
 #. Difficulty protocol - description (protocol_3)
 #. source: The tertiary difficulty. Earn 32 Beanz per Safe Folder opened + cleared enemies.
 msgid "PROTOCOL.protocol_3.description"
-msgstr ""
-"Težina za oni koji su spremni. Zaradite 32 Beanz-a po otvorenom Sigurnom "
-"Folderu + očišćenim neprijateljima."
+msgstr "Težina za oni koji su spremni. Zaradite 32 Beanz-a po otvorenom Sigurnom Folderu + očišćenim neprijateljima."
 
 #. Difficulty protocol - name (protocol_4)
 #. source: Protocol IV
@@ -959,9 +944,7 @@ msgstr "Protokol IV"
 #. Difficulty protocol - description (protocol_4)
 #. source: The senior difficulty. Earn 48 Beanz per Safe Folder opened + cleared enemies.
 msgid "PROTOCOL.protocol_4.description"
-msgstr ""
-"Težina za profesionalca. Zaradite 48 Beanz-a po otvorenom Sigurnom Folderu + "
-"očišćenim neprijateljima."
+msgstr "Težina za profesionalca. Zaradite 48 Beanz-a po otvorenom Sigurnom Folderu + očišćenim neprijateljima."
 
 #. Difficulty protocol - name (protocol_5)
 #. source: Protocol V
@@ -971,9 +954,7 @@ msgstr "Protokol V"
 #. Difficulty protocol - description (protocol_5)
 #. source: You don't have to do this. 64 Beanz per Safe Folder opened if you do though.
 msgid "PROTOCOL.protocol_5.description"
-msgstr ""
-"Ne moraš ovo raditi. 64 Beanz-a po otvorenom Sigurnom Folderu ako ipak to "
-"učinite."
+msgstr "Ne moraš ovo raditi. 64 Beanz-a po otvorenom Sigurnom Folderu ako ipak to učinite."
 
 #. Stat display - name (upgrade_player_armor)
 #. source: Armo(u)r
@@ -1069,9 +1050,7 @@ msgstr "Sreća"
 #. Stat display - description (upgrade_player_luck)
 #. source: Increases odds for better rolls, resulting in higher rarities among other benefits.
 msgid "STAT.upgrade_player_luck.description"
-msgstr ""
-"Povećava šanse za bolje bacanje, što rezultira većom rijetkošću, između "
-"ostalih događaja."
+msgstr "Povećava šanse za bolje bacanje, što rezultira većom rijetkošću, između ostalih događaja."
 
 #. Stat display - name (upgrade_player_magnetism_multi)
 #. source: Magnetism
@@ -1101,8 +1080,7 @@ msgstr "Moć Oružja"
 #. Stat display - description (upgrade_player_power_multi)
 #. source: Increases power of Repel, Heat, Infect and Lag from all weapons.
 msgid "STAT.upgrade_player_power_multi.description"
-msgstr ""
-"Povećava snagu Odbijanja, Zagrijavanja, Infekcije i Kašnjenja od svih oružja."
+msgstr "Povećava snagu Odbijanja, Zagrijavanja, Infekcije i Kašnjenja od svih oružja."
 
 #. Stat display - name (upgrade_player_proc_speed)
 #. source: Processing Speed
@@ -1112,9 +1090,7 @@ msgstr "Brzina Obrade"
 #. Stat display - description (upgrade_player_proc_speed)
 #. source: Multiplies the speed that all files process at, including .zip, .bat, LemWire etc. (Exponential)
 msgid "STAT.upgrade_player_proc_speed.description"
-msgstr ""
-"Množi brzinu obrade svih datoteka, uključujući .zip, .bat, LemWire itd. "
-"(Eksponencijalni)"
+msgstr "Množi brzinu obrade svih datoteka, uključujući .zip, .bat, LemWire itd. (Eksponencijalni)"
 
 #. Stat display - name (upgrade_player_refresh_multi)
 #. source: Weapon Refresh
@@ -1144,9 +1120,7 @@ msgstr "Količina Oružja"
 #. Stat display - description (upgrade_player_weap_amount)
 #. source: Chance of additional weapon spawns on attack. Relative to base amount.
 msgid "STAT.upgrade_player_weap_amount.description"
-msgstr ""
-"Šansa pojavljivanja dodatne kopije oružja pri napadu. U odnosu na početni "
-"iznos."
+msgstr "Šansa pojavljivanja dodatne kopije oružja pri napadu. U odnosu na početni iznos."
 
 #. Stat display - name (upgrade_player_weap_size)
 #. source: Weapon Size
@@ -1388,9 +1362,7 @@ msgstr "Poveća Maks. HP +{percent}%."
 #. source: Increases power of Repel, Heat, Infect and Lag from weapons by +{percent}%.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_power_multi.description"
-msgstr ""
-"Poveća snagu Odbijanja, Zagrijavanja, Infekcije i Kašnjenja od oružja za +"
-"{percent}%."
+msgstr "Poveća snagu Odbijanja, Zagrijavanja, Infekcije i Kašnjenja od oružja za +{percent}%."
 
 #. Upgrade card - description (upgrade_player_proc_speed)
 #. source: Increases file opening speed by +{percent}%.
@@ -1446,9 +1418,7 @@ msgstr "Mjehurići"
 #. Upgrade card - description (weapon_bubbles)
 #. source: Giant bubbles float around that add stacks of Infect to enemies.
 msgid "UPGRADE.weapon_bubbles.description"
-msgstr ""
-"Ogrnomni mjehurići lete okolo ekrana i dodaju stekove Infekcije "
-"neprijateljima."
+msgstr "Ogrnomni mjehurići lete okolo ekrana i dodaju stekove Infekcije neprijateljima."
 
 #. Upgrade card - name (weapon_cdrive)
 #. source: C: Drive
@@ -1488,9 +1458,7 @@ msgstr "FontArt"
 #. Upgrade card - description (weapon_fontart)
 #. source: Drops letters on the strongest enemy that add stacks of Heat to enemies.
 msgid "UPGRADE.weapon_fontart.description"
-msgstr ""
-"Baca slova na najjačeg neprijatelja koja doda stekova Zagrijavanja "
-"neprijateljima."
+msgstr "Baca slova na najjačeg neprijatelja koja doda stekova Zagrijavanja neprijateljima."
 
 #. Upgrade card - name (weapon_hitmarkers)
 #. source: HaD: DoCK
@@ -1510,9 +1478,7 @@ msgstr "Bojanje"
 #. Upgrade card - description (weapon_paint)
 #. source: Paints circles near the player that damage and add stacks of Lag to enemies over time.
 msgid "UPGRADE.weapon_paint.description"
-msgstr ""
-"Crta krugove u blizini igrača koji nanose štetu i s vremenom dodaju stekove "
-"Kašnjenja neprijateljima."
+msgstr "Crta krugove u blizini igrača koji nanose štetu i s vremenom dodaju stekove Kašnjenja neprijateljima."
 
 #. Upgrade card - name (weapon_pinball)
 #. source: Pinball
@@ -1562,8 +1528,7 @@ msgstr "Frames"
 #. Upgrade card - description (weapon_fraps)
 #. source: Fires flickering FPS numbers. The number shown is the damage dealt.
 msgid "UPGRADE.weapon_fraps.description"
-msgstr ""
-"Ispaljuje treperave FPS brojeve. Prikazani broj predstavlja nanesenu štetu."
+msgstr "Ispaljuje treperave FPS brojeve. Prikazani broj predstavlja nanesenu štetu."
 
 #. Upgrade card - name (weapon_scimitar)
 #. source: Scimitar
@@ -1583,9 +1548,7 @@ msgstr "Snajper 1.6"
 #. Upgrade card - description (weapon_sniper)
 #. source: One heavy shot at the strongest enemy. Clears show in a killfeed.
 msgid "UPGRADE.weapon_sniper.description"
-msgstr ""
-"Jedan snažan udarac na najjačeg neprijatelja. Očišćeni neprijatelji su "
-"predstavljeni u killfeedu."
+msgstr "Jedan snažan udarac na najjačeg neprijatelja. Očišćeni neprijatelji su predstavljeni u killfeedu."
 
 #. Upgrade card - name (weapon_minesweeper)
 #. source: Mines
@@ -1595,8 +1558,7 @@ msgstr "Minolovac"
 #. Upgrade card - description (weapon_minesweeper)
 #. source: Tosses mines that plant, then explode when an enemy touches them.
 msgid "UPGRADE.weapon_minesweeper.description"
-msgstr ""
-"Baca mine koje se zasade, a zatim eksplodiraju kada ih neprijatelj dodirne."
+msgstr "Baca mine koje se zasade, a zatim eksplodiraju kada ih neprijatelj dodirne."
 
 #. Upgrade card - name (weapon_email)
 #. source: Email
@@ -1606,9 +1568,7 @@ msgstr "E-pošta"
 #. Upgrade card - description (weapon_email)
 #. source: Envelopes fly out, bounce off walls, and boomerang home hitting both ways.
 msgid "UPGRADE.weapon_email.description"
-msgstr ""
-"Korverte lete van, odbijaju se od zidova i vraćaju se kao bumerang u oba "
-"smjera."
+msgstr "Korverte lete van, odbijaju se od zidova i vraćaju se kao bumerang u oba smjera."
 
 #. Upgrade card - name (weapon_cruiser)
 #. source: Internet Cruiser
@@ -1630,9 +1590,7 @@ msgstr "Orkestar"
 #. Upgrade card - description (weapon_orchestra)
 #. source: Opens a browser tab on the closest enemy on screen. Infects, and sometimes executes.
 msgid "UPGRADE.weapon_orchestra.description"
-msgstr ""
-"Otvara karticu preglednika na najbližem neprijatelju na zaslonu. Zarazi, a "
-"ponekad i pogubi."
+msgstr "Otvara karticu preglednika na najbližem neprijatelju na zaslonu. Zarazi, a ponekad i pogubi."
 
 #. Upgrade card - name (weapon_satellite)
 #. source: WLAN
@@ -1652,9 +1610,7 @@ msgstr "AVN Čavrljanje"
 #. Upgrade card - description (weapon_avn)
 #. source: Orbiting chat-bubble beams type out messages and Lag enemies.
 msgid "UPGRADE.weapon_avn.description"
-msgstr ""
-"Orbitirajuće balona za čavrljanje tipkaju poruke i dodaju Kašnjenje "
-"neprijateljima."
+msgstr "Orbitirajuće balona za čavrljanje tipkaju poruke i dodaju Kašnjenje neprijateljima."
 
 #. Upgrade card - name (weapon_cone)
 #. source: Very Large Cone
@@ -1664,9 +1620,7 @@ msgstr "Veliki Lomaći Čunj"
 #. Upgrade card - description (weapon_cone)
 #. source: Orange cones stuck to you. They cook what they point at with Heat.
 msgid "UPGRADE.weapon_cone.description"
-msgstr ""
-"Narančaste prometne konusi zalijepljeni su za vas. Prže ono na što upiru sa "
-"Zagrijavanjem."
+msgstr "Narančaste prometne konusi zalijepljeni su za vas. Prže ono na što upiru sa Zagrijavanjem."
 
 #. Upgrade card - name (weapon_blatand)
 #. source: Blåtand
@@ -1676,9 +1630,7 @@ msgstr "Blåtand"
 #. Upgrade card - description (weapon_blatand)
 #. source: Chains dashed Infect links between enemies at a fixed link length.
 msgid "UPGRADE.weapon_blatand.description"
-msgstr ""
-"Isprekidani lanci Infektiraju veze između neprijatelja na fiksnoj duljini "
-"veze."
+msgstr "Isprekidani lanci Infektiraju veze između neprijatelja na fiksnoj duljini veze."
 
 #. Upgrade card - name (weapon_modem)
 #. source: Output Device
@@ -1755,10 +1707,10 @@ msgstr "ton"
 msgid "BOSS.recycle_bin.name"
 msgstr "Koš za Smeće"
 
-#. BOSS - name (bonzi)
-#. source: Caesar Chimp
-msgid "BOSS.bonzi.name"
-msgstr "Caesar Čimpan"
+#. Boss name. This is Cedar Chimp, not Caesar Chimp.
+#. source: Cedar Chimp
+msgid "BOSS.cedar.name"
+msgstr "Cedar Čimpanza"
 
 #. BOSS - name (beachball)
 #. source: Spinning Beach Ball of Death
@@ -2083,16 +2035,12 @@ msgstr "Koliko veliko igra se prikazuje unutar prozora."
 #. Settings menu
 #. source: Lock the frame rate to your display to prevent tearing.
 msgid "SETTINGS.vsync_tip"
-msgstr ""
-"Zaključava broj sličica u sekundi na vaš zaslon kako bi se spriječilo "
-"trganje slike."
+msgstr "Zaključava broj sličica u sekundi na vaš zaslon kako bi se spriječilo trganje slike."
 
 #. Settings menu
 #. source: Maximum frames per second. Unlimited uses your hardware's limit.
 msgid "SETTINGS.fps_cap_tip"
-msgstr ""
-"Maksimalan broj sličica u sekundi. Neograničeno koristi ograničenje vašeg "
-"hardvera."
+msgstr "Maksimalan broj sličica u sekundi. Neograničeno koristi ograničenje vašeg hardvera."
 
 #. Settings menu
 #. source: Strength of the CRT scanline filter over the screen.
@@ -2139,21 +2087,17 @@ msgstr "Jezik za izbornike i tekst u igri."
 #. Settings menu
 #. source: How quickly UI animations and transitions play.
 msgid "SETTINGS.anim_speed_tip"
-msgstr ""
-"Koliko brzo se reproduciraju animacije i prijelazi korisničkog sučelja."
+msgstr "Koliko brzo se reproduciraju animacije i prijelazi korisničkog sučelja."
 
 #. Settings menu
 #. source: How fast the cursor moves with the stick or keys in menus.
 msgid "SETTINGS.menu_cursor_speed_tip"
-msgstr ""
-"Koliko se brzo kursor pomiče sa džojstikom ili tipkovnicom u izbornicima."
+msgstr "Koliko se brzo kursor pomiče sa džojstikom ili tipkovnicom u izbornicima."
 
 #. Settings menu
 #. source: Control your cursor with the mouse in Safe Folders. Battle Folders always use WASD or the left stick.
 msgid "SETTINGS.admin_cursor_tip"
-msgstr ""
-"U Sigurnim Mapama upravljajte kursorom mišem. Mape za Borbu uvijek se "
-"koristi WASD ili lijevi joystick."
+msgstr "U Sigurnim Mapama upravljajte kursorom mišem. Mape za Borbu uvijek se koristi WASD ili lijevi joystick."
 
 #. Settings menu
 #. source: Vibrate the controller when taking damage.
@@ -2346,6 +2290,7 @@ msgstr "%d KB/s"
 
 #. UI (script-driven)
 #. source: Vapor - Validating files - {0}% complete
+#. Keep placeholders unchanged: {0}
 msgid "UI.vapor_validating"
 msgstr "Vapor - Validacija datoteka - {0}% dovršeno"
 
@@ -2625,7 +2570,7 @@ msgstr "Bojanje"
 #. Personalise - avatar name
 #. source: Orchestra
 msgid "UI.avatar_orchestra"
-msgstr "Orchestra"
+msgstr "Orkestar"
 
 #. Personalise - avatar name
 #. source: Zip
@@ -2717,6 +2662,16 @@ msgstr "Zadaci i Statistike"
 msgid "CREDITS.window_title"
 msgstr "Zasluge"
 
+#. Solitaire window - new game button
+#. source: New Game
+msgid "SOLITAIRE.new_game"
+msgstr "Nova Igra"
+
+#. Solitaire window - undo button
+#. source: Undo
+msgid "SOLITAIRE.undo"
+msgstr "Poništi"
+
 #. Credits window - role title
 #. source: Development, Art, Music etc.
 msgid "CREDITS.solo_developer"
@@ -2750,9 +2705,7 @@ msgstr "Posebne Zahvale:"
 #. Credits window - note under Special Thanks
 #. source: Thank you all so much for helping me achieve this dream. I love you all! -Shaun
 msgid "CREDITS.special_thanks_note"
-msgstr ""
-"Hvala vam svima od srca što ste mi pomogli ostvariti ovaj san. Volim vas "
-"sve! -Shaun"
+msgstr "Hvala vam svima od srca što ste mi pomogli ostvariti ovaj san. Volim vas sve! -Shaun"
 
 #. Profile stats window - statistics tab
 #. source: Stats
@@ -2777,57 +2730,42 @@ msgstr "Categorije"
 #. Virry blurb - statistics mode
 #. source: Your run records live in these sheet. Switch to Tasks for unlocks.
 msgid "UI.task_virry_stats"
-msgstr ""
-"Vaši rezultati igara nalaze se u ovoj tablici. Prebacite se na Zadatke za "
-"otključavanja."
+msgstr "Vaši rezultati igara nalaze se u ovoj tablici. Prebacite se na Zadatke za otključavanja."
 
 #. Virry blurb - weapons tasks
 #. source: Finish a weapon task, then purchase it in Add/Remove Unlocks.
 msgid "UI.task_virry_weapons"
-msgstr ""
-"Završite oružje zadatak, a zatim ga kupite u Dodaj/Ukloni otključavanja."
+msgstr "Završite oružje zadatak, a zatim ga kupite u Dodaj/Ukloni otključavanja."
 
 #. Virry blurb - cursor class tasks
 #. source: Cursor Classes change how you fight. Unlock one, then purchase it in Add/Remove Unlocks.
 msgid "UI.task_virry_classes"
-msgstr ""
-"Kursor Klase promijenjuju kako se boriš. Odključaj jedan, a zatim ga kupite "
-"u Dodaj/Ukloni otključavanja."
+msgstr "Kursor Klase promijenjuju kako se boriš. Odključaj jedan, a zatim ga kupite u Dodaj/Ukloni otključavanja."
 
 #. Virry blurb - plugin tasks
 #. source: Plugins add passive power that can be obtain by opening Installers. Complete the task, then purchase them in Add/Remove Unlocks.
 msgid "UI.task_virry_plugins"
-msgstr ""
-"Dodaci dodaju pasivnu snagu koju se mogu dobiti s Installer datotekama. "
-"Dovrši zadatka, a zatim kupite ih u Dodaj/Ukloni otključavanja."
+msgstr "Dodaci dodaju pasivnu snagu koju se mogu dobiti s Installer datotekama. Dovrši zadatka, a zatim kupite ih u Dodaj/Ukloni otključavanja."
 
 #. Virry blurb - weapon driver tasks
 #. source: Weapon Drivers upgrade a weapon's with unique additions. When unlocked reach levels 8, 16 and 24 to obtain them.
 msgid "UI.task_virry_drivers"
-msgstr ""
-"Upravljački Programi Oružja nadograđuju oružje s jedinstvenim dodacima. Kada "
-"su otključani, dođi do razine 8, 16 i 24 da biste odabrali jednog."
+msgstr "Upravljački Programi Oružja nadograđuju oružje s jedinstvenim dodacima. Kada su otključani, dođi do razine 8, 16 i 24 da biste odabrali jednog."
 
 #. Virry blurb - files tasks
 #. source: Safe Files, Battle Files, and Special Files. Unlock them, then purchase them in Add/Remove Unlocks.
 msgid "UI.task_virry_files"
-msgstr ""
-"Sigurne datoteke, Borbne datoteke, i Specijalne datoteke. Odključaj ih, i "
-"kupite ih u Dodaj/Ukloni otključavanja."
+msgstr "Sigurne datoteke, Borbne datoteke, i Specijalne datoteke. Odključaj ih, i kupite ih u Dodaj/Ukloni otključavanja."
 
 #. Virry blurb - theme tasks
 #. source: Themes dress up the desktop. When unlocked they can be applied in the Personalise menu.
 msgid "UI.task_virry_themes"
-msgstr ""
-"Teme obucu radnu površinu. Kada su odključani, mogu se staviti u "
-"Personaliziraj izborniku."
+msgstr "Teme obucu radnu površinu. Kada su odključani, mogu se staviti u Personaliziraj izborniku."
 
 #. Virry blurb - policy tasks
 #. source: Complete a Protocol with each Policy, then Domain Policies. Protocol V is the hard set.
 msgid "UI.task_virry_policies"
-msgstr ""
-"Završi Protokol sa svakim Pravilnikom, pa onda Pravilnik Domene. Protokol V "
-"je teži set."
+msgstr "Završi Protokol sa svakim Pravilnikom, pa onda Pravilnik Domene. Protokol V je teži set."
 
 #. Virry blurb - general milestones
 #. source: General milestones. Mostly Beanz rewards.
@@ -3210,9 +3148,7 @@ msgstr "VAPOR"
 #. source: Special Files spawn during battle. While one is active, hold {special} to use it.
 #. Keep placeholders unchanged: {special}
 msgid "UI.vapor_store_intro"
-msgstr ""
-"Specijalne datoteke pojavljuju se tijekom borbe. Dok je jedna aktivna, drži "
-"{special} kako bi je upotrijebio."
+msgstr "Specijalne datoteke pojavljuju se tijekom borbe. Dok je jedna aktivna, drži {special} kako bi je upotrijebio."
 
 #. Vapor store - featured weapon heading
 #. source: Featured Weapon
@@ -3411,9 +3347,7 @@ msgstr "Završi %s ili teže jedanput za odključivanje pravilnike."
 #. source: Complete 3 different Policies on %s or higher to enable Domain Policies.
 #. Keep placeholders unchanged: %s
 msgid "UI.domain_policies_locked"
-msgstr ""
-"Završi tri drugačije Pravilnike na %s ili teže za odključavanje Pravilnik "
-"Domene."
+msgstr "Završi tri drugačije Pravilnike na %s ili teže za odključavanje Pravilnik Domene."
 
 #. UI (script-driven)
 #. source: Run Beanz: x%.2f
@@ -3495,9 +3429,7 @@ msgstr "Nesvršen"
 #. UI (script-driven)
 #. source: Control your cursor with the mouse in Safe Folders.[br]Battle Folders always use WASD or the left stick.
 msgid "UI.admin_mouse_tooltip"
-msgstr ""
-"Upravljajte pokazivačem sa mišom u Sigurnim Mapama.[br]Ratne Mape uvijek "
-"koristiti WASD ili lijevi stik."
+msgstr "Upravljajte pokazivačem sa mišom u Sigurnim Mapama.[br]Ratne Mape uvijek koristiti WASD ili lijevi stik."
 
 #. UI (script-driven)
 #. source: Reroll Locked
@@ -3638,9 +3570,7 @@ msgstr "Nema dovoljno Ključeva :("
 #. Starter folder weapons category help
 #. source: Your first of four weapons for the run. You'll pick more as you level up.
 msgid "UI.starter_help_weapons"
-msgstr ""
-"Tvoje prvo od četiri oružja za ovu igru. Dobit ćeš više kako budeš dosezao "
-"više razine."
+msgstr "Tvoje prvo od četiri oružja za ovu igru. Dobit ćeš više kako budeš dosezao više razine."
 
 #. Starter folder cursor class category help
 #. source: Cursor Classes set your base stats. All upgrades multiply on top of those.
@@ -3650,15 +3580,12 @@ msgstr "Kursor Klase slože tvoje statistike"
 #. Starter folder difficulty category help
 #. source: Folder Difficulty sets the rules of the run: enemy pressure, rewards, and what you can unlock.
 msgid "UI.starter_help_difficulty"
-msgstr ""
-"Težina Mape određuje pravila sesije: valovi neprijatelja, nagrade i ono što "
-"možete otključati."
+msgstr "Težina Mape određuje pravila sesije: valovi neprijatelja, nagrade i ono što možete otključati."
 
 #. Starter folder policies category help
 #. source: Optional extra rules on top of the protocol. Completing them earns more Beanz.
 msgid "UI.starter_help_policies"
-msgstr ""
-"Dodatna pravila povrh protokola. Dobiješ više Beanz-a dok su uključeni."
+msgstr "Dodatna pravila povrh protokola. Dobiješ više Beanz-a dok su uključeni."
 
 #. Starter folder button that reopens the tutorial guide
 #. source: Guide
@@ -3686,8 +3613,7 @@ msgstr "Ja sam Virry i provest ću te kroz neke osnove ove igre."
 #. Keep placeholders unchanged: {move}, {click}, {drag}
 msgid "UI.tutorial_2_body"
 msgstr ""
-"Koristite {move} za kretanje po zaslonu. Kliknite s {click} i ne zaboravite "
-"dvaput kliknuti za otvaranje datoteka\n"
+"Koristite {move} za kretanje po zaslonu. Kliknite s {click} i ne zaboravite dvaput kliknuti za otvaranje datoteka\n"
 "\n"
 "Također možete koristiti {drag} za povlačenje i premještanje datoteka."
 
@@ -3696,8 +3622,7 @@ msgstr ""
 #. Keep placeholders unchanged: {class}, {difficulty}, {default}, {policies}
 msgid "UI.tutorial_3_body"
 msgstr ""
-"Za sada odaberite {default}, ali kasnije možete otključati različite kursore "
-"s različitim efektima.\n"
+"Za sada odaberite {default}, ali kasnije možete otključati različite kursore s različitim efektima.\n"
 "\n"
 "Odaberi {protocol_1}–{protocol_3} kao svoju {difficulty}.\n"
 "\n"
@@ -3710,32 +3635,25 @@ msgstr ""
 #. Keep placeholders unchanged: {drivers}
 msgid "UI.tutorial_4_body"
 msgstr ""
-"Napreduj kroz igru i podiži razinu kako bi svojoj konfiguraciji dodao još "
-"oružja.\n"
+"Napreduj kroz igru i podiži razinu kako bi svojoj konfiguraciji dodao još oružja.\n"
 "\n"
-"Tijekom igranja možeš otključati i nadogradnje oružja kojima poboljšavaš "
-"njihove statistike.\n"
+"Tijekom igranja možeš otključati i nadogradnje oružja kojima poboljšavaš njihove statistike.\n"
 "\n"
-"Kada vaše oružje dostigne određene razine, otključavate {drivers} koji daju "
-"prilagođene nadogradnje."
+"Kada vaše oružje dostigne određene razine, otključavate {drivers} koji daju prilagođene nadogradnje."
 
 #. Tutorial page 5 - {safe}
 #. source: The objective of the game is to survive.\n\nThere are 5 rounds of 5 minutes. Get to the {safe} at the end of each round to move on.
 #. Keep placeholders unchanged: {safe}
 msgid "UI.tutorial_5_body"
-msgstr ""
-"Ima 5 rundi od 5 minuta. Na kraju svake runde dođi do {safe} kako bi prešao "
-"dalje."
+msgstr "Ima 5 rundi od 5 minuta. Na kraju svake runde dođi do {safe} kako bi prešao dalje."
 
 #. Tutorial page 6
 #. source: To survive:\nAvoid enemies, collect EXP and Coin, get upgrades, and open files.\n\nSome files have risks, some need keys, and some just give guaranteed rewards.\n\nYou will also have a Side Task in the top-right corner for each round that awards bonuses.
 msgid "UI.tutorial_6_body"
 msgstr ""
-"Izbjegavaj neprijatelje, skupljaj Novčić i XP, nabavljaj nadogradnje i "
-"otvaraj datoteke.\n"
+"Izbjegavaj neprijatelje, skupljaj Novčić i XP, nabavljaj nadogradnje i otvaraj datoteke.\n"
 "\n"
-"Neke datoteke imaju rizike, nekima su potrebni ključevi, a neke daju "
-"zajamčene nagrade.\n"
+"Neke datoteke imaju rizike, nekima su potrebni ključevi, a neke daju zajamčene nagrade.\n"
 "\n"
 "Također ćeš u svakoj rundi imati sporedni cilj za dodatne nagrade."
 
@@ -3746,8 +3664,7 @@ msgid "UI.tutorial_7_body"
 msgstr ""
 "Sakupi dodatne Beanzove dovršavanjem dodatnih zadataka.\n"
 "\n"
-"Potroši svoje Beanz-ove na otključavanje klasa kursora, oružja, nadogradnji, "
-"dodataka, novih vrsta datoteka, {vapor} predmeta i još mnogo toga!"
+"Potroši svoje Beanz-ove na otključavanje klasa kursora, oružja, nadogradnji, dodataka, novih vrsta datoteka, {vapor} predmeta i još mnogo toga!"
 
 #. Tutorial page 8
 #. source: That's everything for now!\n\nPick your first weapon, play, survive, and have fun :)
@@ -3934,25 +3851,17 @@ msgstr "Pobijedio si!"
 #. Keep placeholders unchanged: {click}, {tab}
 msgid "UI.bluescreen_text"
 msgstr ""
-"Otkriven je problem i sustav Windows je isključen da bi se spriječilo "
-"oštećenje računala.\n"
+"Otkriven je problem i sustav Windows je isključen da bi se spriječilo oštećenje računala.\n"
 "\n"
 "CODE_HALTED: SYSTEM_COHERENCE_FAILURE\n"
 "\n"
-"Ako prvi put vidite ovaj zaslon s pogreškom zaustavljanja, ponovno pokrenite "
-"računalo.\n"
+"Ako prvi put vidite ovaj zaslon s pogreškom zaustavljanja, ponovno pokrenite računalo.\n"
 "Ako se ovaj zaslon ponovno pojavi, slijedite ove korake:\n"
 "\n"
-"Provjerite je li novi hardver ili softver ispravno instaliran. Ako se radi o "
-"novoj instalaciji, zatražite od proizvođača hardvera ili softvera sva "
-"ažuriranja sustava koja su vam potrebna.\n"
+"Provjerite je li novi hardver ili softver ispravno instaliran. Ako se radi o novoj instalaciji, zatražite od proizvođača hardvera ili softvera sva ažuriranja sustava koja su vam potrebna.\n"
 "\n"
-"Ako se problemi nastave, onemogućite ili uklonite novoinstalirani hardver "
-"ili softver. Onemogućite BIOS-ove mogućnosti memorije kao što su "
-"predmemoriranje ili sjenčanje.\n"
-"Ako trebate koristiti sigurni način rada da biste uklonili ili onemogućili "
-"komponente, ponovno pokrenite računalo, pritisnite F8 da biste odabrali "
-"Napredne mogućnosti pokretanja, a zatim odaberite Sigurni način rada.\n"
+"Ako se problemi nastave, onemogućite ili uklonite novoinstalirani hardver ili softver. Onemogućite BIOS-ove mogućnosti memorije kao što su predmemoriranje ili sjenčanje.\n"
+"Ako trebate koristiti sigurni način rada da biste uklonili ili onemogućili komponente, ponovno pokrenite računalo, pritisnite F8 da biste odabrali Napredne mogućnosti pokretanja, a zatim odaberite Sigurni način rada.\n"
 "\n"
 "Tehnička informacije:\n"
 "STOP: 0x0000000d (0xFF0000Fa, 0x00000023, 0x00000022, 0x820ea23b)\n"
@@ -3961,6 +3870,37 @@ msgstr ""
 "Predmemorija je ispražnjena.\n"
 "\n"
 "Pritisnite {click} za nastavak. {tab} za statistike"
+
+#. Bluescreen retry line. {retry} is an input icon
+#. source: {retry} to retry.
+#. Keep placeholders unchanged: {retry}
+msgid "UI.bluescreen_retry"
+msgstr "{retry} za ponovni pokušaj."
+
+#. Continue button tooltip on the main menu
+#. source: Continue from your last Restore Point.
+msgid "UI.continue_run"
+msgstr "Nastavite od svoje posljednje Točke Vraćanja."
+
+#. Pause menu quit tooltip when a run save exists
+#. source: Restore Point created at last opened Safe Folder.
+msgid "UI.pause_exit_saved"
+msgstr "Točka Vraćanja stvorena pri posljednjem otvaranju Sigurne Mape."
+
+#. Pause menu quit tooltip when no run save exists
+#. source: Quit and lose this run's progress. Reach the next Safe Folder to create a Restore Point.
+msgid "UI.pause_exit_lost"
+msgstr "Izađi i izgubi napredak u ovom pokušaju. Dođi do sljedeće Sigurne Mape kako bi stvorio Točku Vraćanja."
+
+#. Safe folder hub restore point icon name
+#. source: Restore Point
+msgid "UI.restore_point_name"
+msgstr "Točka Vraćanja"
+
+#. Safe folder hub restore point icon tooltip
+#. source: Double-Click to quit and save this run.
+msgid "UI.restore_point_run"
+msgstr "Kliknite dvaput za izlaz i spremanje ovog pokušaja."
 
 #. Browser address-bar caption
 #. source: Address
@@ -4042,8 +3982,7 @@ msgstr "Preuzmi"
 #. Vapidshare part tooltip while another part is downloading
 #. source: Another part is downloading. Get Vapidshare Pro for simultaneous downloads.
 msgid "CLICKABLE.vapid_part_busy"
-msgstr ""
-"Drugi dio već se preuzima. Dobi Vapidshare Pro za istovremenski preuzimanja."
+msgstr "Drugi dio već se preuzima. Dobi Vapidshare Pro za istovremenski preuzimanja."
 
 #. Shop / upgrade screen - reroll button
 #. source: Reroll: %.2f Coin
@@ -4258,6 +4197,12 @@ msgstr "Pogodi {amount} pucnje u glavi"
 msgid "UI.unlock_apply_heat"
 msgstr "Dodaj {amount} Zagrijavanje stekove neprijateljima"
 
+#. UI (script-driven)
+#. source: Apply {amount} Lag stacks to enemies
+#. Keep placeholders unchanged: {amount}
+msgid "UI.unlock_apply_lag"
+msgstr "Dodaj {amount} stekova štekanje neprijateljima"
+
 #. Unlock requirement - reach 2x Processing Speed
 #. source: Reach 2.00× Processing Speed
 msgid "UI.unlock_reach_proc_2x"
@@ -4336,9 +4281,7 @@ msgstr "{boss} Datoteka"
 #. source: Lets you choose {boss} at the end of a run instead of only Random Boss.
 #. Keep placeholders unchanged: {boss}
 msgid "UI.unlock_boss_choice_desc"
-msgstr ""
-"Dopušta vam da odaberete {boss} na kraju sesije umjesto slučajnog odabira "
-"Šefa."
+msgstr "Dopušta vam da odaberete {boss} na kraju sesije umjesto slučajnog odabira Šefa."
 
 #. Unlock requirement - land a hit of N damage
 #. source: Land a single hit of {amount} damage
@@ -4504,9 +4447,29 @@ msgstr "Očisti Plus! neprijatelj u 10 sekundi"
 #. UI (script-driven)
 #. source: Install Morgan Antivirus to raise difficulty and spawn extra Plus! enemies.
 msgid "UI.unlock_file_morgan_av_desc"
-msgstr ""
-"Instaliraj Morgan Antivirusni program za veću težinu i dodatnih Plus! "
-"neprijatelje."
+msgstr "Instaliraj Morgan Antivirusni program za veću težinu i dodatnih Plus! neprijatelje."
+
+#. UI (script-driven)
+#. source: Apply {amount} Lag stacks to enemies
+#. Keep placeholders unchanged: {amount}
+msgid "UI.unlock_file_stop_responding"
+msgstr "Dodaj {amount} stekova štekanje neprijateljima"
+
+#. UI (script-driven)
+#. source: Freezes every enemy on screen.
+msgid "UI.unlock_file_stop_responding_desc"
+msgstr "Zamrzava svakog neprijatelja na ekranu."
+
+#. UI (script-driven)
+#. source: Clear {amount} enemies with Internet Cruiser
+#. Keep placeholders unchanged: {amount}
+msgid "UI.unlock_file_weehee_toolbar"
+msgstr "Očisti {amount} neprijatelja s Internet Cruiserom"
+
+#. UI (script-driven)
+#. source: Drops a toolbar and hits every enemy on screen.
+msgid "UI.unlock_file_weehee_toolbar_desc"
+msgstr "Spušta alatnu traku i pogađa svakog neprijatelja na zaslonu."
 
 #. UI (script-driven)
 #. source: Bonus Beanz
@@ -4628,9 +4591,7 @@ msgstr "Aktivacija Potrebno"
 #. Optional extra difficulty policy - description (unsigned_driver)
 #. source: Keygen files do not spawn. Get plugins from cracked installers, or buy Keys at the Key Shop.
 msgid "POLICY.unsigned_driver.description"
-msgstr ""
-"Ključgen datoteke se ne pojavljuju. Dobi dodatke iz krekirane instalere, ili "
-"kupi Ključeve u Dućan Ključeva."
+msgstr "Ključgen datoteke se ne pojavljuju. Dobi dodatke iz krekirane instalere, ili kupi Ključeve u Dućan Ključeva."
 
 #. Optional extra difficulty policy - name (read_only)
 #. source: Read Only
@@ -4720,10 +4681,7 @@ msgstr "Natašin Gnjev"
 #. Optional extra difficulty policy - description (default_domain_policy)
 #. source: Every standard Policy at once. Enemies are faster, tougher, and more numerous. Halve current HP each Battle Folder. No extra weapons, Keygens, or rerolls. Void is 2x. Escape timer is halved.
 msgid "POLICY.default_domain_policy.description"
-msgstr ""
-"Svaki standardni Pravilnik odjednom. Neprijatelji su brži, teži i više ih. "
-"Polovuje trenutni HP svakom Ratnoj Mapi. Nema dodatnih oružja, Ključgen, ili "
-"ponovno bacanje. 2x praznina."
+msgstr "Svaki standardni Pravilnik odjednom. Neprijatelji su brži, teži i više ih. Polovuje trenutni HP svakom Ratnoj Mapi. Nema dodatnih oružja, Ključgen, ili ponovno bacanje. 2x praznina."
 
 #. Policy complete unlock requirement template
 #. source: Complete any protocol using {policy}
@@ -4753,6 +4711,74 @@ msgstr "Završi Protokol V sa {policy} omogućen."
 #. source: keyBuy
 msgid "UI.keybuy_title"
 msgstr "kupiKljuč"
+
+#. Last Stop window and desktop icon title
+#. source: Last Stop
+msgid "UI.last_stop_title"
+msgstr "Zadnja Stanica"
+
+#. Last Stop description after it is unlocked
+#. source: Your final chance to spend some Coin.
+msgid "UI.last_stop_desc"
+msgstr "Vaša zadnja prilika da potrošite Novčić."
+
+#. Last Stop header slogan
+#. source: End of the line
+msgid "UI.last_stop_tagline"
+msgstr "Kraj linije"
+
+#. Last Stop upgrade offer button
+#. source: Random High Rarity Upgrade
+msgid "UI.last_stop_upgrades"
+msgstr "Nasumično Nadogradnje Visoke Rijetkosti"
+
+#. Last Stop plugin offer button
+#. source: Random High Rarity Plugin
+msgid "UI.last_stop_plugins"
+msgstr "Nasumičan Dodatak Visoke Rijetkosti"
+
+#. Last Stop random file offer button
+#. source: Random File
+msgid "UI.last_stop_file"
+msgstr "Nasumična Datoteka"
+
+#. Last Stop coin to Beanz button
+#. source: %d Coin → %d Beanz
+#. Keep placeholders unchanged: %d
+msgid "UI.last_stop_beanz"
+msgstr "%d Novčić → %d Beanz"
+
+#. Last Stop coin price
+#. source: %d Coin
+#. Keep placeholders unchanged: %d
+msgid "UI.last_stop_cost"
+msgstr "%d Novčić"
+
+#. Last Stop upgrade picker title
+#. source: Last Stop - Pick Your Upgrade
+msgid "UI.last_stop_upgrade_title"
+msgstr "Zadnja Stanica - Odaberi Tvoje Nadogradnje"
+
+#. Last Stop plugin picker title
+#. source: Last Stop - Pick Your Plugin
+msgid "UI.last_stop_plugin_title"
+msgstr "Zadnja Stanica - Odaberi Tvoj Dodatak"
+
+#. Unlock requirement - finish a run with N Coin leftover
+#. source: Finish a run with {amount} Coin leftover
+#. Keep placeholders unchanged: {amount}
+msgid "UI.unlock_coin_leftover"
+msgstr "Završi igru s {amount} preostalih Novčića"
+
+#. Unlock reward name - Last Stop
+#. source: Last Stop
+msgid "UI.unlock_file_last_stop_reward"
+msgstr "Zadnja Stanica"
+
+#. Last Stop description before it is unlocked
+#. source: Your final chance to spend some Coin, or turn it into Beanz.
+msgid "UI.unlock_file_last_stop_desc"
+msgstr "Vaša zadnja prilika da potrošite Novčić, ili ih pretvorite u Beanz."
 
 #. KeyBuy buy button
 #. source: Buy a Key
@@ -4822,8 +4848,7 @@ msgstr "Nadograđeno"
 #. Health Check Pro upgrade-files tooltip
 #. source: Health Check files in the next battles drop more hearts this run.
 msgid "UI.health_check_pro_boost_tooltip"
-msgstr ""
-"Provjeru Zdravlja datoteke u sljedećim bitkama daju više srca ovoj sesiji."
+msgstr "Provjeru Zdravlja datoteke u sljedećim bitkama daju više srca ovoj sesiji."
 
 #. Health Check Pro heal tooltip
 #. source: Restore 50% of your Max HP right now.
@@ -5142,9 +5167,7 @@ msgstr "Kliknite dvaput za promjenu jezika"
 #. Desktop icon tooltip
 #. source: Double-Click to Open Link[br]Translations in the game are generously included by community contribution.
 msgid "CLICKABLE.github_translations"
-msgstr ""
-"Kliknite dvaput za otvaranje poveznicu[br]Prijevode u igri velikodušno su "
-"omogućili drugi igrači."
+msgstr "Kliknite dvaput za otvaranje poveznicu[br]Prijevode u igri velikodušno su omogućili drugi igrači."
 
 #. Desktop icon tooltip
 #. source: %.0f%% chance of Success
@@ -5424,9 +5447,7 @@ msgstr "Bodovi"
 #. Run stats panel row
 #. source: Run score from clears, levels, safe folders, and a completion bonus.
 msgid "RUNSTAT.score_desc"
-msgstr ""
-"Bodovi ove sesije od čišćenja neprijatela, razine, sigurne mape, i bonus za "
-"završetak."
+msgstr "Bodovi ove sesije od čišćenja neprijatela, razine, sigurne mape, i bonus za završetak."
 
 #. Run stats panel row
 #. source: Class
@@ -5514,9 +5535,7 @@ msgstr "Ključevi sakupljeni u zadnjoj Ratnoj Mapi."
 #. Safe Folder explorer - last round Beanz tooltip
 #. source: Beanz earned in the last Battle Folder, including the Safe Folder award.
 msgid "RUNSTAT.last_round_beanz_desc"
-msgstr ""
-"Beanz-ovi zarađeni u zadnjoj Ratnoj Mapi, uključujući nagradu od Sigurnoj "
-"Mapi."
+msgstr "Beanz-ovi zarađeni u zadnjoj Ratnoj Mapi, uključujući nagradu od Sigurnoj Mapi."
 
 #. Run and last-round DPS label
 #. source: DPS
@@ -5620,6 +5639,51 @@ msgstr "vapor.exe"
 msgid "frenzy.exe"
 msgstr "bijes.exe"
 
+#. Desktop icon tooltip
+#. source: Stop Responding
+msgid "CLICKABLE.filename.stop_responding"
+msgstr "Ne reagira"
+
+#. Desktop icon tooltip
+#. source: Weehee! Toolbar
+msgid "CLICKABLE.filename.weehee_toolbar"
+msgstr "Weehee! Alatna traka"
+
+#. Desktop icon tooltip
+#. source: Every enemy on screen stops responding.
+msgid "CLICKABLE.stop_responding_warning"
+msgstr "Svaki neprijatelj na ekranu prestaje reagirati."
+
+#. Stop Responding window - top line. {0} is the enemy count
+#. source: {0} enemies have encountered a problem and need to close. We are sorry for the inconvenience.
+#. Keep placeholders unchanged: {0}
+msgid "CLICKABLE.stop_responding_headline"
+msgstr "{0} neprijatelja naišla su na problem i moraju se zatvoriti. Ispričavamo se zbog neugodnosti."
+
+#. Stop Responding window - lower paragraph
+#. source: If you were in the middle of something, the information you were working on might be lost.\n\nPlease tell us about this problem. An error report has been created.
+msgid "CLICKABLE.stop_responding_body"
+msgstr ""
+"Ako ste bili usred nekog posla, informacije na kojima ste radili mogle bi biti izgubljene.\n"
+"\n"
+"\n"
+"Molimo vas da nas obavijestite o ovom problemu. Izrađeno je izvješće o pogrešci."
+
+#. Stop Responding window - Send Error Report button
+#. source: Send Error Report
+msgid "CLICKABLE.stop_responding_send"
+msgstr "Pošalji izvješće o pogrešci"
+
+#. Stop Responding window - Don't Send button
+#. source: Don't Send
+msgid "CLICKABLE.stop_responding_dont_send"
+msgstr "Ne Šalji"
+
+#. Desktop icon tooltip
+#. source: Drops and hits every enemy on screen.
+msgid "CLICKABLE.weehee_warning"
+msgstr "Pada i pogađa svakog neprijatelja na ekranu."
+
 #. Vapidshare
 msgid "Vapidshare.exe"
 msgstr "Vapidshare.exe"
@@ -5662,9 +5726,9 @@ msgstr "Prazan"
 
 #. Vapor window
 #. source: {0} files failed to validate and will be reaquired.
+#. Keep placeholders unchanged: {0}
 msgid "VAPOR.validate_fail"
-msgstr ""
-"{0} datoteke nije uspjelo provjeriti valjanost i budu bile ponovno preuzete."
+msgstr "{0} datoteke nije uspjelo provjeriti valjanost i budu bile ponovno preuzete."
 
 #. Weapon driver / overclock card - name (overclocked)
 #. source: Overclocked
@@ -6313,7 +6377,7 @@ msgstr "Generiraj Ključ"
 #. Scene label
 #. screens: lem_upgrade_screen.tscn
 msgid "LemWire 4.7 - Pick Your Download"
-msgstr "LemWire 4.7 - Odaberi tvoje Preuzimanje"
+msgstr "LemWire 4.7 - Odaberi Tvoje Preuzimanje"
 
 #. Scene label
 #. screens: lem_window.tscn
@@ -6464,16 +6528,6 @@ msgid "Great, now just pick a weapon you want to start with."
 msgstr "Odlično, sada samo odaberi oružje s kojim želiš početi."
 
 #. Scene label
-#. screens: starter_folder.tscn
-msgid "Folder Evolution"
-msgstr "Evolucija Foldere"
-
-#. Scene label
-#. screens: starter_folder.tscn
-msgid "Locked Weapons - Coming Soon"
-msgstr "Zaključene Oružje - Uskoro Dostupno"
-
-#. Scene label
 #. screens: stat_list.tscn
 msgid "StatsManager V0.1b"
 msgstr "UpraviteljStatistike V0.1b"
@@ -6482,6 +6536,11 @@ msgstr "UpraviteljStatistike V0.1b"
 #. screens: stat_list.tscn
 msgid "A"
 msgstr "A"
+
+#. Scene label
+#. screens: stat_list.tscn
+msgid "Tasks Completed - 0"
+msgstr "Zadatki Završeni - 0"
 
 #. Scene label
 #. screens: stat_list.tscn
@@ -6494,6 +6553,11 @@ msgid "Installed Plugins"
 msgstr "Instalirani Dodaci"
 
 #. Scene label
+#. screens: stat_list.tscn
+msgid "C"
+msgstr "C"
+
+#. Scene label
 #. screens: stat_upgrade_item.tscn
 msgid "Firewall Size"
 msgstr "Vatrozid Veličina"
@@ -6502,46 +6566,6 @@ msgstr "Vatrozid Veličina"
 #. screens: basic_window.tscn; window.tscn
 msgid "Antivirus Survivors 2003 Professional ©"
 msgstr "Antivirusni Program Survivori 2003. Profesionalan ©"
-
-#. Scene label
-#. screens: end_screen.tscn
-msgid "Victory!"
-msgstr "Pobjeda!"
-
-#. Scene label
-#. screens: end_screen.tscn
-msgid ""
-"You did it! I'm proud of you! I hope you had fun.\n"
-"\n"
-"However I am very sorry that this is such a boring and uninspired win "
-"screen. You deserve better and you will get better - in the full release.\n"
-"\n"
-"In the meantime, enjoy trying some of the harder difficulties, go spend "
-"those Beanz on some upgrades and try out some different builds.\n"
-"\n"
-"If you had fun during this demo be sure to give it a wishlist or follow on "
-"Steam - there's so much more to come!"
-msgstr ""
-"Uspjeli ste! Ponosan sam na vas! Nadam se da ste se zabavili.\n"
-"\n"
-"Međutim, jako mi je žao što je ovo tako dosadan i neinspirativan ekran za "
-"pobjedu. Zaslužujete bolje i bit ćete bolji - u punom izdanju.\n"
-"\n"
-"U međuvremenu, uživajte u isprobavanju nekih težih razina, potrošite Beanz "
-"na neke nadogradnje i isprobajte neke različite opreme i taktike.\n"
-"\n"
-"Ako ste se zabavili tijekom ove demo verzije, svakako je dodajte na listu "
-"želja ili pratite na Steamu - bit će još puno toga!"
-
-#. Scene label
-#. screens: end_screen.tscn
-msgid "Open Steam Page"
-msgstr "Otvori Steam stranicu"
-
-#. Scene label
-#. screens: end_screen.tscn
-msgid "Exit to Menu"
-msgstr "Izlaz u izbornik"
 
 #. Scene label
 #. screens: installer_window.tscn
@@ -6555,12 +6579,8 @@ msgstr "Priprema za instalaciju…"
 
 #. Scene label
 #. screens: installer_window.tscn
-msgid ""
-"PluginInstaller is preparing to find all appropriate plugins for this "
-"application."
-msgstr ""
-"DodatakInstaler se priprema pronaći sve odgovarajuće dodatke za ovu "
-"aplikaciju."
+msgid "PluginInstaller is preparing to find all appropriate plugins for this application."
+msgstr "DodatakInstaler se priprema pronaći sve odgovarajuće dodatke za ovu aplikaciju."
 
 #. Scene label
 #. screens: installer_window.tscn
@@ -6587,14 +6607,9 @@ msgid "Start Exploring"
 msgstr "Započni istraživanje"
 
 #. Scene label
-#. screens: main_menu.tscn
+#. screens: main_menu.tscn; meta_upgrades_menu.tscn
 msgid "Upgrades"
 msgstr "Nadogradnje"
-
-#. Scene label
-#. screens: main_menu.tscn
-msgid "Statistics"
-msgstr "Statistike"
 
 #. Scene label
 #. screens: main_menu.tscn
@@ -6640,11 +6655,6 @@ msgstr ""
 
 #. Scene label
 #. screens: meta_upgrades_menu.tscn
-msgid "UpgradeManager 2003 rc2"
-msgstr "UpraviteljNadogradnje 2003 rc2"
-
-#. Scene label
-#. screens: meta_upgrades_menu.tscn
 msgid "Refund All"
 msgstr "Povrat Beanz-a za sve"
 
@@ -6654,24 +6664,14 @@ msgid "This is"
 msgstr "Ovo je"
 
 #. Scene label
-#. screens: options_menu.tscn; pause_menu.tscn; torrent_window.tscn
-msgid "Options"
-msgstr "Postavke"
-
-#. Scene label
-#. screens: options_menu.tscn
-msgid "SFX Volume"
-msgstr "Glasnoća SFX-a"
-
-#. Scene label
-#. screens: options_menu.tscn
-msgid "Back"
-msgstr "Natrag"
-
-#. Scene label
 #. screens: pause_menu.tscn
 msgid "Resume"
 msgstr "Nastavi"
+
+#. Scene label
+#. screens: pause_menu.tscn; torrent_window.tscn
+msgid "Options"
+msgstr "Postavke"
 
 #. Scene label
 #. screens: pause_menu.tscn
@@ -6686,76 +6686,6 @@ msgid ""
 msgstr ""
 "Antivirusni Program Survivori 2003. Profesionalan\n"
 "Shaun Hammond Business Solutions Ltd"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Vsync:"
-msgstr "Vsync:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Toggle"
-msgstr "Promijeni"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "FPS Cap:"
-msgstr "Ograničenje FPS-a"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Cycle"
-msgstr "Kruži"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Language:"
-msgstr "Jezik:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Window Mode:"
-msgstr "Način prikaza:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Display Zoom:"
-msgstr "Zumiranje prikaza:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "-"
-msgstr "-"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "+"
-msgstr "+"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Animation Speed:"
-msgstr "Brzina animacija:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Master Volume:"
-msgstr "Glavna glasnoća:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Music Volume:"
-msgstr "Glasnoća glazbe:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Keygen Volume:"
-msgstr "Glasnoća Ključgena:"
-
-#. Scene label
-#. screens: shop_screen.tscn
-msgid "Upgrade Shop"
-msgstr "Dućan za Nadogradnje"
 
 #. Scene label
 #. screens: sound_button.tscn
