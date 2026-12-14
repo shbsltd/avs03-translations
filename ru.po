@@ -1747,7 +1747,7 @@ msgstr "Корзина"
 #. Boss name. This is Cedar Chimp, not Caesar Chimp.
 #. source: Cedar Chimp
 msgid "BOSS.cedar.name"
-msgstr "Кедровый Шимпанзе"
+msgstr "Шимпанзе \"Сидер\""
 
 #. BOSS - name (beachball)
 #. source: Spinning Beach Ball of Death
@@ -4581,7 +4581,7 @@ msgstr "Останавливает всех видимых врагов."
 #. source: Clear {amount} enemies with Internet Cruiser
 #. Keep placeholders unchanged: {amount}
 msgid "UI.unlock_file_weehee_toolbar"
-msgstr "Убейте {amount} врагов с оружием \"Интернет Серфер\""
+msgstr "Убейте {amount} врагов с оружием \"интернет серфер\""
 
 #. UI (script-driven)
 #. source: Drops a toolbar and hits every enemy on screen.
@@ -4854,7 +4854,7 @@ msgstr "Везучие апгрейды"
 #. Last Stop upgrade offer tooltip
 #. source: Choose 1 of 3 Rare or higher stat upgrades.
 msgid "UI.last_stop_upgrades_tooltip"
-msgstr "Выберите 1 из 3 апгрейдов с редкостью \"Редкая\" и выше."
+msgstr "Выберите 1 из 3 апгрейдов с редкостью \"редкая\" и выше."
 
 #. Last Stop random file offer button
 #. source: Create Random File
@@ -4870,12 +4870,12 @@ msgstr "Создаёт случайный файл возле курсора."
 #. source: %d Coin >>> %d Beanz
 #. Keep placeholders unchanged: %d
 msgid "UI.last_stop_beanz"
-msgstr "%d монет >>> %d Баобов"
+msgstr "%d монет >>> %d баобов"
 
 #. Last Stop coin to Beanz tooltip
 #. source: Convert all remaining Coin into Beanz.
 msgid "UI.last_stop_beanz_tooltip"
-msgstr "Конвертирует все оставшиеся монеты в Баобы."
+msgstr "Конвертирует все оставшиеся монеты в баобы."
 
 #. Last Stop upgrade picker title
 #. source: Last Stop - Pick Your Upgrade
@@ -4897,7 +4897,7 @@ msgstr "Конечная"
 #. source: Your final chance to spend some Coin, or turn it into Beanz.
 msgid "UI.unlock_file_last_stop_desc"
 msgstr ""
-"Твой последний шанс потратить свои монеты, или конвертировать их в Баобы."
+"Твой последний шанс потратить свои монеты или конвертировать их в Баобы."
 
 #. KeyBuy buy button
 #. source: Buy a Key
@@ -5289,7 +5289,7 @@ msgstr "Нажмите дважды для смены языка"
 #. source: Double-Click to Open Link[br]Translations in the game are generously included by community contribution.
 msgid "CLICKABLE.github_translations"
 msgstr ""
-"Нажмите дважды для открытия[br]Переводы для этой игры были щедро "
+"Нажмите дважды для открытия[br]Переводы были щедро "
 "предоставлены сообществом игры."
 
 #. Desktop icon tooltip
