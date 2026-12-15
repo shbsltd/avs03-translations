@@ -158,7 +158,7 @@ weapon_orchestra,description,,Defeat any boss,,,,,,,,,,,击败任意BOSS,,擊敗
 weapon_paint,name,,Paint,,,,,,,,,,,画图,,小畫家,เพ้นท์,,
 weapon_paint,description,,Get Bubbles to level 25,,,,,,,,,,,将“泡泡”升至25级,,將泡泡 提升至 25 等,ใช้อาวุธ บับเบิล ถึงเลเวล 25,,
 weapon_satellite,name,,WLAN,,,,,,,,,,,WLAN,,無線網路,WLAN,,
-weapon_satellite,description,,Clear 80 GfxDiag enemies,,,,,,,,,,,清除80个“Gfx 诊断工具”,,消滅 80 個 診斷 敵人,จัดการ GfxDiag 4,000 ตัว,,
+weapon_satellite,description,,Clear 80 GfxDiag enemies,,,,,,,,,,,清除80个“Gfx 诊断工具”,,消滅 80 個 診斷 敵人,"จัดการ GfxDiag 4,000 ตัว",,
 weapon_scimitar,name,,Scimitar,,,,,,,,,,,屠龙刀,,彎刀,ซิมิทาร์,,
 weapon_scimitar,description,,"Clear 2,000 enemies with Cut",,,,,,,,,,,"使用“剪切”清除2,000个敌人",,"使用 剪下 消滅 2,000 個敵人","จัดการศัตรู 2,000 ตัวด้วยคัท",,
 weapon_sniper,name,,Sniper 1.6,,,,,,,,,,,甩狙精英 1.6,,Sniper 1.6,สไนเปอร์ 1.6,,
