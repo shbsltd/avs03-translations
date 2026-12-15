@@ -105,7 +105,7 @@ policy_v5_blue_screen_imminent,name,,Blue Screen Imminent V,,,,,,,,,,,即将蓝�
 policy_v5_blue_screen_imminent,description,,Complete Protocol V with Blue Screen Imminent,,,,,,,,,,,使用“即将蓝屏”完成协议 V,,以 即將藍屏 完成第五協定,เปิดใช้งาน บลูสกรีน อิมมิเน็นท์ และเล่นจบโปรโตคอล 5,,
 policy_v5_default_domain_policy,name,,Natasha's Wrath V,,,,,,,,,,,娜塔莎之怒 V,,Natasha的憤怒 V,นาตาช่าส์ เรธ 5,,
 policy_v5_default_domain_policy,description,,Complete Protocol V with Natasha's Wrath,,,,,,,,,,,使用“娜塔莎之怒”完成协议 V,,以 Natasha的憤怒 完成第五協定,เปิดใช้งาน นาตาช่าส์ เรธ และเล่นจบโปรโตคอล 5,,
-policy_v5_extended_support,name,,Extended Support V,,,,,,,,,,,延长支持 V,,延伸支援 V,เอ็กซ์เทนด์ ซัปพอร์ต 5ว์,,
+policy_v5_extended_support,name,,Extended Support V,,,,,,,,,,,延长支持 V,,延伸支援 V,เอ็กซ์เทนด์ ซัปพอร์ต 5,,
 policy_v5_extended_support,description,,Complete Protocol V with Extended Support,,,,,,,,,,,使用“延长支持”完成协议 V,,以 延伸支援 完成第五協定,เปิดใช้งาน เอ็กซ์เทนด์ ซัปพอร์ต และเล่นจบโปรโตคอล 5,,
 policy_v5_fatal_exception,name,,Fatal Exception V,,,,,,,,,,,致命异常 V,,致命異常 V,เฟทัล เอ็กซ์เซปชั่น 5,,
 policy_v5_fatal_exception,description,,Complete Protocol V with Fatal Exception,,,,,,,,,,,使用“致命异常”完成协议 V,,以 致命異常 完成第五協定,เปิดใช้งาน เอ็กซ์เทนด์ ซัปพอร์ต และเล่นจบโปรโตคอล 5,,
