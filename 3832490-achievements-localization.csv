@@ -144,7 +144,7 @@ weapon_cruiser,description,,Clear 200 Internet Crawler enemies,,,,,,,,,,,清除2
 weapon_email,name,,Email,,,,,,,,,,,电子邮件,,Email,อีเมล,,
 weapon_email,description,,Open 80 .zip files,,,,,,,,,,,打开80个“.zip”文件,,開啟 80 個 .zip 檔案,แตกไฟล์ Zip 80 ครั้ง,,
 weapon_fontart,name,,FontArt,,,,,,,,,,,艺术字,,文字藝術,ฟอนท์อาร์ต,,
-weapon_fontart,description,,Open 12 .jpeg files,,,,,,,,,,,打开12个“.jpeg”文件,,開啟 12 個 .jpeg 檔案,เปิดไฟล์ .jpg 12 ครั้ง,,
+weapon_fontart,description,,Open 12 .jpeg files,,,,,,,,,,,打开12个“.jpeg”文件,,開啟 12 個 .jpeg 檔案,เปิดไฟล์ .jpeg 12 ครั้ง,,
 weapon_fraps,name,,Frames,,,,,,,,,,,帧数,,幀數,เฟรมส์,,
 weapon_fraps,description,,Crit 80 times,,,,,,,,,,,打出80次暴击,,暴擊 80 次,โจมตีคริ 80 ครั้ง,,
 weapon_hitmarkers,name,,HaD: DoCK,,,,,,,,,,,荣誉黎明 3,,HaD: DoCK,HaD: DoCK,,
