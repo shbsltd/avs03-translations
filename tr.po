@@ -4046,7 +4046,7 @@ msgstr "{amount} eklenti kur"
 #. source: Collect {amount} Keys in a single run
 #. Keep placeholders unchanged: {amount}
 msgid "UI.unlock_collect_keys_run"
-msgstr "Tek bir oturumda {amount} Anahtar topla."
+msgstr "Tek bir oturumda {amount} Anahtar topla"
 
 #. Unlock requirement - collect N Keys lifetime
 #. source: Collect {amount} Keys
@@ -4058,7 +4058,7 @@ msgstr "{amount} Anahtar topla"
 #. source: Collect {amount} Coin
 #. Keep placeholders unchanged: {amount}
 msgid "UI.unlock_collect_coin"
-msgstr "{amount} Jeton topla."
+msgstr "{amount} Jeton topla"
 
 #. Unlock requirement - take N damage lifetime
 #. source: Take {amount} damage
@@ -4203,7 +4203,7 @@ msgstr "10 defa öl"
 #. source: Collect {amount} Coin in a single run
 #. Keep placeholders unchanged: {amount}
 msgid "UI.unlock_widget_nos"
-msgstr "Bir oturumda {amount} Jeton topla."
+msgstr "Bir oturumda {amount} Jeton topla"
 
 #. UI (script-driven)
 #. source: Temporarily boost cursor speed for a short burst.
@@ -4323,7 +4323,7 @@ msgstr "Efsanevi Kurulum Sihirbazı"
 #. UI (script-driven)
 #. source: Defeat a Plus! enemy in 10 seconds
 msgid "UI.unlock_file_morgan_av"
-msgstr "Bir Plus! düşmanını 10 saniyede yenin"
+msgstr "Bir Plus! düşmanını 10 saniyede yen"
 
 #. UI (script-driven)
 #. source: Install Morgan Antivirus to raise difficulty and spawn extra Plus! enemies.
@@ -6153,7 +6153,7 @@ msgstr "RAM İndirici Profesyonel Sürüm (Yasal)"
 #. Scene label
 #. screens: download_ram_window.tscn
 msgid "Your RAM is now downloading..."
-msgstr "RAM indiriliyor…"
+msgstr "RAM indiriliyor..."
 
 #. Scene label
 #. screens: keygen_window.tscn
@@ -6213,7 +6213,7 @@ msgstr "!!! !! KAZANDIN KAZANDIN KAZANDIN!!! !!!"
 #. Scene label
 #. screens: spam_ad_4.tscn
 msgid "FREE AVDs CLI..."
-msgstr "ÜCRETSİZ AVD'ler İÇİN TIK…"
+msgstr "ÜCRETSİZ AVD'ler İÇİN TIK..."
 
 #. Scene label
 #. screens: spam_ad_5.tscn
@@ -6228,7 +6228,7 @@ msgstr "UCUZ YAZICI BİR TIK UZAKTA"
 #. Scene label
 #. screens: spam_ad_7.tscn
 msgid "Before you go, did you kno.."
-msgstr "Ayrılmadan önce, biliyor m…"
+msgstr "Ayrılmadan önce, biliyor m..."
 
 #. Scene label
 #. screens: spam_ad_8.tscn
@@ -6238,7 +6238,7 @@ msgstr "Hey ŞAPŞAL!!"
 #. Scene label
 #. screens: spam_ad_9.tscn
 msgid "UH OHHHHHHHHH WARNING YOU MIG..."
-msgstr "EYVAHHHHHHHHH UYARI SENDE ŞU…"
+msgstr "EYVAHHHHHHHHH UYARI SENDE ŞU..."
 
 #. Scene label
 #. screens: spam_ad_10.tscn
@@ -6288,7 +6288,7 @@ msgstr "SAĞLIK KRİTİK SEVİYEDE!"
 #. Scene label
 #. screens: starter_folder.tscn
 msgid "Welcome..."
-msgstr "Hoş geldin…"
+msgstr "Hoş geldin..."
 
 #. Scene label
 #. screens: starter_folder.tscn
@@ -6303,7 +6303,7 @@ msgstr ""
 #. Scene label
 #. screens: starter_folder.tscn
 msgid "Weapons..."
-msgstr "Silahlar…"
+msgstr "Silahlar..."
 
 #. Scene label
 #. screens: starter_folder.tscn
@@ -6493,7 +6493,7 @@ msgstr "Hız"
 #. Scene label
 #. screens: torrent_window.tscn
 msgid "Downloads complete, click to continue..."
-msgstr "İndirmeler tamamlandı, devam etmek için tıkla…"
+msgstr "İndirmeler tamamlandı, devam etmek için tıkla..."
 
 #. Scene label
 #. screens: upgrade_screen.tscn
