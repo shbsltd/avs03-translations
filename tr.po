@@ -1635,10 +1635,10 @@ msgstr "dalga"
 msgid "BOSS.recycle_bin.name"
 msgstr "Geri Dönüşüm Kutusu"
 
-#. BOSS - name (bonzi)
-#. source: Caesar Chimp
-msgid "BOSS.bonzi.name"
-msgstr "Sezar Şempanzesi"
+#. Boss name. This is Cedar Chimp, not Caesar Chimp.
+#. source: Cedar Chimp
+msgid "BOSS.cedar.name"
+msgstr "Şempanze Cedar"
 
 #. BOSS - name (beachball)
 #. source: Spinning Beach Ball of Death
@@ -2216,6 +2216,7 @@ msgstr "%d KB/sn"
 
 #. UI (script-driven)
 #. source: Vapor - Validating files - {0}% complete
+#. Keep placeholders unchanged: {0}
 msgid "UI.vapor_validating"
 msgstr "Buhar - Dosyalar doğrulanıyor - %{0} tamamlandı"
 
@@ -2583,6 +2584,16 @@ msgstr "Görevler ve İstatistikler"
 #. source: Credits
 msgid "CREDITS.window_title"
 msgstr "Emeği Geçenler"
+
+#. Solitaire window - new game button
+#. source: New Game
+msgid "SOLITAIRE.new_game"
+msgstr "Yeni Oyun"
+
+#. Solitaire window - undo button
+#. source: Undo
+msgid "SOLITAIRE.undo"
+msgstr "Geri Al"
 
 #. Credits window - role title
 #. source: Development, Art, Music etc.
@@ -3741,6 +3752,37 @@ msgstr "Kazandın!"
 msgid "UI.bluescreen_text"
 msgstr "Bir sorun algılandı ve bilgisayarınızın zarar görmesini önlemek için sistem kapatıldı.\n\nCODE_HALTED: SYSTEM_COHERENCE_FAILURE\n\nBu durdur hatası ekranını ilk kez görüyorsanız, bilgisayarınızı yeniden başlatın.\nBu ekran yeniden karşınıza çıkarsa, dahili modüller zarar görmüş olabilir.\n\nLütfen yüklü bileşenlerinizin bütünlüğünü doğrulayın. Beklenmeyen davranışlar bozuk\nbellek, geçersiz paket enjeksiyonu veya yetkisiz betik yürütmesine işaret ediyor olabilir.\n\nSorun devam ederse, güvenli modda yeniden başlatın veya sistem yöneticinize başvurun.\n\nTeknik bilgiler:\nSTOP: 0x0000000d (0xFF0000Fa, 0x00000023, 0x00000022, 0x820ea23b)\n\nZorla kapatma işlemi başlatılıyor…\nÖnbellek temizlendi.\n\nDevam etmek için: {click} | İstatistikler: {tab}"
 
+#. Bluescreen retry line. {retry} is an input icon
+#. source: {retry} to retry.
+#. Keep placeholders unchanged: {retry}
+msgid "UI.bluescreen_retry"
+msgstr "Yeniden denemek için {retry}"
+
+#. Continue button tooltip on the main menu
+#. source: Continue from your last Restore Point.
+msgid "UI.continue_run"
+msgstr "Son Yedekleme Noktası'ndan devam et."
+
+#. Pause menu quit tooltip when a run save exists
+#. source: Restore Point created at last opened Safe Folder.
+msgid "UI.pause_exit_saved"
+msgstr "Son açılan Güvenli Dosya'da Yedekleme Noktası oluşturuldu."
+
+#. Pause menu quit tooltip when no run save exists
+#. source: Quit and lose this run's progress. Reach the next Safe Folder to create a Restore Point.
+msgid "UI.pause_exit_lost"
+msgstr "Çıkış yap ve bu oturumundaki ilerlemeni kaybet. Bir sonraki Güvenli Klasör'e oluşarak Yedekleme Noktası oluştur."
+
+#. Safe folder hub restore point icon name
+#. source: Restore Point
+msgid "UI.restore_point_name"
+msgstr "Yedekleme Noktası"
+
+#. Safe folder hub restore point icon tooltip
+#. source: Double-Click to quit and save this run.
+msgid "UI.restore_point_run"
+msgstr "Çıkış yapmak ve oturumu kaydetmek için çift tıkla."
+
 #. Browser address-bar caption
 #. source: Address
 msgid "UI.browser_address"
@@ -4004,7 +4046,7 @@ msgstr "{amount} eklenti kur"
 #. source: Collect {amount} Keys in a single run
 #. Keep placeholders unchanged: {amount}
 msgid "UI.unlock_collect_keys_run"
-msgstr "Tek bir oturumda {amount} Anahtar topla."
+msgstr "Tek bir oturumda {amount} Anahtar topla"
 
 #. Unlock requirement - collect N Keys lifetime
 #. source: Collect {amount} Keys
@@ -4016,7 +4058,7 @@ msgstr "{amount} Anahtar topla"
 #. source: Collect {amount} Coin
 #. Keep placeholders unchanged: {amount}
 msgid "UI.unlock_collect_coin"
-msgstr "{amount} Jeton topla."
+msgstr "{amount} Jeton topla"
 
 #. Unlock requirement - take N damage lifetime
 #. source: Take {amount} damage
@@ -4035,6 +4077,12 @@ msgstr "{amount} defa kafadan vur"
 #. Keep placeholders unchanged: {amount}
 msgid "UI.unlock_apply_heat"
 msgstr "Düşmanlara {amount} Hararet yükü uygula."
+
+#. UI (script-driven)
+#. source: Apply {amount} Lag stacks to enemies
+#. Keep placeholders unchanged: {amount}
+msgid "UI.unlock_apply_lag"
+msgstr "Düşmanlara {amount} Gecikme yükü uygula"
 
 #. Unlock requirement - reach 2x Processing Speed
 #. source: Reach 2.00× Processing Speed
@@ -4144,7 +4192,7 @@ msgstr "{protocol} veya üzerinde bir zorlukta {amount}. tura ulaş."
 #. source: Heal {amount} HP total
 #. Keep placeholders unchanged: {amount}
 msgid "UI.unlock_plugin_big_hp_regen_boost"
-msgstr "Toplamda {amount} iyileştir"
+msgstr "Toplamda {amount} Can iyileştir"
 
 #. UI (script-driven)
 #. source: Die 10 times
@@ -4155,7 +4203,7 @@ msgstr "10 defa öl"
 #. source: Collect {amount} Coin in a single run
 #. Keep placeholders unchanged: {amount}
 msgid "UI.unlock_widget_nos"
-msgstr "Bir oturumda {amount} Jeton topla."
+msgstr "Bir oturumda {amount} Jeton topla"
 
 #. UI (script-driven)
 #. source: Temporarily boost cursor speed for a short burst.
@@ -4275,12 +4323,34 @@ msgstr "Efsanevi Kurulum Sihirbazı"
 #. UI (script-driven)
 #. source: Defeat a Plus! enemy in 10 seconds
 msgid "UI.unlock_file_morgan_av"
-msgstr "Bir Plus! düşmanını 10 saniyede yenin"
+msgstr "Bir Plus! düşmanını 10 saniyede yen"
 
 #. UI (script-driven)
 #. source: Install Morgan Antivirus to raise difficulty and spawn extra Plus! enemies.
 msgid "UI.unlock_file_morgan_av_desc"
 msgstr "Zorluğu yükseltmek ve daha fazla Plus! düşmanı çıkarmak için Morgan Antivirüsü yükle."
+
+#. UI (script-driven)
+#. source: Apply {amount} Lag stacks to enemies
+#. Keep placeholders unchanged: {amount}
+msgid "UI.unlock_file_stop_responding"
+msgstr "Düşmanlara {amount} Gecikme yükü uygula"
+
+#. UI (script-driven)
+#. source: Freezes every enemy on screen.
+msgid "UI.unlock_file_stop_responding_desc"
+msgstr "Ekrandaki düşmanların tümünü dondurur."
+
+#. UI (script-driven)
+#. source: Clear {amount} enemies with Internet Cruiser
+#. Keep placeholders unchanged: {amount}
+msgid "UI.unlock_file_weehee_toolbar"
+msgstr "İnternet Tarayıcısı ile {amount} düşman temizle"
+
+#. UI (script-driven)
+#. source: Drops a toolbar and hits every enemy on screen.
+msgid "UI.unlock_file_weehee_toolbar_desc"
+msgstr "Araç çubuğu düşürerek ekrandaki tüm düşmanlara hasar verir."
 
 #. UI (script-driven)
 #. source: Bonus Beanz
@@ -4522,6 +4592,68 @@ msgstr "{policy} etkinken Protokol V'i tamamla."
 #. source: keyBuy
 msgid "UI.keybuy_title"
 msgstr ""
+
+#. Last Stop window and desktop icon title
+#. source: Last Stop
+msgid "UI.last_stop_title"
+msgstr "Son Durak"
+
+#. Last Stop description after it is unlocked
+#. source: Your final chance to spend some Coin.
+msgid "UI.last_stop_desc"
+msgstr "Jetonlarını harcamak için son şansın."
+
+#. Last Stop upgrade offer button
+#. source: Lucky Upgrades
+msgid "UI.last_stop_upgrades"
+msgstr "Şanslı Yükseltmeler"
+
+#. Last Stop upgrade offer tooltip
+#. source: Choose 1 of 3 Rare or higher stat upgrades.
+msgid "UI.last_stop_upgrades_tooltip"
+msgstr "Üç Nadir ya da daha iyi yükseltmeden birini seç."
+
+#. Last Stop random file offer button
+#. source: Create Random File
+msgid "UI.last_stop_file"
+msgstr "Rastgele Dosya Oluştur"
+
+#. Last Stop random file offer tooltip
+#. source: Drop a random Battle File beside you.
+msgid "UI.last_stop_file_tooltip"
+msgstr "Yanına rastgele bir Savaş Dosyası düşer."
+
+#. Last Stop coin to Beanz button
+#. source: %d Coin >>> %d Beanz
+#. Keep placeholders unchanged: %d
+msgid "UI.last_stop_beanz"
+msgstr "%d Jeton >>> %d Beanz"
+
+#. Last Stop coin to Beanz tooltip
+#. source: Convert all remaining Coin into Beanz.
+msgid "UI.last_stop_beanz_tooltip"
+msgstr "Kalan tüm Jetonlarını Beanz'e çevir."
+
+#. Last Stop upgrade picker title
+#. source: Last Stop - Pick Your Upgrade
+msgid "UI.last_stop_upgrade_title"
+msgstr "Son Durak - Yükseltmeni Seç"
+
+#. Unlock requirement - finish a run with N Coin leftover
+#. source: Finish a run with {amount} Coin leftover
+#. Keep placeholders unchanged: {amount}
+msgid "UI.unlock_coin_leftover"
+msgstr "Bir oturumu {amount} Jeton artırarak tamamla"
+
+#. Unlock reward name - Last Stop
+#. source: Last Stop
+msgid "UI.unlock_file_last_stop_reward"
+msgstr "Son Durak"
+
+#. Last Stop description before it is unlocked
+#. source: Your final chance to spend some Coin, or turn it into Beanz.
+msgid "UI.unlock_file_last_stop_desc"
+msgstr "Jetonlarını harcamak ya da Beanz'e çevirmek için son şansın."
 
 #. KeyBuy buy button
 #. source: Buy a Key
@@ -5376,6 +5508,47 @@ msgstr "buhar.exe"
 msgid "frenzy.exe"
 msgstr "curcuna.exe"
 
+#. Desktop icon tooltip
+#. source: Stop Responding
+msgid "CLICKABLE.filename.stop_responding"
+msgstr "Yanıt Vermeyi Durdur"
+
+#. Desktop icon tooltip
+#. source: Weehee! Toolbar
+msgid "CLICKABLE.filename.weehee_toolbar"
+msgstr "Weehee! Araç Çubuğu"
+
+#. Desktop icon tooltip
+#. source: Every enemy on screen stops responding.
+msgid "CLICKABLE.stop_responding_warning"
+msgstr "Ekrandaki tüm düşmanlar yanıt vermeyi durdurur."
+
+#. Stop Responding window - top line. {0} is the enemy count
+#. source: {0} enemies have encountered a problem and need to close. We are sorry for the inconvenience.
+#. Keep placeholders unchanged: {0}
+msgid "CLICKABLE.stop_responding_headline"
+msgstr "{0} adet düşman bir sorunla karşılaştı ve kapatılmaları gerekiyor. Bu durumdan dolayı özür dileriz."
+
+#. Stop Responding window - lower paragraph
+#. source: If you were in the middle of something, the information you were working on might be lost.\n\nPlease tell us about this problem. An error report has been created.
+msgid "CLICKABLE.stop_responding_body"
+msgstr "İşiniz yarım kaldıysa, üzerinde çalıştığınız bilgiler kaybolmuş olabilir.\n\nLütfen bu sorunu bize bildirin. Bir hata raporu oluşturuldu."
+
+#. Stop Responding window - Send Error Report button
+#. source: Send Error Report
+msgid "CLICKABLE.stop_responding_send"
+msgstr "Hata Raporu Gönder"
+
+#. Stop Responding window - Don't Send button
+#. source: Don't Send
+msgid "CLICKABLE.stop_responding_dont_send"
+msgstr "Gönderme"
+
+#. Desktop icon tooltip
+#. source: Drops and hits every enemy on screen.
+msgid "CLICKABLE.weehee_warning"
+msgstr "Düşer ve ekrandaki tüm düşmanlara hasar verir."
+
 #. Vapidshare
 msgid "Vapidshare.exe"
 msgstr ""
@@ -5418,6 +5591,7 @@ msgstr "Boş"
 
 #. Vapor window
 #. source: {0} files failed to validate and will be reaquired.
+#. Keep placeholders unchanged: {0}
 msgid "VAPOR.validate_fail"
 msgstr "{0} dosya doğrulama işleminde başarısız oldu ve yeniden edinilecek."
 
@@ -5979,7 +6153,7 @@ msgstr "RAM İndirici Profesyonel Sürüm (Yasal)"
 #. Scene label
 #. screens: download_ram_window.tscn
 msgid "Your RAM is now downloading..."
-msgstr "RAM indiriliyor…"
+msgstr "RAM indiriliyor..."
 
 #. Scene label
 #. screens: keygen_window.tscn
@@ -6039,7 +6213,7 @@ msgstr "!!! !! KAZANDIN KAZANDIN KAZANDIN!!! !!!"
 #. Scene label
 #. screens: spam_ad_4.tscn
 msgid "FREE AVDs CLI..."
-msgstr "ÜCRETSİZ AVD'ler İÇİN TIK…"
+msgstr "ÜCRETSİZ AVD'ler İÇİN TIK..."
 
 #. Scene label
 #. screens: spam_ad_5.tscn
@@ -6054,7 +6228,7 @@ msgstr "UCUZ YAZICI BİR TIK UZAKTA"
 #. Scene label
 #. screens: spam_ad_7.tscn
 msgid "Before you go, did you kno.."
-msgstr "Ayrılmadan önce, biliyor m…"
+msgstr "Ayrılmadan önce, biliyor m..."
 
 #. Scene label
 #. screens: spam_ad_8.tscn
@@ -6064,7 +6238,7 @@ msgstr "Hey ŞAPŞAL!!"
 #. Scene label
 #. screens: spam_ad_9.tscn
 msgid "UH OHHHHHHHHH WARNING YOU MIG..."
-msgstr "EYVAHHHHHHHHH UYARI SENDE ŞU…"
+msgstr "EYVAHHHHHHHHH UYARI SENDE ŞU..."
 
 #. Scene label
 #. screens: spam_ad_10.tscn
@@ -6114,7 +6288,7 @@ msgstr "SAĞLIK KRİTİK SEVİYEDE!"
 #. Scene label
 #. screens: starter_folder.tscn
 msgid "Welcome..."
-msgstr "Hoş geldin…"
+msgstr "Hoş geldin..."
 
 #. Scene label
 #. screens: starter_folder.tscn
@@ -6129,22 +6303,12 @@ msgstr ""
 #. Scene label
 #. screens: starter_folder.tscn
 msgid "Weapons..."
-msgstr "Silahlar…"
+msgstr "Silahlar..."
 
 #. Scene label
 #. screens: starter_folder.tscn
 msgid "Great, now just pick a weapon you want to start with."
 msgstr "Harika, şimdi yalnızca hangi silahla başlamak istediğini seç."
-
-#. Scene label
-#. screens: starter_folder.tscn
-msgid "Folder Evolution"
-msgstr "Klasör Evrimi"
-
-#. Scene label
-#. screens: starter_folder.tscn
-msgid "Locked Weapons - Coming Soon"
-msgstr "Kilitli Silahlar - Çok Yakında"
 
 #. Scene label
 #. screens: stat_list.tscn
@@ -6158,6 +6322,11 @@ msgstr ""
 
 #. Scene label
 #. screens: stat_list.tscn
+msgid "Tasks Completed - 0"
+msgstr "Tamamlanan Görevler - 0"
+
+#. Scene label
+#. screens: stat_list.tscn
 msgid "B"
 msgstr ""
 
@@ -6165,6 +6334,11 @@ msgstr ""
 #. screens: stat_list.tscn
 msgid "Installed Plugins"
 msgstr "Yüklü Eklentiler"
+
+#. Scene label
+#. screens: stat_list.tscn
+msgid "C"
+msgstr ""
 
 #. Scene label
 #. screens: stat_upgrade_item.tscn
@@ -6175,26 +6349,6 @@ msgstr "Güvenlik Duvarı Boyutu"
 #. screens: basic_window.tscn; window.tscn
 msgid "Antivirus Survivors 2003 Professional ©"
 msgstr ""
-
-#. Scene label
-#. screens: end_screen.tscn
-msgid "Victory!"
-msgstr "Zafer!"
-
-#. Scene label
-#. screens: end_screen.tscn
-msgid "You did it! I'm proud of you! I hope you had fun.\n\nHowever I am very sorry that this is such a boring and uninspired win screen. You deserve better and you will get better - in the full release.\n\nIn the meantime, enjoy trying some of the harder difficulties, go spend those Beanz on some upgrades and try out some different builds.\n\nIf you had fun during this demo be sure to give it a wishlist or follow on Steam - there's so much more to come!"
-msgstr "Başardın! Seninle gurur duyuyorum! Umarım eğlenmişsindir.\n\nAncak kazanma ekranı sıkıcı ve sönük olduğu için çok üzgünüm. Daha iyisini hak ediyorsun ve alacaksın da, tam sürümde.\n\nBu sırada, sonraki zorlukları denemenin tadını çıkar ve “Bean”lerini harcayarak yükseltmeler yapıp farklı oynanış stillerini keşfet.\n\nEğer bu demo eğlenceli geldiyse oyunu Steam'de istek listene eklemeyi veya takip etmeyi unutma, daha fazlası gelecek!"
-
-#. Scene label
-#. screens: end_screen.tscn
-msgid "Open Steam Page"
-msgstr "Steam Sayfasını Aç"
-
-#. Scene label
-#. screens: end_screen.tscn
-msgid "Exit to Menu"
-msgstr "Menü Ekranına Çık"
 
 #. Scene label
 #. screens: installer_window.tscn
@@ -6232,14 +6386,9 @@ msgid "Start Exploring"
 msgstr "Keşfetmeye Başla"
 
 #. Scene label
-#. screens: main_menu.tscn
+#. screens: main_menu.tscn; meta_upgrades_menu.tscn
 msgid "Upgrades"
 msgstr "Yükseltmeler"
-
-#. Scene label
-#. screens: main_menu.tscn
-msgid "Statistics"
-msgstr "İstatistikler"
 
 #. Scene label
 #. screens: main_menu.tscn
@@ -6263,11 +6412,6 @@ msgstr "Oynadığın için çok teşekkür ederim. Benim için anlamı büyük.\
 
 #. Scene label
 #. screens: meta_upgrades_menu.tscn
-msgid "UpgradeManager 2003 rc2"
-msgstr "YükseltmeYöneticisi 2003 rc2"
-
-#. Scene label
-#. screens: meta_upgrades_menu.tscn
 msgid "Refund All"
 msgstr "Hepsini İade Et"
 
@@ -6277,19 +6421,14 @@ msgid "This is"
 msgstr "Bu"
 
 #. Scene label
-#. screens: options_menu.tscn; pause_menu.tscn; torrent_window.tscn
-msgid "Options"
-msgstr "Seçenekler"
-
-#. Scene label
-#. screens: options_menu.tscn
-msgid "Back"
-msgstr "Geri"
-
-#. Scene label
 #. screens: pause_menu.tscn
 msgid "Resume"
 msgstr "Devam Et"
+
+#. Scene label
+#. screens: pause_menu.tscn; torrent_window.tscn
+msgid "Options"
+msgstr "Seçenekler"
 
 #. Scene label
 #. screens: pause_menu.tscn
@@ -6300,76 +6439,6 @@ msgstr "Çıkış"
 #. screens: pause_menu.tscn
 msgid "Antivirus Survivors 2003 Professional\nShaun Hammond Business Solutions Ltd"
 msgstr "Antivirus Survivors 2003 Professional\nShaun Hammond İş Çözümleri Ltd. Şti."
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Vsync:"
-msgstr ""
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Toggle"
-msgstr "Aç/Kapa"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "FPS Cap:"
-msgstr "FPS Sınırı:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Cycle"
-msgstr "Döngü"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Language:"
-msgstr "Dil:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Window Mode:"
-msgstr "Pencere Modu:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Display Zoom:"
-msgstr "Ekran Yakınlaştırması:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "-"
-msgstr ""
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "+"
-msgstr ""
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Animation Speed:"
-msgstr "Animasyon Hızı:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Master Volume:"
-msgstr "Ana Ses:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Music Volume:"
-msgstr "Müzik Sesi:"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Keygen Volume:"
-msgstr "Keygen Sesi:"
-
-#. Scene label
-#. screens: shop_screen.tscn
-msgid "Upgrade Shop"
-msgstr "Yükseltme Dükkanı"
 
 #. Scene label
 #. screens: sound_button.tscn
@@ -6424,7 +6493,7 @@ msgstr "Hız"
 #. Scene label
 #. screens: torrent_window.tscn
 msgid "Downloads complete, click to continue..."
-msgstr "İndirmeler tamamlandı, devam etmek için tıkla…"
+msgstr "İndirmeler tamamlandı, devam etmek için tıkla..."
 
 #. Scene label
 #. screens: upgrade_screen.tscn
