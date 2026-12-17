@@ -4192,7 +4192,7 @@ msgstr "{protocol} veya üzerinde bir zorlukta {amount}. tura ulaş."
 #. source: Heal {amount} HP total
 #. Keep placeholders unchanged: {amount}
 msgid "UI.unlock_plugin_big_hp_regen_boost"
-msgstr "Toplamda {amount} iyileştir"
+msgstr "Toplamda {amount} Can iyileştir"
 
 #. UI (script-driven)
 #. source: Die 10 times
