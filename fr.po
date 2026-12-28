@@ -1,10 +1,15 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Antivirus Survivors 2003\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
 
 #. Class select - name (brick)
 #. source: Brick
@@ -14,7 +19,13 @@ msgstr "Brique"
 #. Class select - description (brick)
 #. source: Add +40 Max HP.\nAdd +12 Armo(u)r.\nMultiply Cursor Speed 0.8x.\nMultiply Weapon Damage 0.85x.\nMultiply Weapon Damage 1.1x when taking Damage (Lasts 8s, stacks up to 3).
 msgid "CLASS.brick.description"
-msgstr "+40 PV.\n+12 protection.\n0.8x vitesse curseur.\n0.85x dégâts.\n1.1x dégâts lors de dégâts subis (pendant 8s, max. 3x)"
+msgstr ""
+"Points de vie +40 PV\n"
+"Protections +12\n"
+"Vitesse de base du curseur : -20 % \n"
+"Dégâts de base : -15 %\n"
+"Dégâts infligés de +10 % lors de dégâts subis (pendant 8 secondes, 30 % "
+"maximum)"
 
 #. Class select - name (default)
 #. source: Default
@@ -24,7 +35,9 @@ msgstr "Standard"
 #. Class select - description (default)
 #. source: No class bonuses or penalties.\nBalanced baseline cursor.
 msgid "CLASS.default.description"
-msgstr "Aucun bonus ni malus de classe.\nPointeur de base équilibré."
+msgstr ""
+"Aucun bonus ni malus de classe.\n"
+"Pointeur de base équilibré."
 
 #. Class select - name (null)
 #. source: Null
@@ -34,7 +47,11 @@ msgstr ""
 #. Class select - description (null)
 #. source: Reduce Max HP -25.\nAdd +8 Packet Loss.\nMultiply Luck 1.5x.\nMultiply Weapon Damage 0.9x.
 msgid "CLASS.null.description"
-msgstr "-25 PV.\n+8 perte de paquets.\n1.5x chance.\n0.9x dégâts."
+msgstr ""
+"Points de vie de base : -25 PV\n"
+"+8 perte de paquets\n"
+"Chance de base : +50 %\n"
+"Dégâts de base : -10%"
 
 #. Class select - name (vector)
 #. source: Vector
@@ -44,7 +61,13 @@ msgstr "Vecteur"
 #. Class select - description (vector)
 #. source: Multiply Cursor Speed 1.25x.\nAdd +15 Packet Loss.\nReduce Max HP -25.\nMultiply Weapon Damage 0.9x.\nMultiply Cursor Speed 1.25x and Refresh Speed 1.2x on Packet Loss (Lasts 4s).
 msgid "CLASS.vector.description"
-msgstr "1.25x vitesse curseur.\n+15 perte de paquets.\n-25 PV.\n0.9x dégâts.\nEn cas de perte de paquets, 1.25x vitesse curseur et 1.2x réduction temps d'attente d'attaque (pendant 4s)."
+msgstr ""
+"Vitesse de base du curseur : +25 %\n"
+"+15 perte de paquets\n"
+"Points de vie de base : -25 PV\n"
+"Dégâts : -10 %\n"
+"En cas de périphérique indisponible, la vitesse du curseur augmente de +25 %\n"
+"et l'endurance de +20 % pendant 4 secondes."
 
 #. Class select - name (breakpoint)
 #. source: Breakpoint
@@ -54,7 +77,12 @@ msgstr "Point d'arrêt"
 #. Class select - description (breakpoint)
 #. source: Increase Crit Chance +12%.\nMultiply Crit Damage 1.25x.\nReduce Max HP -15.\nMultiply Cursor Speed 0.9x.\nMultiply Weapon Damage 0.92x.
 msgid "CLASS.breakpoint.description"
-msgstr "+12% chance d'att. critique.\n1.25x dégâts critique.\n-15 PV.\n0.9x vitesse curseur.\n0.92x dégâts."
+msgstr ""
+"Chances d'attaques critiques : +12 %\n"
+"Dégâts critiques : +25 %\n"
+"Points de vie de base : -15 PV\n"
+"Vitesse de base du curseur : -10 %\n"
+"Dégâts de base : -8 %"
 
 #. Class select - name (thread)
 #. source: Thread
@@ -64,7 +92,11 @@ msgstr ""
 #. Class select - description (thread)
 #. source: Multiply Processing Speed 1.3x.\nMultiply Refresh Speed 1.12x.\nMultiply EXP Gain 1.08x.\nMultiply Weapon Damage 0.85x.
 msgid "CLASS.thread.description"
-msgstr "1.3x vitesse processeur.\n1.12x réduction temps d'attente d'attaque.\n1.08x gain d'EXP.\n0.85x dégâts."
+msgstr ""
+"Vitesse de base du processeur : +30 %\n"
+"Endurance de base : +12 %\n"
+"Gain d'EXP : +8 %.\n"
+"Dégâts de base : -15 %"
 
 #. Class select - name (admin)
 #. source: Admin
@@ -74,7 +106,13 @@ msgstr ""
 #. Class select - description (admin)
 #. source: Start with +1 Key.\nMultiply Coin Gain 1.3x.\nMultiply Pickup Range 1.3x.\nDiscount Shop Items +10%.\nMultiply Max HP 0.9x.\nMultiply Weapon Damage 0.85x.
 msgid "CLASS.admin.description"
-msgstr "+1 clé.\n1.3x gain de pièces.\n1.3x magnétisme.\n+10% réduction dans la boutique.\n0.9x PV.\n0.85x dégâts."
+msgstr ""
+"1x clé CD\n"
+"Gain de base de pièces : +30 %\n"
+"Magnétisme de base : +30 %\n"
+"+10% de réduction dans la boutique\n"
+"Dégâts de base : -15 %\n"
+"Points de vie de base : -10 PV"
 
 #. Folder evolution mode - name (chaos)
 #. source: Chaos
@@ -84,7 +122,9 @@ msgstr ""
 #. Folder evolution mode - description (chaos)
 #. source: A inconsistent unpredictable mess of difficulty. I couldn't tell you what to expect.
 msgid "EVO.chaos.description"
-msgstr "Une difficulté chaotique et imprévisible : impossible de savoir à quoi s’attendre"
+msgstr ""
+"Une difficulté chaotique et imprévisible : impossible de savoir à quoi "
+"s'attendre."
 
 #. Folder evolution mode - name (linear)
 #. source: Linear
@@ -94,7 +134,7 @@ msgstr "Linéaire"
 #. Folder evolution mode - description (linear)
 #. source: A consistent linear stream of more enemies being added over time.
 msgid "EVO.linear.description"
-msgstr "Le nombre d’ennemis augmente régulièrement au fil du temps"
+msgstr "Le nombre d'ennemis augmente régulièrement au fil du temps."
 
 #. Folder evolution mode - name (variable)
 #. source: Variable
@@ -104,27 +144,29 @@ msgstr ""
 #. Folder evolution mode - description (variable)
 #. source: A varied level of enemies that ramps up and down to give more moments of peace but harder increases.
 msgid "EVO.variable.description"
-msgstr "Un nombre d'ennemis qui fluctue : plus de moments de répit, mais des montées plus brutales."
+msgstr ""
+"Un nombre d'ennemis qui fluctue : plus de moments de répit, mais des montées "
+"plus brutales."
 
 #. Meta upgrade menu - description (armor)
 #. source: Adds +1 Armo(u)r per Rank.
 msgid "META.armor.description"
-msgstr "+1 protection par rang."
+msgstr "+1 protection par niveau."
 
 #. Meta upgrade menu - description (coin_gain)
 #. source: Multiply Coin Gain by an extra +1% per Rank.
 msgid "META.coin_gain.description"
-msgstr "Multiplie les gains de pièces d'un bonus de +1 % par rang."
+msgstr "Augmente les gains de pièces d'un bonus de 1 % par niveau."
 
 #. Meta upgrade menu - description (crit_chance)
 #. source: Increases Crit Chance +1% per Rank.
 msgid "META.crit_chance.description"
-msgstr "Probabilité de coup critique augmentée de +1 % par rang."
+msgstr "Probabilité de coup critique augmentée de 1 % par niveau."
 
 #. Meta upgrade menu - description (crit_damage)
 #. source: Multiply Crit Damage by an extra +2% per Rank.
 msgid "META.crit_damage.description"
-msgstr "Multiplie les dégâts critiques d'un bonus de +2 % par rang."
+msgstr "Augmente les dégâts critiques d'un bonus de 2 % par niveau."
 
 #. Meta upgrade menu - name (cursor_speed)
 #. source: Cursor Speed
@@ -134,32 +176,32 @@ msgstr "Vitesse du curseur"
 #. Meta upgrade menu - description (cursor_speed)
 #. source: Multiply Cursor Speed by an extra +1% per Rank.
 msgid "META.cursor_speed.description"
-msgstr "Multiplie la vitesse du curseur d'un bonus de +1 % par rang."
+msgstr "Augmente la vitesse du curseur d'un bonus de 1 % par niveau."
 
 #. Meta upgrade menu - description (exp_gain)
 #. source: Multiply EXP Gain by an extra +2% per Rank.
 msgid "META.exp_gain.description"
-msgstr "Multiplie les gains d'EXP d'un bonus de +2 % par rang."
+msgstr "Augmente les gains d'EXP d'un bonus de 2 % par niveau."
 
 #. Meta upgrade menu - description (health_regen)
 #. source: Adds +1 Health Regen per Rank.
 msgid "META.health_regen.description"
-msgstr "+1 PV de régénération par rang."
+msgstr "+1 PV de régénération par niveau."
 
 #. Meta upgrade menu - description (luck)
 #. source: Multiply Luck by an extra +1% per Rank.
 msgid "META.luck.description"
-msgstr "Multiplie la chance d'un bonus de +1 % par rang."
+msgstr "Augmente la chance d'un bonus de 1 % par niveau."
 
 #. Meta upgrade menu - description (magnetism)
 #. source: Multiply Magnetism by an extra +2% per Rank.
 msgid "META.magnetism.description"
-msgstr "Multiplie le magnétisme d'un bonus de +2 % par rang."
+msgstr "Augmente le magnétisme d'un bonus de 2 % par niveau."
 
 #. Meta upgrade menu - description (max_health)
 #. source: Adds +10 Max HP per Rank.
 msgid "META.max_health.description"
-msgstr "+10 PV maximaux par rang"
+msgstr "+10 PV maximaux par niveau"
 
 #. Meta upgrade menu - name (packet_loss)
 #. source: Packet Loss
@@ -169,42 +211,44 @@ msgstr "Perte de paquets"
 #. Meta upgrade menu - description (packet_loss)
 #. source: Adds +1 Packet Loss per Rank.
 msgid "META.packet_loss.description"
-msgstr "+1 perte de paquets par rang."
+msgstr ""
+"1 chance de périphérique indisponible\n"
+"supplémentaire par niveau."
 
 #. Meta upgrade menu - description (proc_speed)
 #. source: Multiply Processing Speed by an extra +1% per Rank.
 msgid "META.proc_speed.description"
-msgstr "Multiplie la vitesse de traitement d'un bonus de +1 % par rang."
+msgstr "Augmente la vitesse de traitement d'un bonus de 1 % par niveau."
 
 #. Meta upgrade menu - description (weap_amount)
 #. source: Increases Weapon Amount chance +3% per Rank.
 msgid "META.weap_amount.description"
-msgstr "Chance de tir supplémentaire augmentée de +3 % par rang."
+msgstr "Chance de tir supplémentaire augmentée de 3 % par niveau."
 
 #. Meta upgrade menu - description (weap_damage)
 #. source: Multiply Weapon Damage by an extra +2% per Rank.
 msgid "META.weap_damage.description"
-msgstr "Multiplie les dégâts des armes d'un bonus de +2 % par rang."
+msgstr "Augmente les dégâts des armes d'un bonus de 2 % par niveau."
 
 #. Meta upgrade menu - description (weap_refresh)
 #. source: Multiply Weapon Refresh by an extra +1% per Rank.
 msgid "META.weap_refresh.description"
-msgstr "Multiplie la cadence de tir des armes d'un bonus de +1 % par rang."
+msgstr "Augmente la cadence de tir des armes d'un bonus de 1 % par niveau."
 
 #. Meta upgrade menu - description (weap_repel)
 #. source: Multiply Weapon Repel by an extra +1% per Rank.
 msgid "META.weap_repel.description"
-msgstr "Multiplie la puissance des armes d'un bonus de +1 % par rang."
+msgstr "Augmente la puissance des armes d'un bonus de 1 % par niveau."
 
 #. Meta upgrade menu - description (weap_size)
 #. source: Multiply Weapon Size by an extra +1% per Rank.
 msgid "META.weap_size.description"
-msgstr "Multiplie la taille des armes d'un bonus de +1 % par rang."
+msgstr "Augmente la taille des armes d'un bonus de 1 % par niveau."
 
 #. Meta upgrade menu - description (weap_speed)
 #. source: Multiply Weapon Speed by an extra +1% per Rank.
 msgid "META.weap_speed.description"
-msgstr "Multiplie la vitesse des armes d'un bonus de +1 % par rang."
+msgstr "Augmente la vitesse des armes d'un bonus de 1 % par niveau."
 
 #. Plugin - name (armor_boost)
 #. source: Armo(u)r Boost
@@ -214,7 +258,7 @@ msgstr "Boost de protection"
 #. Plugin - description (armor_boost)
 #. source: Add +5 Armo(u)r.
 msgid "PLUGIN.armor_boost.description"
-msgstr "+5 protection."
+msgstr "5 protections supplémentaires."
 
 #. Plugin - name (armor_damage_trigger)
 #. source: Hardware IRQ
@@ -224,7 +268,9 @@ msgstr "IRQ matérielle"
 #. Plugin - description (armor_damage_trigger)
 #. source: Add +5 Armo(u)r.\nAdd +25 Packet Loss when taking Damage (Lasts 10s).
 msgid "PLUGIN.armor_damage_trigger.description"
-msgstr "Ajoute +5 protection.\nAjoute +25 perte de paquets lors de dégâts subis (pendant 10s)."
+msgstr ""
+"Ajoute 5 protections et 25 de probabilité de\n"
+"périphérique indisponible lors de dégâts subis (pendant 10s)."
 
 #. Plugin - name (armor_missing_hp)
 #. source: Last Known Good
@@ -234,7 +280,7 @@ msgstr "Dernière config valide"
 #. Plugin - description (armor_missing_hp)
 #. source: Add +1 Armo(u)r per 2% missing HP.
 msgid "PLUGIN.armor_missing_hp.description"
-msgstr "+1 protection par tranche de 2 % de PV manquants."
+msgstr "1 protection supplémentaire par tranche de 2 % de PV manquants."
 
 #. Plugin - name (big_hp_regen_boost)
 #. source: Enterprise Edition
@@ -244,17 +290,17 @@ msgstr "Édition Entreprise"
 #. Plugin - description (big_hp_regen_boost)
 #. source: Add +64 Max HP.\nAdd +12 Health Regen.
 msgid "PLUGIN.big_hp_regen_boost.description"
-msgstr "Ajoute +64 PV.\nAjoute +12 regénération de PV."
+msgstr "Ajoute 64 PV et 12 de régénération de PV."
 
 #. Plugin - name (big_wave_damage)
 #. source: Peak Hours
 msgid "PLUGIN.big_wave_damage.name"
-msgstr "Heures de pointe"
+msgstr "Grande Vague"
 
 #. Plugin - description (big_wave_damage)
 #. source: Increase Weapon Damage Multiplier +10% when opening a Big Wave.
 msgid "PLUGIN.big_wave_damage.description"
-msgstr "Augmente les dégâts des armes de +10% en ouvrant une BigWave."
+msgstr "Augmente les dégâts des armes de 10% en ouvrant BigWave."
 
 #. Plugin - name (blast_on_file_open)
 #. source: AutoPlay
@@ -264,7 +310,7 @@ msgstr "Exécution automatique"
 #. Plugin - description (blast_on_file_open)
 #. source: 25% Chance to trigger a Blast when opening a File.
 msgid "PLUGIN.blast_on_file_open.description"
-msgstr "25 % de chance de déclencher une explosion à l'ouverture d'un fichier."
+msgstr "25 % de chances de déclencher une explosion à l'ouverture d'un fichier."
 
 #. Plugin - name (chance_defrag)
 #. source: Disk Cleanup
@@ -274,7 +320,7 @@ msgstr "Nettoyage de disque"
 #. Plugin - description (chance_defrag)
 #. source: 10% Chance to perform a Defrag every 30s.
 msgid "PLUGIN.chance_defrag.description"
-msgstr "10% de chance de défragmentation toutes les 30s."
+msgstr "10 % de chances de défragmentation toutes les 30 secondes."
 
 #. Plugin - name (coin_boost)
 #. source: Coin Gain Boost
@@ -284,7 +330,7 @@ msgstr "Boost de pièces"
 #. Plugin - description (coin_boost)
 #. source: Multiply Coin Gain 1.1x.
 msgid "PLUGIN.coin_boost.description"
-msgstr "Multiplie les gains de pièces de 1.1x."
+msgstr "Augmente les gains de pièces de 10 %."
 
 #. Plugin - name (coin_drop_boost)
 #. source: Shared Folders
@@ -294,7 +340,8 @@ msgstr "Dossiers partagés"
 #. Plugin - description (coin_drop_boost)
 #. source: Increase enemy Coin Drop Chance +20%.
 msgid "PLUGIN.coin_drop_boost.description"
-msgstr "Augmente la probabilité d'apparition de pièces de +20%."
+msgstr ""
+"Augmente la probabilité d'apparition de pièces de 20 % par ennemi éliminé."
 
 #. Plugin - name (crit_chance_boost)
 #. source: Crit Chance Boost
@@ -304,7 +351,7 @@ msgstr "Boost de critique"
 #. Plugin - description (crit_chance_boost)
 #. source: Multiply Crit Chance 1.1x.
 msgid "PLUGIN.crit_chance_boost.description"
-msgstr "Multiplie les probabilités d'une attaque critique de 1.1x."
+msgstr "Augmente les probabilités d'une attaque critique de 10 %."
 
 #. Plugin - name (cursor_speed_boost)
 #. source: Cursor Speed Boost
@@ -314,7 +361,7 @@ msgstr "Boost de vitesse du curseur"
 #. Plugin - description (cursor_speed_boost)
 #. source: Multiply Cursor Speed 1.1x
 msgid "PLUGIN.cursor_speed_boost.description"
-msgstr "Multiplie la vitesse du pointeur de 1.1x."
+msgstr "Augmente la vitesse du pointeur de 10 %."
 
 #. Plugin - name (cursor_speed_damage)
 #. source: Critical Battery
@@ -324,7 +371,9 @@ msgstr "Niveau de batterie critique"
 #. Plugin - description (cursor_speed_damage)
 #. source: Increase Cursor Speed +10%.\nIncrease Cursor Speed +30% when taking Damage (Lasts 10s).
 msgid "PLUGIN.cursor_speed_damage.description"
-msgstr "Augmente la vitesse du pointeur de +10%.\nAugmente la vitesse du pointeur de +30% en cas de perte de PV (pendant 10s)."
+msgstr ""
+"Augmente la vitesse du pointeur de 10 %,\n"
+"30 % en cas de perte de PV (pendant 10 secondes)."
 
 #. Plugin - name (damage_boost)
 #. source: Weapon Damage Boost
@@ -334,7 +383,7 @@ msgstr "Boost de dégâts"
 #. Plugin - description (damage_boost)
 #. source: Multiply Weapon Damage 1.1x.
 msgid "PLUGIN.damage_boost.description"
-msgstr "Multiplie les dégâts des armes de 1.1x."
+msgstr "Multiplie les dégâts des armes par 10 % supplémentaires."
 
 #. Plugin - name (damage_level_scaling)
 #. source: Career Path
@@ -344,7 +393,9 @@ msgstr "Plan de carrière"
 #. Plugin - description (damage_level_scaling)
 #. source: Increase Weapon Damage +3% per player level.\nDecrease Max HP -1 per player level.
 msgid "PLUGIN.damage_level_scaling.description"
-msgstr "Augmente les dégâts de +3% par niveau.\nRéduit les PV de -1 par niveau."
+msgstr ""
+"Augmente les dégâts de 3 % par niveau.\n"
+"Réduit les PV de 1 par niveau."
 
 #. Plugin - name (damage_missing_hp)
 #. source: Redline
@@ -354,7 +405,7 @@ msgstr "Zone rouge"
 #. Plugin - description (damage_missing_hp)
 #. source: Increase Weapon Damage +1% per 1% missing HP.
 msgid "PLUGIN.damage_missing_hp.description"
-msgstr "Augmente les dégâts des armes de +1% pour 1% de PV manquant."
+msgstr "Augmente les dégâts des armes de 1 % pour chaque point de vie manquant."
 
 #. Plugin - name (damage_speed_crit)
 #. source: Performance Options
@@ -364,7 +415,11 @@ msgstr "Options de performances"
 #. Plugin - description (damage_speed_crit)
 #. source: Increase Weapon Damage +10%.\nIncrease Refresh Speed +10%.\nIncrease Crit Chance +5%.\nIncrease Crit Damage +15%.
 msgid "PLUGIN.damage_speed_crit.description"
-msgstr "Dégâts des armes +10 %\nVitesse de recharge +10 %\nChances de coup critique +5 %\nDégâts critiques +15 %"
+msgstr ""
+"Dégâts des armes +10 %\n"
+"Vitesse de recharge +10 %\n"
+"Chances de coup critique +5 %\n"
+"Dégâts critiques +15 %"
 
 #. Plugin - name (defrag_on_safe_folder)
 #. source: Startup Folder
@@ -384,7 +439,7 @@ msgstr "Double cœur"
 #. Plugin - description (dual_core)
 #. source: Multiply Processing Speed 2.0x.
 msgid "PLUGIN.dual_core.description"
-msgstr "Multiplie la vitesse du processeur de 2.0x."
+msgstr "Multiplie la vitesse du processeur par deux."
 
 #. Plugin - name (heal_on_crit)
 #. source: Retry
@@ -394,7 +449,8 @@ msgstr "Réessayer"
 #. Plugin - description (heal_on_crit)
 #. source: 5% Chance to Heal when landing a Crit.
 msgid "PLUGIN.heal_on_crit.description"
-msgstr "Chance de 5% de regéneration lors de dégâts subis."
+msgstr ""
+"5 % de chances supplémentaires de régénération de PV lors de dégâts subis."
 
 #. Plugin - name (hp_boost)
 #. source: Max HP Boost
@@ -404,7 +460,7 @@ msgstr "Boost de PV max"
 #. Plugin - description (hp_boost)
 #. source: Add +15 Max HP.
 msgid "PLUGIN.hp_boost.description"
-msgstr "+15 PV max."
+msgstr "15 PV maximum supplémentaires."
 
 #. Plugin - name (hp_on_heal)
 #. source: AutoRecover
@@ -414,17 +470,21 @@ msgstr "Récupération automatique"
 #. Plugin - description (hp_on_heal)
 #. source: 7% Chance to Add +3 Max HP when Healed. (5s Cooldown).
 msgid "PLUGIN.hp_on_heal.description"
-msgstr "7% de chance d'ajouter +3 PV max quand tu es soigné (5s temps d'attente)."
+msgstr ""
+"7 % de chances supplémentaires d'ajouter\n"
+"3 PV max lors d'un soin (5 secondes de temps d'attente)."
 
 #. Plugin - name (locate_pointer)
 #. source: Locate Pointer
 msgid "PLUGIN.locate_pointer.name"
-msgstr "Aidez-moi !"
+msgstr "Localiser le pointeur"
 
 #. Plugin - description (locate_pointer)
 #. source: Trigger a Blast when taking damage (20s cooldown, reduced per stack).
 msgid "PLUGIN.locate_pointer.description"
-msgstr "Cause une explosion lors de dégâts subis (20s temps d'attente)."
+msgstr ""
+"Cause une explosion lors de dégâts subis\n"
+"(20 secondes de temps d'attente)."
 
 #. Plugin - name (luck_boost)
 #. source: Luck Boost
@@ -434,17 +494,20 @@ msgstr "Boost de chance"
 #. Plugin - description (luck_boost)
 #. source: Multiply Luck 1.1x.
 msgid "PLUGIN.luck_boost.description"
-msgstr "Multiplie la chance de 1.1x."
+msgstr "Multiplie la chance par 10 % supplémentaires."
 
 #. Plugin - name (luck_reroll)
 #. source: Lucky Break
 msgid "PLUGIN.luck_reroll.name"
-msgstr "Coup de chance"
+msgstr "Relance chanceuse"
 
 #. Plugin - description (luck_reroll)
 #. source: Increase Luck +12%.\nIncrease Luck +25% on Rerolls (Lasts 10s).
 msgid "PLUGIN.luck_reroll.description"
-msgstr "Augmente la chance de +12%.\nAugmente la chance de +25% en cas de nouv. sélection (pendant 10s)."
+msgstr ""
+"Augmente la chance de 12 %.\n"
+"Augmente la chance de 25 % en cas de nouvelle sélection\n"
+"(pendant 10 secondes)."
 
 #. Plugin - name (luck_zip_boost)
 #. source: Compressed Folders
@@ -454,7 +517,7 @@ msgstr "Dossiers compressés"
 #. Plugin - description (luck_zip_boost)
 #. source: Increase Luck +3% when successfully opening a Zip File.
 msgid "PLUGIN.luck_zip_boost.description"
-msgstr "Augmente la chance de +3% après extraction d'un dossier compressé."
+msgstr "Augmente la chance de 3 % après extraction d'un dossier compressé."
 
 #. Plugin - name (lucky_when_hurt)
 #. source: Lucky When Hurt
@@ -464,7 +527,9 @@ msgstr "Chanceux dans le malheur"
 #. Plugin - description (lucky_when_hurt)
 #. source: Multiply Luck 2.0x when taking Damage (Lasts 6s).
 msgid "PLUGIN.lucky_when_hurt.description"
-msgstr "Multiplie la chance de 2.0x lors de dégâts subis (pendant 6s)."
+msgstr ""
+"Multiplie la chance par deux lors de dégâts subis\n"
+"pendant 6 secondes."
 
 #. Plugin - name (magnetism_boost)
 #. source: Magnetism Boost
@@ -474,7 +539,7 @@ msgstr "Boost de magnétisme"
 #. Plugin - description (magnetism_boost)
 #. source: Multiply Magnetism 1.1x.
 msgid "PLUGIN.magnetism_boost.description"
-msgstr "Multiplie le magnétisme de 1.1x."
+msgstr "Multiplie le magnétisme par 10 % supplémentaires."
 
 #. Plugin - name (packet_loss_boost)
 #. source: Packet Loss Boost
@@ -484,7 +549,7 @@ msgstr "Boost de perte de paquets"
 #. Plugin - description (packet_loss_boost)
 #. source: Add +6 Packet Loss.
 msgid "PLUGIN.packet_loss_boost.description"
-msgstr "+6 perte de paquets."
+msgstr "Ajoute 6 chances de périphérique indisponible."
 
 #. Plugin - name (processing_speed_boost)
 #. source: Processing Speed Boost
@@ -494,7 +559,7 @@ msgstr "Boost de vitesse de traitement"
 #. Plugin - description (processing_speed_boost)
 #. source: Multiply Processing Speed 1.1x.
 msgid "PLUGIN.processing_speed_boost.description"
-msgstr "Multiplie la vitesse du processeur de 1.1x."
+msgstr "Multiplie la vitesse du processeur par 10 % supplémentaires."
 
 #. Plugin - name (regen_boost)
 #. source: Health Regen Boost
@@ -504,7 +569,7 @@ msgstr "Boost de régénération"
 #. Plugin - description (regen_boost)
 #. source: Add +5 Health Regen.
 msgid "PLUGIN.regen_boost.description"
-msgstr "Ajoute +5 de régénération de PV."
+msgstr "Ajoute 5 de régénération de PV."
 
 #. Plugin - name (shop_discount_10)
 #. source: Coupon Code
@@ -514,7 +579,7 @@ msgstr "Code promo"
 #. Plugin - description (shop_discount_10)
 #. source: Discount Shop Items +10%.
 msgid "PLUGIN.shop_discount_10.description"
-msgstr "+10 % de réduction en boutique."
+msgstr "10 % de réduction en boutique."
 
 #. Plugin - name (shop_discount_25)
 #. source: Volume License
@@ -524,17 +589,19 @@ msgstr "Licence en volume"
 #. Plugin - description (shop_discount_25)
 #. source: Discount Shop Items +25%.
 msgid "PLUGIN.shop_discount_25.description"
-msgstr "+25 % de réduction en boutique."
+msgstr "25 % de réduction en boutique."
 
 #. Plugin - name (slow_but_strong)
 #. source: Rau und Stark
 msgid "PLUGIN.slow_but_strong.name"
-msgstr ""
+msgstr "Mollasson mais fort"
 
 #. Plugin - description (slow_but_strong)
 #. source: Multiply Weapon Damage 1.25x.\nReduce Cursor Speed -10%.
 msgid "PLUGIN.slow_but_strong.description"
-msgstr "Multiplie les dégâts de 1.25x.\nRéduit la vitesse du curseur de -10%."
+msgstr ""
+"Multiplie les dégâts par 25 % supplémentaires.\n"
+"Réduit la vitesse du curseur de 10 %."
 
 #. Plugin - name (smart_recovery)
 #. source: Smart Recovery
@@ -544,7 +611,9 @@ msgstr "Récupération intelligente"
 #. Plugin - description (smart_recovery)
 #. source: Add +10 Max HP.\nHeal 25% of Max HP when opening a Safe Folder.
 msgid "PLUGIN.smart_recovery.description"
-msgstr "Ajoute +10 PV.\nRégénère 25% des PV maxi en ouvrant un dossier sécurisé."
+msgstr ""
+"Ajoute 10 PV.\n"
+"Régénère 25 % des PV maxi en ouvrant un dossier sécurisé."
 
 #. Plugin - name (weapon_speed_boost)
 #. source: Weapon Speed Boost
@@ -554,7 +623,7 @@ msgstr "Boost de vitesse des armes"
 #. Plugin - description (weapon_speed_boost)
 #. source: Multiply Weapon Speed 1.1x.
 msgid "PLUGIN.weapon_speed_boost.description"
-msgstr "Multiplie la vitesse d'attaque de 1.1x."
+msgstr "Multiplie la vitesse d'attaque par 10 % supplémentaires."
 
 #. Plugin - name (xp_drop_boost)
 #. source: Error Report
@@ -564,7 +633,9 @@ msgstr "Rapport d'erreurs"
 #. Plugin - description (xp_drop_boost)
 #. source: Increase enemy EXP Drop Chance +20%.
 msgid "PLUGIN.xp_drop_boost.description"
-msgstr "Augmente la chance d'EXP des ennemis de +20%."
+msgstr ""
+"Augmente la chance d'obtenir EXP auprès des ennemis\n"
+"de 20 %."
 
 #. Plugin - name (xp_file_open)
 #. source: Knowledge Base
@@ -574,7 +645,7 @@ msgstr "Base de connaissances"
 #. Plugin - description (xp_file_open)
 #. source: Gain +5 EXP when opening a File.
 msgid "PLUGIN.xp_file_open.description"
-msgstr "+5 EXP à chaque fichier ouvert."
+msgstr "5 EXP à chaque fichier ouvert."
 
 #. Plugin - name (xp_gain_boost)
 #. source: EXP Gain Boost
@@ -584,7 +655,7 @@ msgstr "Boost de gain d'EXP"
 #. Plugin - description (xp_gain_boost)
 #. source: Multiply EXP Gain 1.1x.
 msgid "PLUGIN.xp_gain_boost.description"
-msgstr "Multiplie le gain d'EXP de 1.1x."
+msgstr "Multiplie le gain d'EXP de 10 % supplémentaires."
 
 #. Plugin - name (xp_gain_on_damage)
 #. source: Readme
@@ -594,7 +665,9 @@ msgstr "Lisez-moi"
 #. Plugin - description (xp_gain_on_damage)
 #. source: Increase EXP Gain +10%.\nGain +4 EXP when taking damage.
 msgid "PLUGIN.xp_gain_on_damage.description"
-msgstr "Augmente le gain d'EXP de +10%.\n+4 EXP lors de dégâts subis."
+msgstr ""
+"Augmente le gain d'EXP de 10%.\n"
+"+4 EXP lors de dégâts subis."
 
 #. Plugin - name (morgan_av)
 #. source: Morgan Antivirus
@@ -604,7 +677,9 @@ msgstr ""
 #. Plugin - description (morgan_av)
 #. source: Difficulty is increased for the rest of the run.\n+1 extra Plus! enemy at each midway point.
 msgid "PLUGIN.morgan_av.description"
-msgstr "Difficulté incrémentée pendant le reste de cette session.\n+1 ennemi Plus! pendant un dossier de combat."
+msgstr ""
+"Difficulté incrémentée pendant le reste de cette session.\n"
+"1 ennemi Plus! supplémentaire pendant un dossier de combat."
 
 #. Plugin - name (popup_blocker)
 #. source: Realtime Protection
@@ -614,17 +689,17 @@ msgstr "Protection en temps réel"
 #. Plugin - description (popup_blocker)
 #. source: Enemy projectiles can be destroyed by weapons.
 msgid "PLUGIN.popup_blocker.description"
-msgstr "Tes armes peuvent détruire les projectiles ennemis."
+msgstr "Vos armes peuvent détruire les projectiles ennemis."
 
 #. Plugin - name (spam_blocker)
 #. source: Popup Blocker
 msgid "PLUGIN.spam_blocker.name"
-msgstr "Bloqueur de pop-up"
+msgstr "Bloqueur de fenêtres intempestives"
 
 #. Plugin - description (spam_blocker)
 #. source: Block half of Spam Popups.
 msgid "PLUGIN.spam_blocker.description"
-msgstr "Bloque la moitié des pop-ups de spam."
+msgstr "Bloque la moitié des fenêtres intempestives."
 
 #. Plugin - name (adsense)
 #. source: Hit Counter
@@ -634,17 +709,19 @@ msgstr "Compteur de visites"
 #. Plugin - description (adsense)
 #. source: Gain +1 Coin when opening a File.
 msgid "PLUGIN.adsense.description"
-msgstr "+1 pièce à chaque fichier ouvert."
+msgstr "1 pièce (multipliée par le taux de gain) à chaque fichier ouvert."
 
 #. Plugin - name (still_frame)
 #. source: Still Frame
 msgid "PLUGIN.still_frame.name"
-msgstr "Pas bouger !"
+msgstr "Image statique"
 
 #. Plugin - description (still_frame)
 #. source: Increase Weapon Damage +5% per second while not moving, up to +15% per stack.
 msgid "PLUGIN.still_frame.description"
-msgstr "Augmente les dégâts de +5% chaque seconde sans mouvement, pour un maximum de +15%."
+msgstr ""
+"Augmente les dégâts de 5% chaque seconde sans mouvement, pour un maximum de "
+"+15%."
 
 #. Plugin - name (shzip_license)
 #. source: SHZip License
@@ -654,7 +731,7 @@ msgstr "Licence SHZip"
 #. Plugin - description (shzip_license)
 #. source: Increase Zip Processing Speed +50%.
 msgid "PLUGIN.shzip_license.description"
-msgstr "Augmente la vitesse d'extraction de fichiers ZIP de +50%."
+msgstr "Augmente la vitesse d'extraction de fichiers ZIP de moitié."
 
 #. Plugin - name (refresh_overclock)
 #. source: Refresh Overclock
@@ -664,7 +741,9 @@ msgstr "Recharge accélérée"
 #. Plugin - description (refresh_overclock)
 #. source: Increase Refresh Speed +50%.\nReduce Cursor Speed -15%.
 msgid "PLUGIN.refresh_overclock.description"
-msgstr "Vitesse de recharge +50 %\nVitesse du pointeur -15 %"
+msgstr ""
+"Vitesse de recharge augmentée de 50 %.\n"
+"Vitesse du pointeur réduite de 15 %."
 
 #. Plugin - name (wallet_damage)
 #. source: Wallet Damage
@@ -674,7 +753,7 @@ msgstr "Pouvoir d'achat"
 #. Plugin - description (wallet_damage)
 #. source: Increase Weapon Damage +1% per 10 Coin held.
 msgid "PLUGIN.wallet_damage.description"
-msgstr "Augmente les dégâts de +1% par tranche de 10 pièces possédées."
+msgstr "Augmente les dégâts de 1 % par tranche de 10 pièces possédées."
 
 #. Plugin - name (first_strike)
 #. source: First Strike
@@ -684,7 +763,9 @@ msgstr "Frappe préventive"
 #. Plugin - description (first_strike)
 #. source: Increase Damage +25% against enemies above 90% HP.
 msgid "PLUGIN.first_strike.description"
-msgstr "Augmente les dégâts de +25% pour les ennemis avec plus de 90% de leur PV."
+msgstr ""
+"Augmente les dégâts de 25 % pour les ennemis\n"
+"avec plus de 90 % de leur PV."
 
 #. Plugin - name (crit_blast)
 #. source: Crit Blast
@@ -694,7 +775,9 @@ msgstr "Explosion critique"
 #. Plugin - description (crit_blast)
 #. source: 10% Chance for Crits to Blast for 50% Damage.
 msgid "PLUGIN.crit_blast.description"
-msgstr "Probabilité de 10% pour qu'une attaque critique cause une explosion avec 50% de dégâts."
+msgstr ""
+"Probabilité de 10 % pour qu'une attaque critique cause une explosion avec 50 "
+"% de dégâts."
 
 #. Plugin - name (zip_recover)
 #. source: Zip Recover
@@ -714,7 +797,9 @@ msgstr ""
 #. Plugin - description (vapidshare_pro)
 #. source: Download Vapidshare parts simultaneously and faster.
 msgid "PLUGIN.vapidshare_pro.description"
-msgstr "Plusieurs téléchargements et téléchargements plus rapides sur Vapidshare."
+msgstr ""
+"Les téléchargements sont plus rapides et peuvent\n"
+"se faire en parallèle sur Vapidshare."
 
 #. Plugin - name (megacrit)
 #. source: Megacrit
@@ -724,7 +809,10 @@ msgstr "Mégacritique"
 #. Plugin - description (megacrit)
 #. source: Increase Crit Chance +40%.\nCrit Chance above 100% can Megacrit for double Crit Damage.
 msgid "PLUGIN.megacrit.description"
-msgstr "Augmente les probabilités d'attaque critique de +40%.\nEn cas de chance de plus de 100%, une attaque mégacritique double les dégâts."
+msgstr ""
+"Augmente les probabilités d'attaque critique de 40 %.\n"
+"En cas de chances de plus de 100%, une attaque méga-critique double les "
+"dégâts."
 
 #. Plugin - name (hyperthread)
 #. source: Hyperthreading
@@ -734,7 +822,9 @@ msgstr ""
 #. Plugin - description (hyperthread)
 #. source: Multiply Weapon Amount 1.5x.\nMultiply Weapon Damage 0.75x.
 msgid "PLUGIN.hyperthread.description"
-msgstr "Multiplie le nombre d'armes de 1.5x.\nMultiplie les dégâts de 0.75x."
+msgstr ""
+"Augmente le nombre d'occurrences d'armes supplémentaires par 50 %.\n"
+"Réduit les dégâts de 25 %."
 
 #. Plugin - name (tank_core)
 #. source: Tank Core
@@ -744,7 +834,7 @@ msgstr "Cœur de tank"
 #. Plugin - description (tank_core)
 #. source: Increase Weapon Damage +20% per 100 Max HP.
 msgid "PLUGIN.tank_core.description"
-msgstr "Augmente les dégâts de 20% par tranche de 100 PV."
+msgstr "Augmente les dégâts de 20 % par tranche de 100 PV."
 
 #. Plugin - name (service_pack)
 #. source: Service Pack
@@ -754,7 +844,7 @@ msgstr ""
 #. Plugin - description (service_pack)
 #. source: Gain 3 levels.
 msgid "PLUGIN.service_pack.description"
-msgstr "+3 niveaux d'un coup."
+msgstr "Gain de 3 niveaux d'un coup."
 
 #. Plugin - name (reward_leak)
 #. source: Reward Leak
@@ -764,12 +854,14 @@ msgstr "Fuite de récompenses"
 #. Plugin - description (reward_leak)
 #. source: Spawn 4 CLICK-ME or Memory Leak files around you.
 msgid "PLUGIN.reward_leak.description"
-msgstr "Fait apparaître 4 fichiers CLICK-ME ou Fuite de mémoire autour de toi."
+msgstr ""
+"Fait apparaître 4 fichiers « CLIQUEZ-MOI » ou\n"
+"« Fuite de mémoire » autour de vous."
 
 #. Plugin - name (expansion_slot)
 #. source: Expansion Slot
 msgid "PLUGIN.expansion_slot.name"
-msgstr "Slot d'extension"
+msgstr "Emplacement d'extension"
 
 #. Plugin - description (expansion_slot)
 #. source: Equip a random extra weapon at level 6.
@@ -779,12 +871,14 @@ msgstr "Gagne une arme supplémentaire aléatoire au niveau 6."
 #. Plugin - name (task_manager)
 #. source: Task Manager
 msgid "PLUGIN.task_manager.name"
-msgstr "Gestionnaire des tâches"
+msgstr "Gestionnaire de tâches"
 
 #. Plugin - description (task_manager)
 #. source: Multiply Weapon Refresh 2.0x.\nMultiply Weapon Size 0.75x.
 msgid "PLUGIN.task_manager.description"
-msgstr "Vitesse de recharge des armes ×2\nTaille des armes ×0,75"
+msgstr ""
+"Vitesse de recharge des armes réduite de moitié.\n"
+"Taille des armes réduite de 25 %."
 
 #. Plugin - name (raid_0)
 #. source: RAID 0
@@ -794,7 +888,9 @@ msgstr ""
 #. Plugin - description (raid_0)
 #. source: Multiply Zip and RAM rewards 2.0x.\nDecrease Zip and RAM success chance.
 msgid "PLUGIN.raid_0.description"
-msgstr "Multiplie les bonus de fichiers ZIP et RAM de 2.0x,\nmais réduit leur chance de succès."
+msgstr ""
+"Double les bonus de fichiers ZIP et RAM téléchargée,\n"
+"mais réduit leur chance de succès."
 
 #. Plugin - name (system_restore)
 #. source: System Restore
@@ -804,7 +900,9 @@ msgstr "Restauration du système"
 #. Plugin - description (system_restore)
 #. source: On death, heal 50% of Max HP instead of Blue Screen.\nOnce per stack.
 msgid "PLUGIN.system_restore.description"
-msgstr "Régénère 50% des PV maxi au lieu d'un Bluescreen en cas de mort.\nUne fois par exemplaire."
+msgstr ""
+"Régénère 50 % des PV maximum au lieu d'un écran bleu en cas de mort.\n"
+"Ne peut être qu'empilée qu'une fois."
 
 #. Plugin - name (power_user)
 #. source: Power User
@@ -814,7 +912,9 @@ msgstr "Utilisateur avec pouvoir"
 #. Plugin - description (power_user)
 #. source: Special File capacity scales with Weapon Power.
 msgid "PLUGIN.power_user.description"
-msgstr "Capacité des fichiers spéciaux augmentés avec les dégâts d'armes."
+msgstr ""
+"Capacité des applications de bureau proportionnelle par rapport aux dégâts "
+"d'armes."
 
 #. Plugin - name (extra_shop_offer)
 #. source: Software Catalog
@@ -824,7 +924,7 @@ msgstr "Catalogue de logiciels"
 #. Plugin - description (extra_shop_offer)
 #. source: Add +1 upgrade to the Shop.
 msgid "PLUGIN.extra_shop_offer.description"
-msgstr "+1 amélioration en boutique."
+msgstr "Une amélioration supplémentaire en boutique."
 
 #. Plugin - name (extra_upgrade_choice)
 #. source: Optional Components
@@ -834,7 +934,7 @@ msgstr "Composants optionnels"
 #. Plugin - description (extra_upgrade_choice)
 #. source: Add +1 upgrade choice on Level Up.
 msgid "PLUGIN.extra_upgrade_choice.description"
-msgstr "+1 choix d'amélioration à chaque niveau."
+msgstr "Un choix d'amélioration supplémentaire à chaque niveau."
 
 #. Difficulty protocol - name (protocol_1)
 #. source: Protocol I
@@ -844,7 +944,8 @@ msgstr "Protocole I"
 #. Difficulty protocol - description (protocol_1)
 #. source: The beginner difficulty. Earn 16 Beanz per Safe Folder opened + cleared enemies.
 msgid "PROTOCOL.protocol_1.description"
-msgstr "Difficulté pour débutants. 16 Beanz pour chaque dossier sécurisé ouvert."
+msgstr ""
+"Difficulté pour débutants. Donne 16 Beanz pour chaque dossier sécurisé ouvert."
 
 #. Difficulty protocol - name (protocol_2)
 #. source: Protocol II
@@ -854,7 +955,8 @@ msgstr "Protocole II"
 #. Difficulty protocol - description (protocol_2)
 #. source: The sophomore difficulty. Earn 24 Beanz per Safe Folder opened + cleared enemies.
 msgid "PROTOCOL.protocol_2.description"
-msgstr "Difficulté intermédiaire. Donne 24 Beanz pour chaque dossier sécurisé ouvert."
+msgstr ""
+"Difficulté intermédiaire. Donne 24 Beanz pour chaque dossier sécurisé ouvert."
 
 #. Difficulty protocol - name (protocol_3)
 #. source: Protocol III
@@ -894,7 +996,7 @@ msgstr "Protection"
 #. Stat display - description (upgrade_player_armor)
 #. source: Resistence from all incoming Damage. (Exponential)
 msgid "STAT.upgrade_player_armor.description"
-msgstr "Résistance contre les attaques ennemies. (Exponentiel)"
+msgstr "Résistance contre les attaques ennemies. (Effet exponentiel)"
 
 #. Stat display - name (upgrade_player_coin_gain)
 #. source: Coin Gain
@@ -904,7 +1006,7 @@ msgstr "Gain de pièces"
 #. Stat display - description (upgrade_player_coin_gain)
 #. source: Multiplies the amount of all Coin received.
 msgid "STAT.upgrade_player_coin_gain.description"
-msgstr "Multiplie toutes les pièces reçues."
+msgstr "Augmente la quantité de pièces reçues."
 
 #. Stat display - name (upgrade_player_crit_chance)
 #. source: Crit Chance
@@ -924,7 +1026,7 @@ msgstr "Dégâts d'attaque critique"
 #. Stat display - description (upgrade_player_crit_damage_multi)
 #. source: Multiplies Damage on Crit Hit.
 msgid "STAT.upgrade_player_crit_damage_multi.description"
-msgstr "Multiplie les dégâts des coups critiques."
+msgstr "Augmente les dégâts des coups critiques."
 
 #. Stat display - name (upgrade_player_damage_multi)
 #. source: Weapon Damage
@@ -934,18 +1036,17 @@ msgstr "Dégâts d'attaque des armes"
 #. Stat display - description (upgrade_player_damage_multi)
 #. source: Multiplies all Damage output.
 msgid "STAT.upgrade_player_damage_multi.description"
-msgstr "Multiplie tous les dégâts des attaques."
+msgstr "Augmente tous les dégâts des attaques."
 
 #. Stat display - name (upgrade_player_dodge)
 #. source: Packet Loss
 msgid "STAT.upgrade_player_dodge.name"
-msgstr "Perte de paquets"
+msgstr "Désactivation de périphériques"
 
 #. Stat display - description (upgrade_player_dodge)
 #. source: Chance to dodge all incoming Damage. (Exponential)
-#, fuzzy
 msgid "STAT.upgrade_player_dodge.description"
-msgstr "Probabilité d'éviter toute attaque ennemie. (Exponentiel)"
+msgstr "Probabilité d'éviter toute attaque ennemie. (Effet exponentiel)"
 
 #. Stat display - name (upgrade_player_exp_gain)
 #. source: EXP Gain
@@ -955,17 +1056,17 @@ msgstr "Gain d'EXP"
 #. Stat display - description (upgrade_player_exp_gain)
 #. source: Multiplies the amount of all EXP received.
 msgid "STAT.upgrade_player_exp_gain.description"
-msgstr "Multiplie toute l'EXP reçue."
+msgstr "Augmente la quantité d'EXP ramassée par item."
 
 #. Stat display - name (upgrade_player_health_regen)
 #. source: Health Regen
 msgid "STAT.upgrade_player_health_regen.name"
-msgstr "Régénération de PV"
+msgstr "Regain de PV"
 
 #. Stat display - description (upgrade_player_health_regen)
 #. source: Amount of Health Regen every 20s.
 msgid "STAT.upgrade_player_health_regen.description"
-msgstr "Nombre de PV régénérés toutes les 20s."
+msgstr "Nombre de PV régénérés toutes les 20 secondes."
 
 #. Stats manager - HP value format
 #. source: {sign}{value} HP
@@ -980,9 +1081,10 @@ msgstr "Chance"
 
 #. Stat display - description (upgrade_player_luck)
 #. source: Increases odds for better rolls, resulting in higher rarities among other benefits.
-#, fuzzy
 msgid "STAT.upgrade_player_luck.description"
-msgstr "Augmente les probabilités d'obtenir des pilotes plus rares."
+msgstr ""
+"Augmente les chances de meilleurs tirages, conduisant\n"
+"à de meilleures raretés parmi d'autres bénéfices."
 
 #. Stat display - name (upgrade_player_magnetism_multi)
 #. source: Magnetism
@@ -997,7 +1099,7 @@ msgstr "Augumente la force d'attraction de l'EXP et des objets."
 #. Stat display - name (upgrade_player_max_health)
 #. source: Max HP
 msgid "STAT.upgrade_player_max_health.name"
-msgstr "PVs max"
+msgstr "PV max"
 
 #. Stat display - description (upgrade_player_max_health)
 #. source: Additional Max HP.
@@ -1007,12 +1109,14 @@ msgstr "Augmente le nombre de PV maximum."
 #. Stat display - name (upgrade_player_power_multi)
 #. source: Weapon Power
 msgid "STAT.upgrade_player_power_multi.name"
-msgstr "dégâts d'attaque"
+msgstr "Dégâts d'attaque"
 
 #. Stat display - description (upgrade_player_power_multi)
 #. source: Increases power of Repel, Heat, Infect and Lag from all weapons.
 msgid "STAT.upgrade_player_power_multi.description"
-msgstr "Augmente la force de répulsion, chaleur, infection et délai pour toutes les armes."
+msgstr ""
+"Augmente la force de répulsion, chaleur, infection et ralentissement pour "
+"toutes les armes."
 
 #. Stat display - name (upgrade_player_proc_speed)
 #. source: Processing Speed
@@ -1022,7 +1126,9 @@ msgstr "Vitesse de traitement"
 #. Stat display - description (upgrade_player_proc_speed)
 #. source: Multiplies the speed that all files process at, including .zip, .bat, LemWire etc. (Exponential)
 msgid "STAT.upgrade_player_proc_speed.description"
-msgstr "Multiplie la vitesse d'ouverture pour tous les fichiers, par exemple .zip, .bat, LemWire etc. (exponentiel)"
+msgstr ""
+"Multiplie la vitesse d'ouverture pour tous les fichiers, y "
+"compris .zip, .bat, LemWire etc. (Effet exponentiel)"
 
 #. Stat display - name (upgrade_player_refresh_multi)
 #. source: Weapon Refresh
@@ -1032,7 +1138,8 @@ msgstr "Vitesse de recharge des armes"
 #. Stat display - description (upgrade_player_refresh_multi)
 #. source: Multiplies the speed that all weapons cooldown. (Exponential)
 msgid "STAT.upgrade_player_refresh_multi.description"
-msgstr "Augmente la vitesse de recharge de toutes les armes (effet exponentiel)"
+msgstr ""
+"Augmente la vitesse de recharge de toutes les armes (Effet exponentiel)."
 
 #. Stat display - name (upgrade_player_speed)
 #. source: Cursor Speed
@@ -1042,17 +1149,19 @@ msgstr "Vitesse du curseur"
 #. Stat display - description (upgrade_player_speed)
 #. source: Multiplies the player movement speed.
 msgid "STAT.upgrade_player_speed.description"
-msgstr "Multiplie la vitesse de déplacement du curseur."
+msgstr "Augmente la vitesse de déplacement du curseur."
 
 #. Stat display - name (upgrade_player_weap_amount)
 #. source: Weapon Amount
 msgid "STAT.upgrade_player_weap_amount.name"
-msgstr "Nombre des armes"
+msgstr "Nombre d'armes"
 
 #. Stat display - description (upgrade_player_weap_amount)
 #. source: Chance of additional weapon spawns on attack. Relative to base amount.
 msgid "STAT.upgrade_player_weap_amount.description"
-msgstr "Chance d'apparition d'armes additionnelles, proportionnelle à la quantité de base."
+msgstr ""
+"Chance d'apparition d'armes additionnelles, proportionnelle à la quantité de "
+"base."
 
 #. Stat display - name (upgrade_player_weap_size)
 #. source: Weapon Size
@@ -1062,7 +1171,7 @@ msgstr "Taille des armes"
 #. Stat display - description (upgrade_player_weap_size)
 #. source: Multiplies the size of all weapons.
 msgid "STAT.upgrade_player_weap_size.description"
-msgstr "Multiplie la taille de toutes les armes."
+msgstr "Augmente la taille de toutes les armes."
 
 #. Stat display - name (upgrade_player_weap_speed)
 #. source: Weapon Speed
@@ -1072,7 +1181,7 @@ msgstr "Vitesse des armes"
 #. Stat display - description (upgrade_player_weap_speed)
 #. source: Multiplies the speed that all weapons attack. (Exponential)
 msgid "STAT.upgrade_player_weap_speed.description"
-msgstr "Multiplie la vitesse d'attaque de toutes les armes. (Exponentiel)"
+msgstr "Multiplie la vitesse d'attaque de toutes les armes. (Effet exponentiel)"
 
 #. Weapon upgrade card - damage stat title
 #. source: {weapon} Damage
@@ -1084,19 +1193,19 @@ msgstr "Dégâts de {weapon}"
 #. source: Increases {weapon} damage by +{percent}%.
 #. Keep placeholders unchanged: {weapon}, {percent}
 msgid "WEAPON_UPGRADE.damage.description"
-msgstr "Augmente les dégâts de {weapon} de +{percent}%."
+msgstr "Augmente les dégâts de {weapon} de {percent} %."
 
 #. Weapon upgrade card - attack speed stat title
 #. source: {weapon} Speed
 #. Keep placeholders unchanged: {weapon}
 msgid "WEAPON_UPGRADE.speed.name"
-msgstr "Vitesse ({weapon})"
+msgstr "Vitesse de {weapon}"
 
 #. Weapon upgrade card - attack speed stat description
 #. source: Increases {weapon} attack speed by +{percent}%.
 #. Keep placeholders unchanged: {weapon}, {percent}
 msgid "WEAPON_UPGRADE.speed.description"
-msgstr "Augmente la vitesse d'attaque de {weapon} de +{percent}%."
+msgstr "Augmente la vitesse d'attaque de {weapon} de {percent} %."
 
 #. Weapon upgrade card - refresh/cooldown stat title
 #. source: {weapon} Refresh
@@ -1114,25 +1223,25 @@ msgstr "Augmente de {percent} % la vitesse de recharge de {weapon}"
 #. source: {weapon} Size
 #. Keep placeholders unchanged: {weapon}
 msgid "WEAPON_UPGRADE.size.name"
-msgstr "Taille ({weapon})"
+msgstr "Taille de {weapon}"
 
 #. Weapon upgrade card - size stat description
 #. source: Increases {weapon} size by +{percent}%.
 #. Keep placeholders unchanged: {weapon}, {percent}
 msgid "WEAPON_UPGRADE.size.description"
-msgstr "Augmente la taille de {weapon} de +{percent}%."
+msgstr "Augmente la taille de {weapon} de {percent} %."
 
 #. Weapon upgrade card - spawn amount stat title
 #. source: {weapon} Amount
 #. Keep placeholders unchanged: {weapon}
 msgid "WEAPON_UPGRADE.amount.name"
-msgstr "Nombre ({weapon})"
+msgstr "Nombre de {weapon}"
 
 #. Weapon upgrade card - spawn amount stat description
 #. source: Adds +{percent}% chance of additional {spawn_noun}.
 #. Keep placeholders unchanged: {percent}, {spawn_noun}
 msgid "WEAPON_UPGRADE.amount.description"
-msgstr "Ajoute +{percent}% à la probabilité d'un(e) {spawn_noun} additionnel(le)."
+msgstr "Ajoute {percent} % à la probabilité d'{spawn_noun} supplémentaire."
 
 #. Weapon upgrade card - power stat title
 #. source: {weapon} Power
@@ -1144,25 +1253,27 @@ msgstr "Dégâts de {weapon}"
 #. source: Increases {weapon} Repel effect by +{percent}%.
 #. Keep placeholders unchanged: {weapon}, {percent}
 msgid "WEAPON_UPGRADE.power.repel.description"
-msgstr "Augmente la force de l'effet de répulsion de {weapon} de +{percent}%."
+msgstr "Augmente la force de l'effet de répulsion de {weapon} de {percent} %."
 
 #. Weapon upgrade card - heat stacks power description
 #. source: Increases {weapon} Heat Stacks by +{percent}%.
 #. Keep placeholders unchanged: {weapon}, {percent}
 msgid "WEAPON_UPGRADE.power.heat.description"
-msgstr "Augmente la force de l'effet de chaleur de {weapon} de +{percent}%."
+msgstr "Augmente la force de l'effet de chaleur de {weapon} de {percent} %."
 
 #. Weapon upgrade card - lag stacks power description
 #. source: Increases {weapon} Lag Stacks by +{percent}%.
 #. Keep placeholders unchanged: {weapon}, {percent}
 msgid "WEAPON_UPGRADE.power.lag.description"
-msgstr "Augmente la force de l'effet de délai de {weapon} de +{percent}%."
+msgstr "Augmente la force de l'effet de délai de {weapon} de {percent} %."
 
 #. Weapon upgrade card - infect stacks power description
 #. source: Increases {weapon} Infect Stacks by +{percent}%.
 #. Keep placeholders unchanged: {weapon}, {percent}
 msgid "WEAPON_UPGRADE.power.infect.description"
-msgstr "Augmente la force de l'effet d'infection de {weapon} de +{percent}%."
+msgstr ""
+"Augmente la force de l'effet d'infection de {weapon}\n"
+"de {percent} %."
 
 #. Weapon amount upgrade - phrase after "additional" for AVD
 #. source: logos spawning
@@ -1182,7 +1293,7 @@ msgstr "un disque"
 #. Weapon amount upgrade - phrase after "additional" for Cut
 #. source: scissors spawning
 msgid "WEAPON.cut.spawn_noun"
-msgstr "ciseaux"
+msgstr "une paire de ciseaux"
 
 #. Weapon amount upgrade - phrase after "additional" for Firewall
 #. source: fire rings spawning
@@ -1228,79 +1339,87 @@ msgstr "une carte"
 #. source: Increases damage resistance by +{percent}%.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_armor.description"
-msgstr "Augmente la résistance de +{percent}%."
+msgstr "Augmente la résistance de {percent} %."
 
 #. Upgrade card - description (upgrade_player_coin_gain)
 #. source: Increases coin gain by +{percent}%.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_coin_gain.description"
-msgstr "Augmente le gain de pièces de +{percent}%."
+msgstr "Augmente le gain de pièces de {percent} %."
 
 #. Upgrade card - description (upgrade_player_crit_chance)
 #. source: Increases crit hit chance by +{percent}%.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_crit_chance.description"
-msgstr "Augmente la probabilité d'attaque critique de +{percent}%."
+msgstr ""
+"Augmente la probabilité d'attaque critique\n"
+"de {percent} %."
 
 #. Upgrade card - description (upgrade_player_crit_damage_multi)
 #. source: Increases crit hit damage by +{percent}%.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_crit_damage_multi.description"
-msgstr "Augmente les dégâts critique de +{percent}%."
+msgstr "Augmente les dégâts critique de {percent} %."
 
 #. Upgrade card - description (upgrade_player_damage_multi)
 #. source: Increases weapon damage multiplier by +{percent}%.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_damage_multi.description"
-msgstr "Augmente le multiplicateur des dégâts d'armes de +{percent}%."
+msgstr ""
+"Augmente le multiplicateur des dégâts\n"
+"d'armes de {percent} %."
 
 #. Upgrade card - description (upgrade_player_dodge)
 #. source: Increases chance of dodging damage by +{percent}%.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_dodge.description"
-msgstr "Augmente les probabilités d'évasion de dégâts de +{percent}%."
+msgstr ""
+"Augmente les probabilités d'évasion de\n"
+"dégâts de {percent} %."
 
 #. Upgrade card - description (upgrade_player_exp_gain)
 #. source: Increases EXP gain by +{percent}%.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_exp_gain.description"
-msgstr "Augmente le gain d'EXP de +{percent}%."
+msgstr "Augmente le gain d'EXP de {percent} %."
 
 #. Upgrade card - description (upgrade_player_health_regen)
 #. source: Increases Health Regen by +{percent} every 20s.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_health_regen.description"
-msgstr "Augmente la régénération de PV de +{percent}%."
+msgstr "Augmente la régénération de PV de {percent} %."
 
 #. Upgrade card - description (upgrade_player_luck)
 #. source: Increases luck by +{percent}%.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_luck.description"
-msgstr "Augmente la chance de +{percent}%."
+msgstr "Augmente la chance de {percent} %."
 
 #. Upgrade card - description (upgrade_player_magnetism_multi)
 #. source: Increases player magnetism by +{percent}%.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_magnetism_multi.description"
-msgstr "Augmente le magnétisme de +{percent}%."
+msgstr "Augmente le magnétisme de {percent} %."
 
 #. Upgrade card - description (upgrade_player_max_health)
 #. source: Increases Max HP by +{percent}.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_max_health.description"
-msgstr "Augmente le nombre maximum de PV de +{percent}%."
+msgstr "Augmente le nombre maximum de PV de {percent} %."
 
 #. Upgrade card - description (upgrade_player_power_multi)
 #. source: Increases power of Repel, Heat, Infect and Lag from weapons by +{percent}%.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_power_multi.description"
-msgstr "Augmente la force de répulsion, chaleur, infection et délai pour toutes les armes de +{percent}%."
+msgstr ""
+"Augmente la force de répulsion, chaleur, infection et\n"
+"délai pour toutes les armes de {percent} %."
 
 #. Upgrade card - description (upgrade_player_proc_speed)
 #. source: Increases file opening speed by +{percent}%.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_proc_speed.description"
-msgstr "Augmente la vitesse d'ouverture de fichiers de +{percent}%."
+msgstr "Augmente la vitesse d'ouverture de fichiers de {percent} %."
 
 #. Upgrade card - description (upgrade_player_refresh_multi)
 #. source: Increases weapon refresh multiplier by +{percent}%.
@@ -1312,25 +1431,25 @@ msgstr "Augmente de {percent} % la vitesse de recharge des armes"
 #. source: Increases movement speed by +{percent}%.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_speed.description"
-msgstr "Augmente la vitesse du pointeur de +{percent}%."
+msgstr "Augmente la vitesse du pointeur de {percent} %."
 
 #. Upgrade card - description (upgrade_player_weap_amount)
 #. source: Adds +{percent}% chance of additional weapon spawns.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_weap_amount.description"
-msgstr "Ajoute +{percent}% aux probabilités d'apparition d'armes additionelles."
+msgstr "Ajoute {percent} % de probabilité d'apparition d'armes supplémentaires."
 
 #. Upgrade card - description (upgrade_player_weap_size)
 #. source: Increases weapon size multiplier by +{percent}%.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_weap_size.description"
-msgstr "Augmente le multiplicateur de taille d'armes de +{percent}%."
+msgstr "Augmente le multiplicateur de taille d'armes de {percent} %."
 
 #. Upgrade card - description (upgrade_player_weap_speed)
 #. source: Increases weapon attack speed multiplier by +{percent}%.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_weap_speed.description"
-msgstr "Augmente le multiplicateur de vitesse d'attaque d'armes de +{percent}%."
+msgstr "Augmente le multiplicateur de vitesse d'attaque d'armes de {percent} %."
 
 #. Upgrade card - name (weapon_avd)
 #. source: AVD Logo
@@ -1340,7 +1459,7 @@ msgstr "Logo AVD"
 #. Upgrade card - description (weapon_avd)
 #. source: Shoots a giant AVD logo towards the nearest enemy.
 msgid "UPGRADE.weapon_avd.description"
-msgstr "Tire un logo AVD géant vers l'ennemi le plus proche."
+msgstr "Lance un logo AVD géant vers l'ennemi le plus proche."
 
 #. Upgrade card - name (weapon_bubbles)
 #. source: Bubbles
@@ -1350,7 +1469,9 @@ msgstr "Bulles"
 #. Upgrade card - description (weapon_bubbles)
 #. source: Giant bubbles float around that add stacks of Infect to enemies.
 msgid "UPGRADE.weapon_bubbles.description"
-msgstr "Des bulles géantes flottent autour de toi et ajoutent des cumuls d'infection aux ennemis."
+msgstr ""
+"Des bulles géantes flottent autour de vous et ajoutent des cumuls d'infection "
+"aux ennemis."
 
 #. Upgrade card - name (weapon_cdrive)
 #. source: C: Drive
@@ -1380,7 +1501,9 @@ msgstr "Pare-feu"
 #. Upgrade card - description (weapon_firewall)
 #. source: Creates a ring of fire around the player that adds stacks of Heat to enemies.
 msgid "UPGRADE.weapon_firewall.description"
-msgstr "Crée autour de toi un cercle de feu qui ajoute des cumuls de surchauffe aux ennemis."
+msgstr ""
+"Crée autour de vous un cercle de feu qui ajoute des cumuls de surchauffe aux "
+"ennemis."
 
 #. Upgrade card - name (weapon_fontart)
 #. source: FontArt
@@ -1390,7 +1513,8 @@ msgstr ""
 #. Upgrade card - description (weapon_fontart)
 #. source: Drops letters on the strongest enemy that add stacks of Heat to enemies.
 msgid "UPGRADE.weapon_fontart.description"
-msgstr "Fait tomber des lettres qui infligent des attaques de chaleur sur l'ennemi le plus fort."
+msgstr ""
+"Fait tomber des lettres sur l'ennemi le plus fort en surchauffant les autres."
 
 #. Upgrade card - name (weapon_hitmarkers)
 #. source: HaD: DoCK
@@ -1400,7 +1524,9 @@ msgstr ""
 #. Upgrade card - description (weapon_hitmarkers)
 #. source: Shots land on the nearest enemy. 3% chance of a headshot.
 msgid "UPGRADE.weapon_hitmarkers.description"
-msgstr "Des tirs qui sont visés vers l'ennemi le plus proches. Probabilité de 3% d'un Headshot."
+msgstr ""
+"Des tirs qui sont visés vers l'ennemi le plus proches. Probabilité de 3% d'un "
+"tir à la tête."
 
 #. Upgrade card - name (weapon_paint)
 #. source: Paint
@@ -1410,12 +1536,14 @@ msgstr ""
 #. Upgrade card - description (weapon_paint)
 #. source: Paints circles near the player that damage and add stacks of Lag to enemies over time.
 msgid "UPGRADE.weapon_paint.description"
-msgstr "Peint des cercles autour du pointeur qui infligent des dégâts de Lag au fil du temps."
+msgstr ""
+"Peint des disques colorés autour du pointeur qui infligent des dégâts de "
+"ralentissement au fil du temps."
 
 #. Upgrade card - name (weapon_pinball)
 #. source: Pinball
 msgid "UPGRADE.weapon_pinball.name"
-msgstr ""
+msgstr "Boule de flipper"
 
 #. Upgrade card - description (weapon_pinball)
 #. source: Shoots a bouncing ball towards the nearest enemy.
@@ -1430,7 +1558,7 @@ msgstr "Quarantaine"
 #. Upgrade card - description (weapon_quarantine)
 #. source: Scans an area around the player damaging enemies.
 msgid "UPGRADE.weapon_quarantine.description"
-msgstr "Inglige des dégâts aux ennemis qui se situe dans le scanneur."
+msgstr "Scanne une zone autour du joueur en infligeant des dégâts aux ennemis."
 
 #. Upgrade card - name (weapon_search)
 #. source: Search
@@ -1440,7 +1568,7 @@ msgstr "Recherche"
 #. Upgrade card - description (weapon_search)
 #. source: Sends out a magnifying glass around the player.
 msgid "UPGRADE.weapon_search.description"
-msgstr "Envoie une loupe tourner autour de toi."
+msgstr "Envoie une loupe tourner autour de vous."
 
 #. Upgrade card - name (weapon_solitaire)
 #. source: Solitaire
@@ -1450,17 +1578,20 @@ msgstr ""
 #. Upgrade card - description (weapon_solitaire)
 #. source: Shoots a bouncing card that adds stacks of Infect to enemies.
 msgid "UPGRADE.weapon_solitaire.description"
-msgstr "Tire une carte rebondissante qui ajoute des cumuls d'infection aux ennemis."
+msgstr ""
+"Tire une carte rebondissante qui ajoute des cumuls d'infection aux ennemis."
 
 #. Upgrade card - name (weapon_fraps)
 #. source: Frames
 msgid "UPGRADE.weapon_fraps.name"
-msgstr ""
+msgstr "Frappes"
 
 #. Upgrade card - description (weapon_fraps)
 #. source: Fires flickering FPS numbers. The number shown is the damage dealt.
 msgid "UPGRADE.weapon_fraps.description"
-msgstr "Tires des indicateurs d'images par seconde. Le nombre affiché est égal au nombre de dégâts Inglige aux ennemis."
+msgstr ""
+"Tire des indicateurs d'images par seconde. Le nombre affiché est égal au "
+"nombre de dégâts qui vont être infligés aux ennemis."
 
 #. Upgrade card - name (weapon_scimitar)
 #. source: Scimitar
@@ -1470,7 +1601,9 @@ msgstr "Cimeterre"
 #. Upgrade card - description (weapon_scimitar)
 #. source: Slashes above and below the cursor. Extra amount adds alternating slashes.
 msgid "UPGRADE.weapon_scimitar.description"
-msgstr "Coupe les ennemis situés en haut et en bas du curseur. Chaque quantité supplémentaire ajoute des coups alternés."
+msgstr ""
+"Coupe les ennemis situés en haut et en bas du curseur. Chaque quantité "
+"supplémentaire ajoute des coups alternés."
 
 #. Upgrade card - name (weapon_sniper)
 #. source: Sniper 1.6
@@ -1480,17 +1613,21 @@ msgstr ""
 #. Upgrade card - description (weapon_sniper)
 #. source: One heavy shot at the strongest enemy. Clears show in a killfeed.
 msgid "UPGRADE.weapon_sniper.description"
-msgstr "Un grand tir visé vers l'ennemi le plus fort. Les ennemis tués sont indiqués dans une liste."
+msgstr ""
+"Un grand tir à destination de l'ennemi le plus fort. Les ennemis tués sont "
+"indiqués dans une liste."
 
 #. Upgrade card - name (weapon_minesweeper)
 #. source: Mines
 msgid "UPGRADE.weapon_minesweeper.name"
-msgstr ""
+msgstr "Démineur"
 
 #. Upgrade card - description (weapon_minesweeper)
 #. source: Tosses mines that plant, then explode when an enemy touches them.
 msgid "UPGRADE.weapon_minesweeper.description"
-msgstr "Lance des mines qui se plantes dans le sol et explosent quand un ennemi entre en contact."
+msgstr ""
+"Lance des mines qui se plantent dans le sol et explosent quand un ennemi "
+"entre en contact."
 
 #. Upgrade card - name (weapon_email)
 #. source: Email
@@ -1500,7 +1637,9 @@ msgstr "E-mail"
 #. Upgrade card - description (weapon_email)
 #. source: Envelopes fly out, bounce off walls, and boomerang home hitting both ways.
 msgid "UPGRADE.weapon_email.description"
-msgstr "Une enveloppe qui s'envole et retourne vers le curseur après avoir parcouru l'écran."
+msgstr ""
+"Une enveloppe qui s'envole et retourne vers le curseur après avoir parcouru "
+"l'écran."
 
 #. Upgrade card - name (weapon_cruiser)
 #. source: Internet Cruiser
@@ -1510,7 +1649,9 @@ msgstr ""
 #. Upgrade card - description (weapon_cruiser)
 #. source: Opens a browser tab somewhere on screen. Lingers and applies heavy Lag.
 msgid "UPGRADE.weapon_cruiser.description"
-msgstr "Ouvre un onglet permanent sur l'écran qui inglige un grand nombre de dégat de Lag."
+msgstr ""
+"Ouvre un onglet permanent sur l'écran qui inflige un grand nombre de dégâts "
+"de ralentissement."
 
 #. Upgrade card - name (weapon_orchestra)
 #. source: Orchestra
@@ -1520,7 +1661,9 @@ msgstr ""
 #. Upgrade card - description (weapon_orchestra)
 #. source: Opens a browser tab on the closest enemy on screen. Infects, and sometimes executes.
 msgid "UPGRADE.weapon_orchestra.description"
-msgstr "Ouvre un onglet sur l'ennemi le plus proche. Inglige des attaques d'infection."
+msgstr ""
+"Ouvre un onglet sur l'ennemi le plus proche et lui inflige des attaques "
+"d'infection."
 
 #. Upgrade card - name (weapon_satellite)
 #. source: WLAN
@@ -1530,7 +1673,9 @@ msgstr "Wi-Fi"
 #. Upgrade card - description (weapon_satellite)
 #. source: Deploys a dish that pings nearby enemies with Lag signals.
 msgid "UPGRADE.weapon_satellite.description"
-msgstr "Déploie un satellite qui attaque des ennemis proches avec des signaux de lag."
+msgstr ""
+"Déploie un satellite qui attaque des ennemis proches avec des signaux de "
+"ralentissement."
 
 #. Upgrade card - name (weapon_avn)
 #. source: AVN Chat
@@ -1540,7 +1685,7 @@ msgstr "Chat AVN"
 #. Upgrade card - description (weapon_avn)
 #. source: Orbiting chat-bubble beams type out messages and Lag enemies.
 msgid "UPGRADE.weapon_avn.description"
-msgstr "Des bulles de messages qui infligent des attaques de Lag."
+msgstr "Des bulles de messages qui infligent des attaques de ralentissement."
 
 #. Upgrade card - name (weapon_cone)
 #. source: Very Large Cone
@@ -1549,9 +1694,9 @@ msgstr "Vachement Large Cône"
 
 #. Upgrade card - description (weapon_cone)
 #. source: Orange cones stuck to you. They cook what they point at with Heat.
-#, fuzzy
 msgid "UPGRADE.weapon_cone.description"
-msgstr "Des cônes autour du pointeur qui attaquent les ennemis avec de la chaleur."
+msgstr ""
+"Des cônes collés au pointeur qui attaquent les ennemis avec de la chaleur."
 
 #. Upgrade card - name (weapon_blatand)
 #. source: Blåtand
@@ -1561,7 +1706,8 @@ msgstr ""
 #. Upgrade card - description (weapon_blatand)
 #. source: Chains dashed Infect links between enemies at a fixed link length.
 msgid "UPGRADE.weapon_blatand.description"
-msgstr "Connecte des ennemis avec des liens qui infligent des dégâts d'infection."
+msgstr ""
+"Connecte des ennemis avec des liens qui infligent des dégâts d'infection."
 
 #. Upgrade card - name (weapon_modem)
 #. source: Output Device
@@ -1570,19 +1716,18 @@ msgstr "Périphérique de sortie"
 
 #. Upgrade card - description (weapon_modem)
 #. source: Blasts sound rings outward from the cursor.
-#, fuzzy
 msgid "UPGRADE.weapon_modem.description"
-msgstr "Tire des cercles à partir du pointeur."
+msgstr "Produit des ondes sonores à partir du pointeur."
 
 #. Weapon metadata
 #. source: FPS counter
 msgid "WEAPON.fraps.spawn_noun"
-msgstr "un compteur FPS"
+msgstr "un compteur d'images par seconde"
 
 #. Weapon metadata
 #. source: slash
 msgid "WEAPON.scimitar.spawn_noun"
-msgstr "couper"
+msgstr "une lame"
 
 #. Weapon metadata
 #. source: shot
@@ -1602,13 +1747,12 @@ msgstr "une enveloppe"
 #. Weapon metadata
 #. source: tab
 msgid "WEAPON.cruiser.spawn_noun"
-msgstr "un onglet"
+msgstr "un onglet Cruiser"
 
 #. Weapon metadata
 #. source: tab
-#, fuzzy
 msgid "WEAPON.orchestra.spawn_noun"
-msgstr "un piège"
+msgstr "un onglet Orchestra"
 
 #. Weapon metadata
 #. source: dish
@@ -1633,17 +1777,17 @@ msgstr "un lien"
 #. Weapon metadata
 #. source: ring
 msgid "WEAPON.modem.spawn_noun"
-msgstr "onde"
+msgstr "une onde"
 
 #. BOSS - name (recycle_bin)
 #. source: Recycle Bin
 msgid "BOSS.recycle_bin.name"
 msgstr "Corbeille"
 
-#. BOSS - name (bonzi)
-#. source: Caesar Chimp
-msgid "BOSS.bonzi.name"
-msgstr ""
+#. Boss name. This is Cedar Chimp, not Caesar Chimp.
+#. source: Cedar Chimp
+msgid "BOSS.cedar.name"
+msgstr "Assistant Simiesque"
 
 #. BOSS - name (beachball)
 #. source: Spinning Beach Ball of Death
@@ -1688,7 +1832,7 @@ msgstr ""
 #. ELITE - name (avn_buddy)
 #. source: AVN Buddy Plus!
 msgid "ELITE.avn_buddy.name"
-msgstr "Copain AVN Plus!"
+msgstr "Assistant AVN Plus!"
 
 #. Enemy sniper-feed name - name (error)
 #. source: Error
@@ -1733,7 +1877,7 @@ msgstr "Grande mine"
 #. Enemy sniper-feed name - name (swarm)
 #. source: Close
 msgid "ENEMY.swarm.name"
-msgstr "Fermer"
+msgstr "Bouton de fermeture"
 
 #. Enemy sniper-feed name - name (bouncer)
 #. source: Beach Ball
@@ -1763,12 +1907,12 @@ msgstr "Pyro Burning CD-ROM"
 #. Enemy sniper-feed name - name (click_me)
 #. source: CLICK-ME.TXT.vbs
 msgid "ENEMY.click_me.name"
-msgstr ""
+msgstr "CLIQUEZ- MOI.txt.vbs"
 
 #. Enemy sniper-feed name - name (shooter)
 #. source: AVN Buddy
 msgid "ENEMY.shooter.name"
-msgstr "Copain AVN"
+msgstr "Assistant AVN"
 
 #. Enemy sniper-feed name - name (big_shield)
 #. source: Big Shield
@@ -1783,12 +1927,12 @@ msgstr "Fuite de mémoire"
 #. Enemy sniper-feed name
 #. source: memory_leak.reg
 msgid "ENEMY.memory_leak.filename"
-msgstr ""
+msgstr "Fuite_de_ mémoire.reg"
 
 #. Settings menu
 #. source: Unlimited
 msgid "SETTINGS.fps_unlimited"
-msgstr "Illimité"
+msgstr "Illimitée"
 
 #. Settings menu
 #. source: Windowed
@@ -1873,7 +2017,7 @@ msgstr "Commandes des menus"
 #. Settings menu
 #. source: Gameplay
 msgid "SETTINGS.controls_gameplay"
-msgstr ""
+msgstr "Touches"
 
 #. Settings menu
 #. source: Menus
@@ -1893,7 +2037,7 @@ msgstr "Zoom d'affichage"
 #. Settings menu
 #. source: Vsync
 msgid "SETTINGS.vsync"
-msgstr "VSync"
+msgstr "Synchronisation verticale"
 
 #. Settings menu
 #. source: FPS Cap
@@ -1933,7 +2077,7 @@ msgstr "Volume des keygens"
 #. Settings menu
 #. source: Main Menu Computer Sound
 msgid "SETTINGS.menu_computer_sound"
-msgstr ""
+msgstr "Son de l'ordinateur"
 
 #. Settings menu
 #. source: Animation Speed
@@ -1968,12 +2112,16 @@ msgstr "La taille des éléments et de l'interface du jeu."
 #. Settings menu
 #. source: Lock the frame rate to your display to prevent tearing.
 msgid "SETTINGS.vsync_tip"
-msgstr "Limite les images par seconde du jeu au même montant que le moniteur pour améliorer l'affichage."
+msgstr ""
+"Limite les images par seconde du jeu au taux de rafraîchissement du moniteur "
+"pour améliorer l'affichage."
 
 #. Settings menu
 #. source: Maximum frames per second. Unlimited uses your hardware's limit.
 msgid "SETTINGS.fps_cap_tip"
-msgstr "Nombre maximal d'images par seconde. « Illimité » utilise la limite de ton matériel."
+msgstr ""
+"Nombre maximal d'images par seconde. « Illimitée » utilise votre matériel à "
+"sa pleine capacité."
 
 #. Settings menu
 #. source: Strength of the CRT scanline filter over the screen.
@@ -1998,17 +2146,17 @@ msgstr "Volume de la bande-son."
 #. Settings menu
 #. source: Volume for sound effects.
 msgid "SETTINGS.sfx_volume_tip"
-msgstr ""
+msgstr "Volume des effets sonores."
 
 #. Settings menu
 #. source: Volume for Keygen windows that play their own track.
 msgid "SETTINGS.keygen_volume_tip"
-msgstr "Le volume pour la musique des générateurs de clés."
+msgstr "Volume pour la musique des générateurs de clés."
 
 #. Settings menu
 #. source: Play the computer humming sound on the main menu.
 msgid "SETTINGS.menu_computer_sound_tip"
-msgstr ""
+msgstr "Menu du son de l'ordinateur"
 
 #. Settings menu
 #. source: Language for menus and in-game text.
@@ -2028,7 +2176,9 @@ msgstr "Vitesse du curseur dans les menus, au stick ou au clavier."
 #. Settings menu
 #. source: Control your cursor with the mouse in Safe Folders. Battle Folders always use WASD or the left stick.
 msgid "SETTINGS.admin_cursor_tip"
-msgstr "Contrôle le pointeur avec la souris dans les dossiers sécurisés. Les dossiers de combat utilisent toujours les touches directionelles."
+msgstr ""
+"Contrôle le pointeur avec la souris dans les dossiers sécurisés. Les dossiers "
+"de combat utilisent toujours les touches directionelles."
 
 #. Settings menu
 #. source: Vibrate the controller when taking damage.
@@ -2085,7 +2235,7 @@ msgstr "Garder les deux"
 #. Settings menu
 #. source: Press to Cancel (Hold to Bind)
 msgid "SETTINGS.rebind_hold_hint"
-msgstr "Appuyer pour annuler (rester appuyé pour assigner)"
+msgstr "Appuyer pour annuler (Rester appuyé pour assigner)"
 
 #. Settings menu
 #. source: Current %s:
@@ -2126,7 +2276,7 @@ msgstr "Droite"
 #. Settings menu
 #. source: Movement
 msgid "SETTINGS.action_move"
-msgstr "Déplacement"
+msgstr "Bouger"
 
 #. Settings menu
 #. source: Click / Drag
@@ -2206,12 +2356,12 @@ msgstr "Terminé"
 #. Torrent window
 #. source: Stalled
 msgid "TORRENT.stalled"
-msgstr "Bloqué"
+msgstr "En attente"
 
 #. Torrent window
 #. source: Downloading
 msgid "TORRENT.downloading"
-msgstr "Téléchargement"
+msgstr "En cours"
 
 #. Torrent window
 #. source: %d KB/s
@@ -2221,6 +2371,7 @@ msgstr "%d Ko/s"
 
 #. UI (script-driven)
 #. source: Vapor - Validating files - {0}% complete
+#. Keep placeholders unchanged: {0}
 msgid "UI.vapor_validating"
 msgstr "Vapor - Validation des fichiers - {0} % effectués"
 
@@ -2239,12 +2390,12 @@ msgstr ""
 #. End-of-round timer prompt for the Safe Folder
 #. source: Get to the Safe Folder!
 msgid "UI.get_to_safe_folder"
-msgstr "Trouvez le dossier sécurisé!"
+msgstr "Trouvez le dossier sécurisé !"
 
 #. End-of-round timer prompt when the boss file drops
 #. source: Get to the Boss File!
 msgid "UI.get_to_boss_file"
-msgstr "Trouvez le fichier boss!"
+msgstr "Trouvez le fichier boss !"
 
 #. Upgrade screen - title
 #. source: Level Up!
@@ -2280,7 +2431,7 @@ msgstr ""
 #. Login screen - second click confirms removing an entry
 #. source: Click again to remove
 msgid "UI.login_confirm_remove"
-msgstr "Clique encore pour supprimer"
+msgstr "Cliquez encore pour supprimer"
 
 #. Login screen - currently logged in profile subtitle
 #. source: Logged in
@@ -2290,7 +2441,7 @@ msgstr "Connecté"
 #. Login screen - click your user name prompt
 #. source: To begin, click your user name.\nAfter you log on, you can change profiles.\nJust click on your name at the top of the menu.
 msgid "UI.login_prompt"
-msgstr "Pour commencer, cliquez sur votre nom d'utilisateur"
+msgstr "Pour commencer, cliquez sur votre nom d'utilisateur."
 
 #. Login screen - turn off computer button
 #. source: Turn off computer
@@ -2325,7 +2476,8 @@ msgstr "Profil"
 #. Personalise window - locked avatar hint
 #. source: Open .png files in a run to unlock more pictures.
 msgid "UI.personalise_locked_avatar"
-msgstr "Ouvre des fichiers .png pendant une session pour déverrouiller d’autres images"
+msgstr ""
+"Ouvre des fichiers .png pendant une session pour déverrouiller d'autres images"
 
 #. Personalise window - apply button
 #. source: Apply
@@ -2341,7 +2493,7 @@ msgstr "%d/%d déverrouillés"
 #. Personalise window - hide locked themes and wallpapers
 #. source: Hide Locked
 msgid "UI.personalise_hide_locked"
-msgstr "Masquer les verrouillés"
+msgstr "Masquer ceux encore bloqués"
 
 #. Personalise theme preview - active window title
 #. source: Active Window
@@ -2366,7 +2518,7 @@ msgstr "Utiliser mon profil Steam"
 #. Personalise window - Steam overlay name prompt
 #. source: Enter a name
 msgid "UI.personalise_name_prompt"
-msgstr "Entre un nom"
+msgstr "Entrez un nom"
 
 #. Personalise window - theme group box title
 #. source: Theme
@@ -2391,12 +2543,12 @@ msgstr "Image de compte"
 #. Cosmetic unlock - bmp drop requirement
 #. source: Found in a .bmp file
 msgid "UI.cosmetic_found_bmp"
-msgstr "Se trouve dans un fichier .bmp"
+msgstr "Trouvé dans un fichier .bmp"
 
 #. Cosmetic unlock - image drop requirement
 #. source: Found in a .jpeg/.png file
 msgid "UI.cosmetic_found_image"
-msgstr "Dans un fichier .jpeg/.png"
+msgstr "Trouvé dans un fichier .jpeg/.png"
 
 #. Cosmetic unlock - avatar reward blurb
 #. source: Unlocks a new profile picture.
@@ -2432,7 +2584,7 @@ msgstr "Thème Vapor"
 #. Cosmetic unlock - gold theme name
 #. source: Gold Theme
 msgid "UI.cosmetic_theme_gold"
-msgstr "Thème or"
+msgstr "Thème d'or"
 
 #. Cosmetic unlock - olive theme name
 #. source: Olive Theme
@@ -2442,7 +2594,7 @@ msgstr "Thème olive"
 #. Cosmetic unlock - silver theme name
 #. source: Silver Theme
 msgid "UI.cosmetic_theme_silver"
-msgstr "Thème argent"
+msgstr "Thème d'argent"
 
 #. Cosmetic unlock - dark theme name
 #. source: Dark Theme
@@ -2589,6 +2741,16 @@ msgstr "Tâches et Statistiques"
 msgid "CREDITS.window_title"
 msgstr "Crédits"
 
+#. Solitaire window - new game button
+#. source: New Game
+msgid "SOLITAIRE.new_game"
+msgstr "Nouveau jeu"
+
+#. Solitaire window - undo button
+#. source: Undo
+msgid "SOLITAIRE.undo"
+msgstr "Revenir"
+
 #. Credits window - role title
 #. source: Development, Art, Music etc.
 msgid "CREDITS.solo_developer"
@@ -2597,7 +2759,7 @@ msgstr "Développement, graphismes, musique, etc."
 #. Credits window - role title
 #. source: Producer
 msgid "CREDITS.producer"
-msgstr "Production"
+msgstr "Producteur"
 
 #. Credits window - role title. Keep the name Virry.
 #. source: Animator (Virry)
@@ -2622,7 +2784,9 @@ msgstr "Remerciements particuliers"
 #. Credits window - note under Special Thanks
 #. source: Thank you all so much for helping me achieve this dream. I love you all! -Shaun
 msgid "CREDITS.special_thanks_note"
-msgstr "Merci à toutes et à tous de m’avoir aidé à réaliser ce rêve. Je vous aime ! -Shaun"
+msgstr ""
+"Merci à toutes et à tous de m'avoir aidé à réaliser ce rêve. Je vous aime ! "
+"-Shaun"
 
 #. Profile stats window - statistics tab
 #. source: Stats
@@ -2647,42 +2811,59 @@ msgstr "Catégories"
 #. Virry blurb - statistics mode
 #. source: Your run records live in these sheet. Switch to Tasks for unlocks.
 msgid "UI.task_virry_stats"
-msgstr "Retrouvez ici vos statistiques de session. Passe à l’onglet Tâches pour voir les éléments à déverrouiller"
+msgstr ""
+"Retrouvez ici vos statistiques de session. Passez à l'onglet Tâches pour voir "
+"les éléments à déverrouiller"
 
 #. Virry blurb - weapons tasks
 #. source: Finish a weapon task, then purchase it in Add/Remove Unlocks.
 msgid "UI.task_virry_weapons"
-msgstr "Termine une tâche d’arme, puis achète l’arme dans Ajout/Suppression de contenu"
+msgstr ""
+"Terminez une tâche d'arme, puis achetez-la dans « Ajout/Suppression de "
+"contenu »."
 
 #. Virry blurb - cursor class tasks
 #. source: Cursor Classes change how you fight. Unlock one, then purchase it in Add/Remove Unlocks.
 msgid "UI.task_virry_classes"
-msgstr "Les classes de pointeur changent ta façon de combattre. Déverrouille une classe, puis achète-la dans Ajout/Suppression de contenu"
+msgstr ""
+"Les classes de pointeur changent la façon de combattre. Déverrouillez une "
+"classe, puis achetez-la dans « Ajout/Suppression de contenu »."
 
 #. Virry blurb - plugin tasks
 #. source: Plugins add passive power that can be obtain by opening Installers. Complete the task, then purchase them in Add/Remove Unlocks.
 msgid "UI.task_virry_plugins"
-msgstr "Les plugins apportent des bonus passifs et s’obtiennent dans les installateurs. Termine leurs tâches, puis achète-les dans Ajout/Suppression de contenu"
+msgstr ""
+"Les plugins apportent des bonus passifs et s'obtiennent dans les "
+"installateurs. Terminez leurs tâches, puis achetez-les dans « Ajout/"
+"Suppression de contenu »."
 
 #. Virry blurb - weapon driver tasks
 #. source: Weapon Drivers upgrade a weapon's with unique additions. When unlocked reach levels 8, 16 and 24 to obtain them.
 msgid "UI.task_virry_drivers"
-msgstr "Les pilotes améliorent les armes de façon unique. Se déverrouille lorsque l’arme atteint les niveaux 8, 16 ou 24"
+msgstr ""
+"Les pilotes améliorent les armes de façon unique et se déverrouillent lorsque "
+"l'arme atteint les niveaux 8, 16 ou 24."
 
 #. Virry blurb - files tasks
 #. source: Safe Files, Battle Files, and Special Files. Unlock them, then purchase them in Add/Remove Unlocks.
 msgid "UI.task_virry_files"
-msgstr "Déverrouille des fichiers sécurisés, de combat et spéciaux, puis achète-les dans Ajout/Suppression de contenu"
+msgstr ""
+"Déverrouillez des fichiers sécurisés, de combat et spéciaux, puis achetez-les "
+"dans « Ajout/Suppression de contenu »."
 
 #. Virry blurb - theme tasks
 #. source: Themes dress up the desktop. When unlocked they can be applied in the Personalise menu.
 msgid "UI.task_virry_themes"
-msgstr "Les thèmes changent l’apparence du bureau. Une fois déverrouillés, applique-les depuis le menu Personnaliser"
+msgstr ""
+"Les thèmes changent l'apparence du bureau. Une fois déverrouillés, appliquez-"
+"les depuis le menu « Personnaliser »."
 
 #. Virry blurb - policy tasks
 #. source: Complete a Protocol with each Policy, then Domain Policies. Protocol V is the hard set.
 msgid "UI.task_virry_policies"
-msgstr "Termine un protocole avec chaque stratégie, puis avec chaque stratégie de domaine. Le Protocole V est le plus difficile"
+msgstr ""
+"Terminez un protocole avec chaque stratégie, puis avec chaque stratégie de "
+"domaine. Le Protocole V est le plus difficile."
 
 #. Virry blurb - general milestones
 #. source: General milestones. Mostly Beanz rewards.
@@ -2692,7 +2873,9 @@ msgstr "Exploits généraux qui rapportent des Beanz"
 #. Virry blurb - claimable rewards waiting
 #. source: Nice work! Claim your Beanz rewards by clicking a blue row.
 msgid "UI.task_virry_claimable"
-msgstr "Bien joué ! Clique sur une ligne bleue pour récupérer les Beanz de cette tâche"
+msgstr ""
+"Bien joué ! Cliquez sur une ligne bleue pour récupérer les Beanz de cette "
+"tâche."
 
 #. Virry blurb - leftover task sheet
 #. source: Odds and ends that don't sit on the other task sheets.
@@ -2737,7 +2920,7 @@ msgstr "Écrans bleus"
 #. Profile stats - deaths tooltip
 #. source: Times this profile has bluescreened.
 msgid "UI.stat_deaths_desc"
-msgstr "Nombre de bluescreens sur ce profil"
+msgstr "Nombre d'écrans bleurs sur ce profil"
 
 #. Profile stats - runs finished
 #. source: Runs
@@ -2772,7 +2955,7 @@ msgstr "Nombre total d'attaques critiques"
 #. Profile stats - total damage dealt
 #. source: Damage Dealt
 msgid "UI.stat_damage_dealt"
-msgstr "dégâts infligés"
+msgstr "Dégâts infligés"
 
 #. Profile stats - total damage dealt tooltip
 #. source: Total damage dealt to enemies across all runs.
@@ -2782,7 +2965,7 @@ msgstr "Total des dégâts infligés aux ennemis"
 #. Profile stats - total damage taken
 #. source: Damage Taken
 msgid "UI.stat_damage_taken"
-msgstr "dégâts subits"
+msgstr "Dégâts subis"
 
 #. Profile stats - total damage taken tooltip
 #. source: Total damage taken across all runs.
@@ -2857,17 +3040,19 @@ msgstr "Fichiers compressés ouverts et extraits"
 #. Profile stats - failed file opens
 #. source: Spam Ad Attacks
 msgid "UI.stat_failed_files"
-msgstr "Attaques de pubs spam"
+msgstr "Attaques de fenêtres intempestives"
 
 #. Profile stats - failed file opens tooltip
 #. source: Spam popups spawned from failed Zip or Download More RAM opens.
 msgid "UI.stat_failed_files_desc"
-msgstr "Nombre d'attaque spam de fichiers ZIP ou de téléchargements de RAM échoués"
+msgstr ""
+"Nombre d'attaques de fenêtres intempestives dues aux fichiers ZIP ou aux "
+"téléchargements de RAM échoués"
 
 #. Profile stats - rar files opened tooltip
 #. source: Rar archives completed.
 msgid "UI.stat_rars_desc"
-msgstr "Archives RAR terminées"
+msgstr "Archives RAR ouvertes"
 
 #. Profile stats - file extension row title
 #. source: .%s files opened
@@ -2879,7 +3064,7 @@ msgstr "Fichiers .%s ouverts"
 #. source: %s files successfully opened.
 #. Keep placeholders unchanged: %s
 msgid "UI.stat_ext_opened_desc"
-msgstr "Fichiers %s ouverts"
+msgstr "Fichiers %s ouverts avec succès."
 
 #. Profile stats - named file opened row title
 #. source: %s opened
@@ -2973,7 +3158,7 @@ msgstr "Sessions terminées avec cette stratégie"
 #. Profile stats - enemy sheet row tooltip
 #. source: Times this enemy type has been cleared.
 msgid "UI.stat_enemy_row_desc"
-msgstr "Nombre d’ennemis éliminés de ce type"
+msgstr "Nombre d'ennemis éliminés de ce type"
 
 #. Profile stats - protocol completions row tooltip
 #. source: Runs completed on this Protocol.
@@ -2988,12 +3173,12 @@ msgstr "Général"
 #. Profile stats - files 1 sheet tab
 #. source: Files 1
 msgid "UI.stat_sheet_files"
-msgstr "Fichiers 1"
+msgstr "Fichiers"
 
 #. Profile stats - files 2 sheet tab
 #. source: Files 2
 msgid "UI.stat_sheet_battle"
-msgstr "Fichiers 2"
+msgstr "Combats"
 
 #. Profile stats - weapons sheet tab
 #. source: Weapons
@@ -3023,7 +3208,7 @@ msgstr "Tirs à la tête"
 #. Profile stats - headshots tooltip
 #. source: HaD: DoCK execute headshots landed.
 msgid "UI.stat_headshots_desc"
-msgstr "Tirs à la tête réussis avec HaD: DoCK"
+msgstr "Tirs à la tête réussis avec « HaD : DoCK »"
 
 #. Profile stats - installer skip or delete
 #. source: Plugins Skipped
@@ -3033,7 +3218,7 @@ msgstr "Plugins ignorés"
 #. Profile stats - installer skip tooltip
 #. source: Times Skip or Delete was used in an Installer.
 msgid "UI.stat_installer_skipped_desc"
-msgstr "Nombre de fois où tu as utilisé Ignorer ou Supprimer dans un installateur."
+msgstr "Nombre de fois où l'installation d'un plugin a été passée"
 
 #. Profile stats - shop upgrades bought
 #. source: Shop Purchases
@@ -3065,7 +3250,9 @@ msgstr ""
 #. source: Special Files spawn during battle. While one is active, hold {special} to use it.
 #. Keep placeholders unchanged: {special}
 msgid "UI.vapor_store_intro"
-msgstr "Des fichiers spéciaux qui peuvent être activés avec {special} pendant une session"
+msgstr ""
+"Des fichiers spéciaux qui peuvent être activés avec {special} pendant une "
+"session"
 
 #. Vapor store - featured weapon heading
 #. source: Featured Weapon
@@ -3090,27 +3277,35 @@ msgstr "Ajout/Suppression de contenus"
 #. Add/Remove Unlocks - weapons tab intro
 #. source: Unlock new weapons to start with and choose during runs.
 msgid "UI.features_store_intro_weapons"
-msgstr "Déverrouille de nouvelles armes pour commencer une session avec elles et les choisir en cours de partie"
+msgstr ""
+"Déverrouillez de nouvelles armes pour commencer une session avec elles et les "
+"choisir en cours de partie"
 
 #. Add/Remove Unlocks - cursors tab intro
 #. source: Unlock new Cursor Classes to start with.
 msgid "UI.features_store_intro_cursors"
-msgstr "Déverrouille de nouvelles classes de pointeur pour commencer une session avec elles"
+msgstr ""
+"Déverrouillez de nouvelles classes de pointeur pour commencer une session "
+"avec elles."
 
 #. Add/Remove Unlocks - plugins tab intro
 #. source: Unlock new Plugins to install during runs.
 msgid "UI.features_store_intro_plugins"
-msgstr "Déverrouille de nouveaux plugins à installer pendant les sessions"
+msgstr "Déverrouillez de nouveaux plugins à installer pendant les sessions."
 
 #. Add/Remove Unlocks - safe files tab intro
 #. source: Unlock new file types to use in Safe Folders.
 msgid "UI.features_store_intro_safe_files"
-msgstr "Déverrouille de nouveaux types de fichiers à utiliser dans les dossiers sécurisés"
+msgstr ""
+"Déverrouillez de nouveaux types de fichiers à utiliser dans les dossiers "
+"sécurisés."
 
 #. Add/Remove Unlocks - battle files tab intro
 #. source: Unlock new file types to spawn during battle rounds.
 msgid "UI.features_store_intro_battle_files"
-msgstr "Déverrouille de nouveaux types de fichiers qui apparaîtront pendant les combats"
+msgstr ""
+"Déverrouillez de nouveaux types de fichiers qui apparaîtront pendant les "
+"combats."
 
 #. UI (script-driven)
 #. source: Weapons
@@ -3140,12 +3335,12 @@ msgstr "Fichiers de combat"
 #. UI (script-driven)
 #. source: Special Files
 msgid "UI.store_group_widgets"
-msgstr "Fichiers spéciaux"
+msgstr "Applications de bureau"
 
 #. UI (script-driven)
 #. source: Other
 msgid "UI.store_group_other"
-msgstr "Autre"
+msgstr "Autres"
 
 #. Tasks screen - cursor class unlock category
 #. source: Cursors
@@ -3242,35 +3437,37 @@ msgstr "Progression : %d / %d"
 #. source: Click to purchase for %d Beanz
 #. Keep placeholders unchanged: %d
 msgid "UI.store_tooltip_buy"
-msgstr "Clique pour acheter (%d Beanz)"
+msgstr "Cliquez pour acheter (%d Beanz)"
 
 #. UI (script-driven)
 #. source: Click to disable spawning
 msgid "UI.store_tooltip_owned_toggle"
-msgstr "Clique pour désactiver l'apparition"
+msgstr "Cliquez pour désactiver l'apparition"
 
 #. UI (script-driven)
 #. source: Click to enable spawning
 msgid "UI.store_tooltip_disabled"
-msgstr "Clique pour activer l'apparition"
+msgstr "Cliquez pour activer l'apparition"
 
 #. Policies locked until the chosen protocol or higher is completed once
 #. source: Complete %s or higher once to enable Policies.
 #. Keep placeholders unchanged: %s
 msgid "UI.policies_locked"
-msgstr "Termine %s pour débloquer les stratégies"
+msgstr "Terminez %s pour débloquer les stratégies"
 
 #. Domain Policies locked until 3 distinct policies completed on the chosen protocol or higher
 #. source: Complete 3 different Policies on %s or higher to enable Domain Policies.
 #. Keep placeholders unchanged: %s
 msgid "UI.domain_policies_locked"
-msgstr "Termine 3 stratégies différentes en %s pour débloquer les stratégies de domaine"
+msgstr ""
+"Terminez 3 stratégies différentes en %s pour débloquer les stratégies de "
+"domaine"
 
 #. UI (script-driven)
 #. source: Run Beanz: x%.2f
 #. Keep placeholders unchanged: %.2f
 msgid "UI.policies_beanz_multiplier"
-msgstr "Beanz pendant cette session: x%.2f"
+msgstr "Beanz pendant cette session : x%.2f"
 
 #. UI (script-driven)
 #. source: Policies
@@ -3296,7 +3493,7 @@ msgstr "Modes additionnels - %d/%d complétés"
 #. UI (script-driven)
 #. source: Select a Folder Difficulty first.
 msgid "UI.policies_select_protocol"
-msgstr "Sélectionne un protocole"
+msgstr "Sélectionnez un protocole"
 
 #. Policies menu / starter folder tree root
 #. source: Starter Folder
@@ -3346,7 +3543,9 @@ msgstr "Incomplet"
 #. UI (script-driven)
 #. source: Control your cursor with the mouse in Safe Folders.[br]Battle Folders always use WASD or the left stick.
 msgid "UI.admin_mouse_tooltip"
-msgstr "Contrôle le pointeur avec la souris.[br]Les dossiers de combat utilisent toujours WASD ou le stick gauche de la manette"
+msgstr ""
+"Contrôle le pointeur avec la souris.[br]Les dossiers de combat utilisent "
+"toujours WASD ou le stick gauche de la manette"
 
 #. UI (script-driven)
 #. source: Reroll Locked
@@ -3363,7 +3562,7 @@ msgstr "Débloqué : %s"
 #. source: Click to claim %d Beanz
 #. Keep placeholders unchanged: %d
 msgid "UI.task_claim_reward"
-msgstr "Clique pour récupérer %d Beanz"
+msgstr "Cliquez pour récupérer %d Beanz"
 
 #. Tasks screen - completed and claimed status
 #. source: Task complete
@@ -3374,7 +3573,7 @@ msgstr "Tâche terminée"
 #. source: %s Unlock
 #. Keep placeholders unchanged: %s
 msgid "UI.task_unlocks_category"
-msgstr "Déverrouille : %s"
+msgstr "Déverrouillage : %s"
 
 #. Task tooltip - category line with Beanz amount
 #. source: %s +%d Beanz
@@ -3408,7 +3607,9 @@ msgstr "Boutique"
 #. Shop screen - speech
 #. source: Purchase some upgrades! Please, I need Coin...
 msgid "UI.shop_speech"
-msgstr "Achète des améliorations ! S'il te plaît, j'ai besoin de pièces..."
+msgstr ""
+"Achetez des améliorations !\n"
+"Z'avez pas une pièce ?"
 
 #. UI (script-driven)
 #. source: Defragmented
@@ -3455,7 +3656,7 @@ msgstr "%s a atteint niveau %d. Choisissez un pilote"
 #. Coin Collector notification
 #. source: Collecting coins
 msgid "UI.notif_coin_magnet"
-msgstr "Ramassage des pièces"
+msgstr "Ramassage des pièces..."
 
 #. Stock auto-cashout notification with amount
 #. source: Investment withdrawn (%.2f)
@@ -3487,22 +3688,28 @@ msgstr "Pas assez de clés CD :("
 #. Starter folder weapons category help
 #. source: Your first of four weapons for the run. You'll pick more as you level up.
 msgid "UI.starter_help_weapons"
-msgstr "Ta première arme sur quatre pour cette session. Tu en choisiras d’autres en gagnant des niveaux"
+msgstr ""
+"Votre première arme sur quatre pour cette session. Vous en choisirez d'autres "
+"en gagnant des niveaux"
 
 #. Starter folder cursor class category help
 #. source: Cursor Classes set your base stats. All upgrades multiply on top of those.
 msgid "UI.starter_help_cursor"
-msgstr "Les classes de pointeur définissent tes statistiques de base, sur lesquelles s’appliquent les améliorations"
+msgstr ""
+"Les classes de pointeur définissent vos statistiques de base, sur lesquelles "
+"s'appliquent les améliorations"
 
 #. Starter folder difficulty category help
 #. source: Folder Difficulty sets the rules of the run: enemy pressure, rewards, and what you can unlock.
 msgid "UI.starter_help_difficulty"
-msgstr "La difficulté définit les règles de la session : pression ennemie, récompenses et déverrouillages"
+msgstr ""
+"La difficulté définit les règles de la session : pression ennemie, "
+"récompenses et déverrouillages"
 
 #. Starter folder policies category help
 #. source: Optional extra rules on top of the protocol. Completing them earns more Beanz.
 msgid "UI.starter_help_policies"
-msgstr "Des règles supplémentaires qui rapportent plus de Beanz quand tu les termines"
+msgstr "Des règles supplémentaires qui rapportent plus de Beanz à la fin"
 
 #. Starter folder button that reopens the tutorial guide
 #. source: Guide
@@ -3523,47 +3730,97 @@ msgstr "Guide de démarrage rapide"
 #. source: Welcome to {game}!\n\nI'm Virry, and I'm going to take you through some basics of how to play.
 #. Keep placeholders unchanged: {game}
 msgid "UI.tutorial_1_body"
-msgstr "Bienvenue dans {game} !\n\nJe suis Virry et je vais t’expliquer les bases du jeu"
+msgstr ""
+"Bienvenue dans {game} !\n"
+"\n"
+"Je suis Virry et je vais vous expliquer les bases du jeu."
 
 #. Tutorial page 2 - {move} {click} {drag} become input icons
 #. source: First, let's get moving.\n\nUse {move} to move around the screen.\n\nClick with {click}, and don't forget to double-click to open files.\n\nYou can also hold {drag} to drag files and move them around the folder.
 #. Keep placeholders unchanged: {move}, {click}, {drag}
 msgid "UI.tutorial_2_body"
-msgstr "Commençons par les déplacements\n\nUtilise {move} pour te déplacer à l’écran\n\nClique avec {click} et Double-clic pour ouvrir les fichiers\n\nMaintiens {drag} pour déplacer les fichiers dans le dossier"
+msgstr ""
+"Commençons par les déplacements\n"
+"\n"
+"Utilisez {move} pour vous déplacer à l'écran\n"
+"\n"
+"Cliquez avec {click} et Double-cliquez pour ouvrir les fichiers\n"
+"\n"
+"Maintenez {drag} pour déplacer les fichiers dans le dossier"
 
 #. Tutorial page 3 - class, protocol, policies
 #. source: To get started you can pick a {class} and {difficulty}.\n\nFor now let's pick the {default} Cursor, more will unlock as you play.\n\nChoose Protocol I-III as your {difficulty}.\n\nCompleting a Protocol will unlock {policies} which give you additional challenges.\n\nGo ahead and select your {class} and {difficulty} now!
 #. Keep placeholders unchanged: {class}, {difficulty}, {default}, {policies}
 msgid "UI.tutorial_3_body"
-msgstr "Pour commencer, Choisissez une {class} et une {difficulty}\n\nPour l’instant, prends le pointeur {default} : tu en débloqueras d’autres en jouant\n\nChoisissez un Protocole de I à III comme {difficulty}\n\nTerminer un protocole débloque des {policies} qui ajoutent des défis\n\nChoisissez maintenant ta {class} et ta {difficulty} !"
+msgstr ""
+"Pour commencer, choisissez une {class} et une {difficulty}.\n"
+"\n"
+"Pour l'instant, prends le pointeur {default} : vous en débloquerez d'autres "
+"en jouant.\n"
+"\n"
+"Choisissez un Protocole de I à III comme {difficulty}.\n"
+"\n"
+"Terminer un protocole débloque des {policies} qui ajoutent des défis.\n"
+"\n"
+"Choisissez maintenant votre {class} et votre {difficulty} !"
 
 #. Tutorial page 4 - {drivers}
 #. source: You can select one Starter Weapon to begin.\n\nProgress through the run and level up to add more weapons to your build.\n\nWhen you level up, you can also choose between weapon and player upgrades to increase your stats.\n\nWhen your weapon reaches certain levels, you unlock {drivers} which give bespoke upgrades.
 #. Keep placeholders unchanged: {drivers}
 msgid "UI.tutorial_4_body"
-msgstr "Tu peux choisir une arme de départ\n\nGagne des niveaux pendant la session pour ajouter d’autres armes\n\nÀ chaque niveau, tu peux aussi choisir des améliorations pour tes armes ou ton pointeur\n\nQuand une arme atteint certains niveaux, tu débloques des {drivers} qui lui apportent des améliorations uniques"
+msgstr ""
+"Vous pouvez choisir une arme de départ\n"
+"\n"
+"Gagnez des niveaux pendant la session pour ajouter d'autres armes\n"
+"\n"
+"À chaque niveau, vous pouvez aussi choisir des améliorations pour vos armes "
+"ou votre pointeur\n"
+"\n"
+"Quand une arme atteint certains niveaux, vous débloquez des {drivers} qui lui "
+"apportent des améliorations uniques"
 
 #. Tutorial page 5 - {safe}
 #. source: The objective of the game is to survive.\n\nThere are 5 rounds of 5 minutes. Get to the {safe} at the end of each round to move on.
 #. Keep placeholders unchanged: {safe}
 msgid "UI.tutorial_5_body"
-msgstr "Le but du jeu est de survivre\n\nIl y a 5 manches de 5 minutes. Atteins le {safe} à la fin de chaque manche pour passer à la suivante"
+msgstr ""
+"Le but du jeu est de survivre à 5 manches de 5 minutes.\n"
+"\n"
+"Atteins le {safe} à la fin de chaque manche pour passer à la suivante"
 
 #. Tutorial page 6
 #. source: To survive:\nAvoid enemies, collect EXP and Coin, get upgrades, and open files.\n\nSome files have risks, some need keys, and some just give guaranteed rewards.\n\nYou will also have a Side Task in the top-right corner for each round that awards bonuses.
 msgid "UI.tutorial_6_body"
-msgstr "Pour survivre :\nÉvite les ennemis, ramasse de l’EXP et des pièces, prends des améliorations et ouvre des fichiers\n\nCertains fichiers comportent des risques, d’autres demandent une clé et d’autres donnent une récompense garantie\n\nÀ chaque manche, une tâche secondaire en haut à droite te rapporte des bonus"
+msgstr ""
+"Pour survivre :\n"
+"- Évitez les ennemis, ramassez de l'EXP et des pièces, prenez des "
+"améliorations et ouvrez des fichiers,\n"
+"\n"
+"- Certains fichiers comportent des risques, d'autres demandent une clé et "
+"d'autres donnent une récompense garantie !\n"
+"\n"
+"- À chaque manche, une tâche secondaire en haut à droite rapporte des bonus."
 
 #. Tutorial page 7 - {safe} {vapor}
 #. source: Earn Beanz for clearing enemies and making it to the {safe} in time.\n\nGet extra Beanz for completing Tasks.\n\nSpend your Beanz on new Cursor Classes, Weapons, Stat Upgrades, Plugins, Files, {vapor} items and more!
 #. Keep placeholders unchanged: {safe}, {vapor}
 msgid "UI.tutorial_7_body"
-msgstr "Gagne des Beanz en éliminant des ennemis et en atteignant le {safe} à temps\n\nTermine des tâches pour obtenir davantage de Beanz\n\nDépense-les en classes de pointeur, armes, améliorations, plugins, fichiers, objets {vapor} et bien plus !"
+msgstr ""
+"Gagnez des Beanz en éliminant des ennemis et en atteignant le {safe} à "
+"temps.\n"
+"\n"
+"Terminez des tâches pour obtenir davantage de Beanz\n"
+"\n"
+"Dépensez-les en classes de pointeur, armes, améliorations, plugins, fichiers, "
+"objets {vapor} et bien plus !"
 
 #. Tutorial page 8
 #. source: That's everything for now!\n\nPick your first weapon, play, survive, and have fun :)
 msgid "UI.tutorial_8_body"
-msgstr "C’est tout pour le moment !\n\nChoisissez ta première arme, joue, survis et amuse-toi :)"
+msgstr ""
+"C'est tout pour le moment !\n"
+"\n"
+"Choisissez votre première arme, jouez, survivez et amusez-vous :)"
 
 #. Plus! cleared. %s is the elite name, %s is the dropped filename
 #. source: %s cleared, %s dropped.
@@ -3596,22 +3853,22 @@ msgstr "Veuillez patienter..."
 #. Cracked installer window title
 #. source: Cracked Plugin Setup
 msgid "UI.installer_title_cracked"
-msgstr "Installation de plugin crackée"
+msgstr "Installation de plugin piratée"
 
 #. Legendary installer window title
 #. source: PluginInstaller LEGENDARY
 msgid "UI.installer_title_legendary"
-msgstr "PluginInstaller LÉGENDAIRE"
+msgstr "Installateur de plugins LÉGENDAIRE"
 
 #. Morgan AV installer window title
 #. source: Morgan Antivirus Setup
 msgid "UI.installer_title_morgan"
-msgstr "Installation d'Antivirus Morgan"
+msgstr "Installation de Morgan Antivirus"
 
 #. Installer skip tooltip when no Key was spent
 #. source: Skip installing.
 msgid "UI.installer_skip_no_key"
-msgstr "Ne pas installer"
+msgstr "Installateur passé : pas de clé utilisée"
 
 #. Installer skip tooltip when a Key is refunded
 #. source: Skips installing plugin and refunds Key.
@@ -3633,7 +3890,7 @@ msgstr ""
 #. source: Parts %d / %d
 #. Keep placeholders unchanged: %d
 msgid "UI.vapidshare_parts"
-msgstr "Parties %d / %d"
+msgstr "%d fragm. / %d"
 
 #. Vapidshare window extracting status
 #. source: Extracting...
@@ -3648,7 +3905,7 @@ msgstr "Terminé"
 #. Vapidshare part row complete status
 #. source: Complete
 msgid "UI.vapidshare_part_complete"
-msgstr "Terminé"
+msgstr "Complété"
 
 #. Vapidshare list hoster column
 #. source: vapidshare.com
@@ -3708,7 +3965,7 @@ msgstr "Arme de départ"
 #. Installer Remove button tooltip
 #. source: Skips installing plugin and removes it from selection pool.
 msgid "UI.installer_remove_tooltip"
-msgstr "Annule l'installation du pilote et l'enlève de la selection"
+msgstr "Annule l'installation du pilote et l'enlève de la sélection"
 
 #. Installer Install button tooltip
 #. source: Installs plugin.
@@ -3738,13 +3995,67 @@ msgstr "Menu pause"
 #. Victory screen title
 #. source: You Won!
 msgid "UI.you_won"
-msgstr "Victoire !"
+msgstr "Victoire."
 
 #. Bluescreen body. {click} and {tab} are input icons
 #. source: A fatal exception has occurred and the system has been terminated to prevent corruption.\n\nCODE_HALTED: SYSTEM_COHERENCE_FAILURE\n\nIf this is the first time you've seen this termination screen, restart your system.\nIf this screen appears again, internal modules may have been compromised.\n\nPlease verify the integrity of your installed components. Unexpected behavior may\nindicate corrupted memory, invalid packet injection, or unauthorized script execution.\n\nIf the issue persists, perform a secure reboot or contact your system's internal administrator.\n\nTechnical Dump:\nSTOP: 0x0000000d (0xFF0000Fa, 0x00000023, 0x00000022, 0x820ea23b)\n\nBeginning forced shutdown...\nMemory cache flushed.\n\nPress {click} to continue. {tab} for stats
 #. Keep placeholders unchanged: {click}, {tab}
 msgid "UI.bluescreen_text"
-msgstr "Un problème a été détecté et le système a été attêté afin de prévenir tout dommage sur votre ordinateur.\n\nCODE_ERREUR:\nSYSTEM_COHERENCE_FAILURE\n\nSi vous voyez cet écran d'arrêt pour la première fois, redémarrez votre ordinateur.\nSi cet écran apparaît encore, suivez ces étapes :\n\nAssurez-vous que tout matériel et logiciels sont installés correctement.\nSi les problèmes persistent, effectuez un redémarrage en mode sans échec ou contactez votre administrateur.\n\nInformation techniques :\nSTOP: 0x0000000d (0xFF0000Fa, 0x00000023, 0x00000022, 0x820ea23b)\n\nVidage de la mémoire terminé.\n\n{click}pour continuer. {tab} pour afficher les records"
+msgstr ""
+"Un problème a été détecté et le système a été arrêté afin de prévenir tout "
+"dommage sur votre ordinateur.\n"
+"CODE_ERREUR : ÉCHEC_DE_COHÉRENCE_SYSTÈME\n"
+"\n"
+"Si vous voyez cet écran d'arrêt pour la première fois, redémarrez votre "
+"ordinateur.\n"
+"Si cet écran apparaît encore, des modules internes peuvent avoir été "
+"compromis.\n"
+"\n"
+"Assurez-vous de l'intégrité des composants installés. Un comportement "
+"inattendu peut indiquer\n"
+"une corruption de la mémoire, une injection de paquets invalides, ou une "
+"exécution de script\n"
+"non autorisé.\n"
+"Si les problèmes persistent, effectuez un redémarrage en mode sans échec ou "
+"contactez votre administrateur.\n"
+"\n"
+"Informations techniques :\n"
+"STOP: 0x0000000d (0xDF0000Fa, 0xE0000023, 0xA0000022, 0xD20ea23b)\n"
+"\n"
+"Initiation d'un arrêt forcé… Vidage du cache mémoire terminé.\n"
+"\n"
+"{click} pour continuer. {tab} pour afficher les statistiques."
+
+#. Bluescreen retry line. {retry} is an input icon
+#. source: {retry} to retry.
+#. Keep placeholders unchanged: {retry}
+msgid "UI.bluescreen_retry"
+msgstr "{retry} pour réessayer."
+
+#. Continue button tooltip on the main menu
+#. source: Continue from your last Restore Point.
+msgid "UI.continue_run"
+msgstr "Reprendre la session"
+
+#. Pause menu quit tooltip when a run save exists
+#. source: Restore Point created at last opened Safe Folder.
+msgid "UI.pause_exit_saved"
+msgstr "Menu pause (Progression sauvée)"
+
+#. Pause menu quit tooltip when no run save exists
+#. source: Quit and lose this run's progress. Reach the next Safe Folder to create a Restore Point.
+msgid "UI.pause_exit_lost"
+msgstr "Menu pause (Progression perdue)"
+
+#. Safe folder hub restore point icon name
+#. source: Restore Point
+msgid "UI.restore_point_name"
+msgstr "Point de restauration"
+
+#. Safe folder hub restore point icon tooltip
+#. source: Double-Click to quit and save this run.
+msgid "UI.restore_point_run"
+msgstr "Double-Clic pour quitter et sauvegarder cette session"
 
 #. Browser address-bar caption
 #. source: Address
@@ -3759,7 +4070,7 @@ msgstr "OK"
 #. Installer Remove button
 #. source: Remove
 msgid "UI.installer_remove"
-msgstr "Supprimer"
+msgstr "Désinstaller"
 
 #. Installer Skip button
 #. source: Skip
@@ -3779,7 +4090,7 @@ msgstr "Archive Clearzone"
 #. Clearzone plugin pick window title
 #. source: Clearzone - Pick Your Plugin
 msgid "UI.rar_plugin_title"
-msgstr "Clearzone - Choisis ton plugin"
+msgstr "Clearzone - Choisissez votre plugin"
 
 #. Clearzone archive clear count
 #. source: %d / %d
@@ -3826,7 +4137,9 @@ msgstr "Télécharger"
 #. Vapidshare part tooltip while another part is downloading
 #. source: Another part is downloading. Get Vapidshare Pro for simultaneous downloads.
 msgid "CLICKABLE.vapid_part_busy"
-msgstr "Une autre partie est en cours de téléchargement. Achète Vapidshare Pro pour télécharger plusieurs fichiers"
+msgstr ""
+"Un autre fragment est en cours de téléchargement. Achetez Vapidshare Pro pour "
+"télécharger plusieurs fichiers."
 
 #. Shop / upgrade screen - reroll button
 #. source: Reroll: %.2f Coin
@@ -3850,7 +4163,7 @@ msgstr "Pièces : %.2f"
 #. source: Keys: %d
 #. Keep placeholders unchanged: %d
 msgid "UI.keys"
-msgstr "Clés: %d"
+msgstr "Clés : %d"
 
 #. Torrent window - tab
 #. source: All (%d)
@@ -3862,7 +4175,7 @@ msgstr "Tous (%d)"
 #. source: Downloading (%d)
 #. Keep placeholders unchanged: %d
 msgid "UI.downloading_count"
-msgstr "En téléchargement (%d)"
+msgstr "En cours (%d)"
 
 #. Torrent window - tab
 #. source: Completed (%d)
@@ -3874,13 +4187,13 @@ msgstr "Terminés (%d)"
 #. source: Stalled (%d)
 #. Keep placeholders unchanged: %d
 msgid "UI.stalled_count"
-msgstr "Bloqué (%d)"
+msgstr "En attente (%d)"
 
 #. End screen exit bar close prompt
 #. source: Press {close} to reboot to main menu...
 #. Keep placeholders unchanged: {close}
 msgid "UI.end_screen_exit_prompt"
-msgstr "Appuie sur {close} pour redémarrer vers le menu principal..."
+msgstr "Appuyez sur {close} pour redémarrer vers le menu principal..."
 
 #. HUD - health label
 #. source: HP: %d/%d
@@ -3934,7 +4247,7 @@ msgstr "Ouvrir {amount} fichiers {file}"
 #. source: Download More RAM {amount} times
 #. Keep placeholders unchanged: {amount}
 msgid "UI.unlock_open_download_ram"
-msgstr "Utiliser Download More RAM {amount} fois"
+msgstr "Télécharger {amount} fois de la RAM"
 
 #. Unlock requirement - successfully extract N Zip files
 #. source: Successfully extract {amount} Zip files
@@ -3968,7 +4281,9 @@ msgstr "Avoir des fenêtres dans les 4 coins en même temps"
 #. Unlock description - overlay windows in all 4 corners
 #. source: Open files until their windows fill every corner of the screen.
 msgid "UI.unlock_corner_windows_desc"
-msgstr "Ouvrir des fichiers jusqu’à ce que leurs fenêtres occupent les quatre coins de l’écran"
+msgstr ""
+"Ouvrir des fichiers jusqu'à ce que leurs fenêtres occupent les quatre coins "
+"de l'écran"
 
 #. Unlock requirement - complete N tasks
 #. source: Complete {amount} tasks
@@ -4041,6 +4356,12 @@ msgstr "Réussir {amount} tirs à la tête"
 msgid "UI.unlock_apply_heat"
 msgstr "Appliquer {amount} charges de chaleur aux ennemis"
 
+#. UI (script-driven)
+#. source: Apply {amount} Lag stacks to enemies
+#. Keep placeholders unchanged: {amount}
+msgid "UI.unlock_apply_lag"
+msgstr "Appliquer {amount} charges de ralentissement aux ennemis"
+
 #. Unlock requirement - reach 2x Processing Speed
 #. source: Reach 2.00× Processing Speed
 msgid "UI.unlock_reach_proc_2x"
@@ -4084,7 +4405,7 @@ msgstr "Mourir {amount} fois"
 #. Hidden 5th weapon slot label
 #. source: Bonus
 msgid "UI.weapon_slot_bonus"
-msgstr ""
+msgstr "Emplacement bonus"
 
 #. Unlock requirement - open N LemWire files
 #. source: Open {amount} LemWire files
@@ -4107,7 +4428,7 @@ msgstr "Vaincre {boss}"
 #. Unlock requirement - defeat any boss
 #. source: Defeat any boss
 msgid "UI.unlock_defeat_any_boss"
-msgstr "Vaincre n’importe quel boss"
+msgstr "Vaincre n'importe quel boss"
 
 #. Unlock reward - boss choice file
 #. source: {boss} File
@@ -4119,7 +4440,8 @@ msgstr "Fichier {boss}"
 #. source: Lets you choose {boss} at the end of a run instead of only Random Boss.
 #. Keep placeholders unchanged: {boss}
 msgid "UI.unlock_boss_choice_desc"
-msgstr "Permet de choisir {boss} à la fin d’une session au lieu de Boss aléatoire"
+msgstr ""
+"Permet de choisir {boss} à la fin d'une session au lieu de Boss aléatoire"
 
 #. Unlock requirement - land a hit of N damage
 #. source: Land a single hit of {amount} damage
@@ -4160,7 +4482,7 @@ msgstr "Mourir 10 fois"
 #. source: Collect {amount} Coin in a single run
 #. Keep placeholders unchanged: {amount}
 msgid "UI.unlock_widget_nos"
-msgstr "Ramasser {amount} pièces en une session"
+msgstr "Ramassez {amount} pièces en une session"
 
 #. UI (script-driven)
 #. source: Temporarily boost cursor speed for a short burst.
@@ -4175,7 +4497,8 @@ msgstr ""
 #. UI (script-driven)
 #. source: Commit crimes for coin while dodging the heat.
 msgid "UI.unlock_widget_crime_desc"
-msgstr "Commettre des délits pour gagner des pièces tout en évitant les ennuis"
+msgstr ""
+"Commettez des crimes pour gagner des pièces tout en évitant les coups de chaud"
 
 #. UI (script-driven)
 #. source: Criminal
@@ -4185,17 +4508,19 @@ msgstr ""
 #. UI (script-driven)
 #. source: Slow the world around you to clear enemies more easily.
 msgid "UI.unlock_widget_bullet_time_desc"
-msgstr "Ralentit le monde autour de vous pour éliminer les ennemis plus facilement"
+msgstr ""
+"Ralentissez le monde autour de vous pour éliminer les ennemis plus facilement"
 
 #. UI (script-driven)
 #. source: Heaps of Pain
 msgid "UI.unlock_widget_bullet_time_reward"
-msgstr ""
+msgstr "Pile de furtivité"
 
 #. UI (script-driven)
 #. source: Buy and sell Keys for Coin in Safe Folders.
 msgid "UI.unlock_file_keybuy_desc"
-msgstr "Acheter et vendre des clés contre des pièces dans les dossiers sécurisés"
+msgstr ""
+"Achetez et vendez des clés contre des pièces dans les dossiers sécurisés"
 
 #. UI (script-driven)
 #. source: KeyBuy
@@ -4205,7 +4530,9 @@ msgstr ""
 #. UI (script-driven)
 #. source: Heal now, or upgrade Health Check files for later battles.
 msgid "UI.unlock_file_health_check_pro_desc"
-msgstr "Se soigner tout de suite ou améliorer les fichiers Health Check pour les prochains combats"
+msgstr ""
+"Se soigner tout de suite ou améliorer les fichiers de diagnostic de santé "
+"pour les prochains combats"
 
 #. UI (script-driven)
 #. source: Health Check Plus
@@ -4235,7 +4562,9 @@ msgstr ""
 #. UI (script-driven)
 #. source: Download multi-part archives that drop Cracked Installers.
 msgid "UI.unlock_file_vapidshare_desc"
-msgstr "Télécharger des archives en plusieurs parties qui donnent des installateurs crackés"
+msgstr ""
+"Télécharger des archives en plusieurs parties qui donnent des installateurs "
+"piratés"
 
 #. UI (script-driven)
 #. source: Vapidshare
@@ -4250,12 +4579,12 @@ msgstr "Installer des plugins sans dépenser de clé"
 #. UI (script-driven)
 #. source: Cracked Installer
 msgid "UI.unlock_file_cracked_installer_reward"
-msgstr ""
+msgstr "installateur piraté"
 
 #. UI (script-driven)
 #. source: Clear a zone of enemies to choose from three plugins.
 msgid "UI.unlock_file_killzone_desc"
-msgstr "Éliminer les ennemis d’une zone pour choisir parmi trois plugins"
+msgstr "Éliminer les ennemis d'une zone pour choisir parmi trois plugins"
 
 #. UI (script-driven)
 #. source: Clearzone
@@ -4275,7 +4604,7 @@ msgstr "Dépenser 3 clés pour installer un plugin légendaire"
 #. UI (script-driven)
 #. source: Legendary Installer
 msgid "UI.unlock_file_legendary_installer_reward"
-msgstr ""
+msgstr "installateur Légendaire"
 
 #. UI (script-driven)
 #. source: Defeat a Plus! enemy in 10 seconds
@@ -4285,7 +4614,31 @@ msgstr "Vaincre un ennemi Plus! en 10 secondes"
 #. UI (script-driven)
 #. source: Install Morgan Antivirus to raise difficulty and spawn extra Plus! enemies.
 msgid "UI.unlock_file_morgan_av_desc"
-msgstr "Installer Morgan Antivirus pour augmenter la difficulté et faire apparaître davantage d’ennemis Plus!"
+msgstr ""
+"Installez Morgan Antivirus pour augmenter la difficulté et faire apparaître "
+"davantage d'ennemis Plus!"
+
+#. UI (script-driven)
+#. source: Apply {amount} Lag stacks to enemies
+#. Keep placeholders unchanged: {amount}
+msgid "UI.unlock_file_stop_responding"
+msgstr "Applique une pile de {amount} ralentissements aux ennemis."
+
+#. UI (script-driven)
+#. source: Freezes every enemy on screen.
+msgid "UI.unlock_file_stop_responding_desc"
+msgstr "Fige tous les ennemis à l'écran."
+
+#. UI (script-driven)
+#. source: Clear {amount} enemies with Internet Cruiser
+#. Keep placeholders unchanged: {amount}
+msgid "UI.unlock_file_weehee_toolbar"
+msgstr "Élimiez {amount} ennemis avec Internet Cruiser"
+
+#. UI (script-driven)
+#. source: Drops a toolbar and hits every enemy on screen.
+msgid "UI.unlock_file_weehee_toolbar_desc"
+msgstr "Fait tomber une barre d'outils et touche chaque ennemi à l'écran."
 
 #. UI (script-driven)
 #. source: Bonus Beanz
@@ -4295,7 +4648,7 @@ msgstr "Beanz bonus"
 #. Lifetime clears milestone description
 #. source: Lifetime enemy clears milestone.
 msgid "UI.unlock_general_kills_desc"
-msgstr "Palier d’ennemis éliminés toutes sessions confondues"
+msgstr "Palier d'ennemis éliminés toutes sessions confondues"
 
 #. Lifetime files milestone description
 #. source: Lifetime files opened milestone.
@@ -4311,7 +4664,7 @@ msgstr "Fichiers {file} ouverts toutes sessions confondues"
 #. Lifetime Download More RAM milestone description
 #. source: Download More RAM completed across all runs.
 msgid "UI.unlock_general_download_ram_desc"
-msgstr "Utilisations de Download More RAM toutes sessions confondues"
+msgstr "Téléchargements de RAM toutes sessions confondues"
 
 #. Lifetime enemy-type clears milestone description
 #. source: {enemy} enemies cleared across all runs.
@@ -4357,7 +4710,9 @@ msgstr "Matériel ancien"
 #. Optional extra difficulty policy - description (legacy_hardware)
 #. source: Enemies move 40% faster and deal 20% more damage.
 msgid "POLICY.legacy_hardware.description"
-msgstr "Les ennemis se déplacent 40% plus vite et infligent 20% de dégâts supplémentaires"
+msgstr ""
+"Les ennemis se déplacent 40 % plus vite et infligent 20 % de dégâts "
+"supplémentaires"
 
 #. Optional extra difficulty policy - name (bloatware)
 #. source: Bloatware
@@ -4367,7 +4722,8 @@ msgstr ""
 #. Optional extra difficulty policy - description (bloatware)
 #. source: 40% more enemies spawn, and enemies have 20% more health.
 msgid "POLICY.bloatware.description"
-msgstr "40% d’ennemis en plus apparaissent et ils ont 20% de PV supplémentaires"
+msgstr ""
+"40 % d'ennemis en plus apparaissent et ils ont 20 % de PV supplémentaires"
 
 #. Optional extra difficulty policy - name (void_breach)
 #. source: Void Breach
@@ -4377,7 +4733,9 @@ msgstr "Brèche du vide"
 #. Optional extra difficulty policy - description (void_breach)
 #. source: The void deals 2x damage and applies 2x Lag.
 msgid "POLICY.void_breach.description"
-msgstr "Le vide inflige 2x fois plus de dégâts et applique 2x fois plus de ralentissement"
+msgstr ""
+"Le vide inflige deux fois plus de dégâts et applique deux fois plus de "
+"ralentissements"
 
 #. Optional extra difficulty policy - name (bad_sector)
 #. source: Bad Sector
@@ -4407,7 +4765,9 @@ msgstr "Activation requise"
 #. Optional extra difficulty policy - description (unsigned_driver)
 #. source: Keygen files do not spawn. Get plugins from cracked installers, or buy Keys at the Key Shop.
 msgid "POLICY.unsigned_driver.description"
-msgstr "Les fichiers Keygen n’apparaissent pas. Obtenez des plugins avec des installateurs crackés ou achetez des clés dans la boutique"
+msgstr ""
+"Les générateurs de clés n'apparaissent pas. Obtenez des plugins avec des "
+"installateurs piratés ou achetez des clés dans la boutique"
 
 #. Optional extra difficulty policy - name (read_only)
 #. source: Read Only
@@ -4417,7 +4777,7 @@ msgstr "Lecture seule"
 #. Optional extra difficulty policy - description (read_only)
 #. source: Rerolls are disabled.
 msgid "POLICY.read_only.description"
-msgstr "Les nouveaux tirages sont désactivés"
+msgstr "Les nouveaux retirages sont désactivés"
 
 #. Optional extra difficulty policy - name (blue_screen_imminent)
 #. source: Blue Screen Imminent
@@ -4427,17 +4787,17 @@ msgstr "Écran bleu imminent"
 #. Optional extra difficulty policy - description (blue_screen_imminent)
 #. source: The post-round escape timer is halved.
 msgid "POLICY.blue_screen_imminent.description"
-msgstr "Le temps pour s’échapper après une manche est divisé par deux"
+msgstr "Le temps pour s'échapper après une manche est réduit de moitié"
 
 #. Optional extra difficulty policy - name (trial_version)
 #. source: Trial Version
 msgid "POLICY.trial_version.name"
-msgstr "Version d’essai"
+msgstr "Version d'essai"
 
 #. Optional extra difficulty policy - description (trial_version)
 #. source: Battle rounds last 2.5 minutes.
 msgid "POLICY.trial_version.description"
-msgstr "Les manches de combat durent 2 min 30 s"
+msgstr "Les manches de combat durent 150 secondes"
 
 #. Optional extra difficulty policy - name (extended_support)
 #. source: Extended Support
@@ -4477,7 +4837,7 @@ msgstr "Dossiers redirigés"
 #. Optional extra difficulty policy - description (redirected_folders)
 #. source: No files spawn in the rounds.
 msgid "POLICY.redirected_folders.description"
-msgstr "Aucun fichier n’apparaît pendant les manches"
+msgstr "Aucun fichier n'apparaît pendant les manches"
 
 #. Optional extra difficulty policy - name (open_relay)
 #. source: Open Relay
@@ -4497,7 +4857,12 @@ msgstr "Colère de Natasha"
 #. Optional extra difficulty policy - description (default_domain_policy)
 #. source: Every standard Policy at once. Enemies are faster, tougher, and more numerous. Halve current HP each Battle Folder. No extra weapons, Keygens, or rerolls. Void is 2x. Escape timer is halved.
 msgid "POLICY.default_domain_policy.description"
-msgstr "Toutes les stratégies standard à la fois. Les ennemis sont plus rapides, plus résistants et plus nombreux. Les PV actuels sont divisés par deux dans chaque dossier de combat. Pas d’armes supplémentaires, de Keygen ni de nouveaux tirages. Le vide inflige deux fois plus de dégâts. Le temps pour s’échapper est divisé par deux"
+msgstr ""
+"Toutes les stratégies standard à la fois. Les ennemis sont plus rapides, plus "
+"résistants et plus nombreux. Les PV actuels sont divisés par deux dans chaque "
+"dossier de combat. Pas d'armes supplémentaires, de Keygen ni de nouveaux "
+"tirages. Le vide inflige deux fois plus de dégâts. Le temps pour s'échapper "
+"est divisé par deux"
 
 #. Policy complete unlock requirement template
 #. source: Complete any protocol using {policy}
@@ -4527,6 +4892,70 @@ msgstr "Terminer le Protocole V avec {policy} activée"
 #. source: keyBuy
 msgid "UI.keybuy_title"
 msgstr ""
+
+#. Last Stop window and desktop icon title
+#. source: Last Stop
+msgid "UI.last_stop_title"
+msgstr "Dernier arrêt"
+
+#. Last Stop description after it is unlocked
+#. source: Your final chance to spend some Coin.
+msgid "UI.last_stop_desc"
+msgstr "Votre dernière chance pour dépenser des pièces."
+
+#. Last Stop upgrade offer button
+#. source: Lucky Upgrades
+msgid "UI.last_stop_upgrades"
+msgstr "Améliorations chanceuses"
+
+#. Last Stop upgrade offer tooltip
+#. source: Choose 1 of 3 Rare or higher stat upgrades.
+msgid "UI.last_stop_upgrades_tooltip"
+msgstr "Choisissez une des trois améliorations rares ou plus."
+
+#. Last Stop random file offer button
+#. source: Create Random File
+msgid "UI.last_stop_file"
+msgstr "Créer un fichier aléatoire"
+
+#. Last Stop random file offer tooltip
+#. source: Drop a random Battle File beside you.
+msgid "UI.last_stop_file_tooltip"
+msgstr "Fait tomber un fichier de combat derrière vous."
+
+#. Last Stop coin to Beanz button
+#. source: %d Coin >>> %d Beanz
+#. Keep placeholders unchanged: %d
+msgid "UI.last_stop_beanz"
+msgstr "%d pièces deviennent %d Beanz."
+
+#. Last Stop coin to Beanz tooltip
+#. source: Convert all remaining Coin into Beanz.
+msgid "UI.last_stop_beanz_tooltip"
+msgstr "Convertit les pièces restantes en Beanz."
+
+#. Last Stop upgrade picker title
+#. source: Last Stop - Pick Your Upgrade
+msgid "UI.last_stop_upgrade_title"
+msgstr "Dernier arrêt - Choisissez votre amélioration"
+
+#. Unlock requirement - finish a run with N Coin leftover
+#. source: Finish a run with {amount} Coin leftover
+#. Keep placeholders unchanged: {amount}
+msgid "UI.unlock_coin_leftover"
+msgstr "Terminer une session avec {amount} pièces restantes."
+
+#. Unlock reward name - Last Stop
+#. source: Last Stop
+msgid "UI.unlock_file_last_stop_reward"
+msgstr "Dernier arrêt"
+
+#. Last Stop description before it is unlocked
+#. source: Your final chance to spend some Coin, or turn it into Beanz.
+msgid "UI.unlock_file_last_stop_desc"
+msgstr ""
+"Votre dernière chance pour dépenser des pièces,\n"
+"ou les convertir en Beanz."
 
 #. KeyBuy buy button
 #. source: Buy a Key
@@ -4559,7 +4988,9 @@ msgstr "Dépenser {cost} pièces pour 1 clé"
 #. source: Sell 1 Key for {cost} Coin.\nMarketplace fee keeps {fee} Coin.
 #. Keep placeholders unchanged: {cost}, {fee}
 msgid "UI.keybuy_sell_tooltip"
-msgstr "Vendre 1 clé pour {cost} pièces\nLe marché prélève {fee} pièces de frais"
+msgstr ""
+"Vendre 1 clé pour {cost} pièces.\n"
+"Le marché prélève {fee} pièces de frais."
 
 #. KeyBuy nav links under the logo
 #. source: home | buy | sell | my keys | help
@@ -4594,7 +5025,9 @@ msgstr "Améliorés"
 #. Health Check Pro upgrade-files tooltip
 #. source: Health Check files in the next battles drop more hearts this run.
 msgid "UI.health_check_pro_boost_tooltip"
-msgstr "Les fichiers Health Check des prochains combats donnent plus de cœurs pendant cette session"
+msgstr ""
+"Les fichiers de diagnostic de santé des prochains combats donnent plus de "
+"cœurs pendant cette session"
 
 #. Health Check Pro heal tooltip
 #. source: Restore 50% of your Max HP right now.
@@ -4609,7 +5042,7 @@ msgstr "Protégez votre PC"
 #. Health Check Pro file-upgrade card title
 #. source: Health Check Files
 msgid "UI.health_check_pro_file_head"
-msgstr "Fichiers Health Check"
+msgstr "Fichiers de Diagnostic de Santé"
 
 #. Health Check Pro heal card title
 #. source: Instant Repair
@@ -4619,7 +5052,9 @@ msgstr "Réparation immédiate"
 #. Health Check Pro file-upgrade explanation
 #. source: Upgrading makes Health Check files in battle drop more hearts.
 msgid "UI.health_check_pro_file_blurb"
-msgstr "Une fois améliorés, les fichiers Health Check donnent plus de cœurs en combat"
+msgstr ""
+"Une fois améliorés, les fichiers de diagnostic de santé donnent plus de cœurs "
+"en combat"
 
 #. Health Check Pro current heart range
 #. source: Now: {min}–{max} HP
@@ -4664,7 +5099,8 @@ msgstr "Gestionnaire des finances"
 #. Finance Manager last-folder warning
 #. source: Last folder: withdraw before the last battle!
 msgid "UI.stock_trader_warning"
-msgstr "Dernier dossier : retirez votre investissement avant le dernier combat !"
+msgstr ""
+"Dernier dossier : retirez votre investissement avant le dernier combat !"
 
 #. Finance Manager performance group
 #. source: Performance
@@ -4759,12 +5195,12 @@ msgstr "Confirmer le dépôt en attente"
 #. Finance Manager withdraw button tooltip
 #. source: Cash out your current investment to Coin.
 msgid "UI.stock_trader_withdraw_tooltip"
-msgstr "Retirer l’investissement en cours et récupérer les pièces"
+msgstr "Retirer l'investissement en cours et récupérer les pièces"
 
 #. Ethanol 130% window explanation
 #. source: Pay Coin to roll a copy of a random plugin you already have installed.
 msgid "UI.ethanol_body"
-msgstr "Payer des pièces pour copier au hasard un plugin déjà installé"
+msgstr "Payer des pièces pour copier au hasard un plugin déjà installé."
 
 #. Ethanol 130% copy button
 #. source: Copy: {cost} Coin
@@ -4795,7 +5231,7 @@ msgstr "Déjà utilisé dans ce dossier"
 #. Ethanol 130% idle panel title
 #. source: Ready to Distill...
 msgid "UI.ethanol_ready"
-msgstr "Distillation prête…"
+msgstr "Prêt à distiller..."
 
 #. Ethanol 130% copying panel title
 #. source: Copying Plugin...
@@ -4898,7 +5334,7 @@ msgstr "Double-clic pour acheter (%d Beanz)"
 #. source: Need %d Beanz to purchase
 #. Keep placeholders unchanged: %d
 msgid "CLICKABLE.cant_afford_beanz"
-msgstr "Il te faut %d Beanz pour acheter"
+msgstr "Il vous faut %d Beanz pour acheter"
 
 #. Desktop icon tooltip
 #. source: Double-Click to Open Link
@@ -4913,13 +5349,15 @@ msgstr "Double-clic pour changer la langue"
 #. Desktop icon tooltip
 #. source: Double-Click to Open Link[br]Translations in the game are generously included by community contribution.
 msgid "CLICKABLE.github_translations"
-msgstr "Double-clic pour ouvrir le lien[br]Les traductions sont possibles grâce aux contributions de la communauté"
+msgstr ""
+"Double-clic pour ouvrir le lien[br]Les traductions sont possibles grâce aux "
+"contributions de la communauté"
 
 #. Desktop icon tooltip
 #. source: %.0f%% chance of Success
 #. Keep placeholders unchanged: %.0f, %%
 msgid "CLICKABLE.success_chance"
-msgstr "%.0f %% de chance de réussite"
+msgstr "%.0f %% de chances de réussite"
 
 #. Desktop icon tooltip
 #. source: Uses 1 Key
@@ -4944,7 +5382,7 @@ msgstr "Détruit tout ce qui est à l'écran !"
 #. Desktop icon tooltip
 #. source: Harder run. Extra Plus! enemies.
 msgid "CLICKABLE.morgan_av_warning"
-msgstr "Session plus difficile. Ennemis Plus! supplémentaires"
+msgstr "Session plus difficile avec des ennemis Plus! supplémentaires."
 
 #. Stat tooltip
 #. source: Level %d
@@ -5061,19 +5499,23 @@ msgstr ""
 #. source: Extracting file: \n%s from /.???
 #. Keep placeholders unchanged: %s
 msgid "ZIP.extracting"
-msgstr "Extraction du fichier : \n%s depuis /.???"
+msgstr ""
+"Extraction du fichier : \n"
+"%s depuis /.???"
 
 #. Zip extractor window
 #. source: Estimated time left: {m}m {s}s ({cur} KB of {max} KB) \nProcessing rate: {rate} KB/Sec
 #. Keep placeholders unchanged: {m}, {s}, {cur}, {max}, {rate}
 msgid "ZIP.progress"
-msgstr "Temps restant estimé : {m}m {s}s ({cur} Ko sur {max} Ko)\nVitesse : {rate} Ko/s"
+msgstr ""
+"Temps restant estimé : {m} m {s} s ({cur} Ko sur {max} Ko)\n"
+"Vitesse : {rate} Ko/s"
 
 #. Zip extractor window
 #. source: %s extracted successfully.
 #. Keep placeholders unchanged: %s
 msgid "ZIP.extracted_success"
-msgstr "%s extrait"
+msgstr "%s extrait avec succès"
 
 #. DLL
 #. source: Missing dynamic link library %s located.
@@ -5099,12 +5541,12 @@ msgstr ""
 #. Desktop icon tooltip
 #. source: cracked_installer.pgi
 msgid "CLICKABLE.filename.cracked_installer"
-msgstr ""
+msgstr "install_ pirate.pgi"
 
 #. Desktop icon tooltip
 #. source: LEGENDARY_SETUP.exe
 msgid "CLICKABLE.filename.legendary_installer"
-msgstr ""
+msgstr "INSTALL_DE LÉGENDE.exe"
 
 #. Desktop icon tooltip
 #. source: MorganAV.pgi
@@ -5189,7 +5631,9 @@ msgstr ""
 #. Run stats panel row
 #. source: Run score from clears, levels, safe folders, and a completion bonus.
 msgid "RUNSTAT.score_desc"
-msgstr "Score calculé selon les éliminations, les niveaux, les dossiers sécurisés et le bonus de fin de session"
+msgstr ""
+"Score calculé selon les éliminations, les niveaux, les dossiers sécurisés et "
+"le bonus de fin de session."
 
 #. Run stats panel row
 #. source: Class
@@ -5277,7 +5721,9 @@ msgstr "Clés ramassées dans le dernier dossier de combat"
 #. Safe Folder explorer - last round Beanz tooltip
 #. source: Beanz earned in the last Battle Folder, including the Safe Folder award.
 msgid "RUNSTAT.last_round_beanz_desc"
-msgstr "Beanz gagnés dans le dernier dossier de combat, récompense du dossier sécurisé comprise"
+msgstr ""
+"Beanz gagnés dans le dernier dossier de combat, récompense du dossier "
+"sécurisé comprise."
 
 #. Run and last-round DPS label
 #. source: DPS
@@ -5287,7 +5733,9 @@ msgstr ""
 #. Run DPS tooltip
 #. source: Damage per second this run, during Battle Folders only.
 msgid "RUNSTAT.dps_desc"
-msgstr "Dégâts par seconde pendant cette session, uniquement dans les dossiers de combat"
+msgstr ""
+"Dégâts par seconde pendant cette session, uniquement dans les dossiers de "
+"combat."
 
 #. Run damage dealt tooltip
 #. source: Total damage dealt this run.
@@ -5321,7 +5769,7 @@ msgstr "Dégâts infligés dans le dernier dossier de combat"
 
 #. Scene label
 msgid "Packet Loss"
-msgstr "Perte de paquets"
+msgstr "Périphérique indisponible"
 
 #. Scene label
 #. source: Memory Leak!
@@ -5355,15 +5803,15 @@ msgstr "Collecteur de données"
 
 #. Scene label
 msgid "Health Check"
-msgstr ""
+msgstr "Diagnostic de santé"
 
 #. Scene label
 msgid "Pointer Trails"
-msgstr ""
+msgstr "Traçage du pointeur"
 
 #. Scene label
 msgid "Download More RAM"
-msgstr ""
+msgstr "Téléchargez plus de RAM"
 
 #. RAM download complete
 msgid "RAM download complete."
@@ -5379,7 +5827,54 @@ msgstr ""
 
 #. frenzy
 msgid "frenzy.exe"
+msgstr "frénésie.exe"
+
+#. Desktop icon tooltip
+#. source: Stop Responding
+msgid "CLICKABLE.filename.stop_responding"
+msgstr "Renvoi d'exception"
+
+#. Desktop icon tooltip
+#. source: Weehee! Toolbar
+msgid "CLICKABLE.filename.weehee_toolbar"
+msgstr "Barre d'outils Weehee!"
+
+#. Desktop icon tooltip
+#. source: Every enemy on screen stops responding.
+msgid "CLICKABLE.stop_responding_warning"
+msgstr "Chaque ennemi à l'écran s'arrête de réagir."
+
+#. Stop Responding window - top line. {0} is the enemy count
+#. source: {0} enemies have encountered a problem and need to close. We are sorry for the inconvenience.
+#. Keep placeholders unchanged: {0}
+msgid "CLICKABLE.stop_responding_headline"
 msgstr ""
+"{0} objets ont rencontré un problème et doivent se figer.\n"
+"Nous vous prions de nous excuser pour le\n"
+"désagrément encouru."
+
+#. Stop Responding window - lower paragraph
+#. source: If you were in the middle of something, the information you were working on might be lost.\n\nPlease tell us about this problem. An error report has been created.
+msgid "CLICKABLE.stop_responding_body"
+msgstr ""
+"Si vous étiez en train d'effectuer un travail en cours,\n"
+"les informations sur lesquelles vous travailliez\n"
+"peuvent avoir été perdues."
+
+#. Stop Responding window - Send Error Report button
+#. source: Send Error Report
+msgid "CLICKABLE.stop_responding_send"
+msgstr "Envoyer le rapport d'erreurs"
+
+#. Stop Responding window - Don't Send button
+#. source: Don't Send
+msgid "CLICKABLE.stop_responding_dont_send"
+msgstr "Ne pas envoyer"
+
+#. Desktop icon tooltip
+#. source: Drops and hits every enemy on screen.
+msgid "CLICKABLE.weehee_warning"
+msgstr "Tombe en touchant chaque ennemi à l'écran."
 
 #. Vapidshare
 msgid "Vapidshare.exe"
@@ -5423,28 +5918,34 @@ msgstr "Vide"
 
 #. Vapor window
 #. source: {0} files failed to validate and will be reaquired.
+#. Keep placeholders unchanged: {0}
 msgid "VAPOR.validate_fail"
-msgstr "Erreur de validation sur {0} fichiers, qui seront téléchargés à nouveau."
+msgstr ""
+"Erreur de validation sur {0} fichiers, qui seront téléchargés à nouveau."
 
 #. Weapon driver / overclock card - name (overclocked)
 #. source: Overclocked
 msgid "DRIVER.overclocked.name"
-msgstr "Overclocké"
+msgstr "Surcadencé"
 
 #. Weapon driver / overclock card - description (overclocked)
 #. source: Multiply Damage 1.6x.\nReduce Refresh -15%.
 msgid "DRIVER.overclocked.description"
-msgstr "Dégâts ×1,6\nVitesse de recharge -15 %"
+msgstr ""
+"Dégâts multipliés par 60 % supplémentaires,\n"
+"vitesse de recharge réduite de 15 %."
 
 #. Weapon driver / overclock card - name (hyperthreaded)
 #. source: Hyperthreaded
 msgid "DRIVER.hyperthreaded.name"
-msgstr "Hyperthreadé"
+msgstr "Hyper-threadé"
 
 #. Weapon driver / overclock card - description (hyperthreaded)
 #. source: Add +2 Amount.\nReduce Damage -20%.
 msgid "DRIVER.hyperthreaded.description"
-msgstr "Quantité +2\nDégâts -20 %"
+msgstr ""
+"2 occurrences supplémentaires,\n"
+"dégâts réduits de 20 %."
 
 #. Weapon driver / overclock card - name (turbo_clock)
 #. source: Turbo Clock
@@ -5454,17 +5955,19 @@ msgstr "Fréquence turbo"
 #. Weapon driver / overclock card - description (turbo_clock)
 #. source: Increase Speed +50%.\nReduce Power -15%.
 msgid "DRIVER.turbo_clock.description"
-msgstr "Vitesse +50 %\nPuissance -15 %"
+msgstr ""
+"Vitesse augmentée de moitié,\n"
+"puissance réduite de 15 %."
 
 #. Weapon driver / overclock card - name (bloated_cache)
 #. source: Bloated Cache
 msgid "DRIVER.bloated_cache.name"
-msgstr "Cache gonflé"
+msgstr "Cache plein de superflu"
 
 #. Weapon driver / overclock card - description (bloated_cache)
 #. source: Multiply Size 1.5x.
 msgid "DRIVER.bloated_cache.description"
-msgstr "Taille ×1,5"
+msgstr "Taille augmentée de moitié"
 
 #. Weapon driver / overclock card - name (extended_table)
 #. source: Extended Table
@@ -5474,17 +5977,19 @@ msgstr "Table étendue"
 #. Weapon driver / overclock card - description (extended_table)
 #. source: Attack Speed no longer makes this weapon expire sooner.
 msgid "DRIVER.extended_table.description"
-msgstr "La vitesse d’attaque ne réduit plus la durée de vie de cette arme"
+msgstr "La vitesse d'attaque ne réduit plus la durée de vie de cette arme"
 
 #. Weapon driver / overclock card - name (bumper)
 #. source: Bumper
 msgid "DRIVER.bumper.name"
-msgstr "Pare-chocs"
+msgstr "Meilleure trajectoire orbitale"
 
 #. Weapon driver / overclock card - description (bumper)
 #. source: On wall bounce: Increase Damage +50% and trigger a Blast.
 msgid "DRIVER.bumper.description"
-msgstr "Au rebond contre un mur : dégâts +50 % et déclenchement d’une explosion"
+msgstr ""
+"Au rebond contre un mur, dégâts augmentés\n"
+"de moitié et déclenchement d'une explosion"
 
 #. Weapon driver / overclock card - name (avd_fragmented)
 #. source: Fragmented
@@ -5494,7 +5999,9 @@ msgstr "Fragmenté"
 #. Weapon driver / overclock card - description (avd_fragmented)
 #. source: On wall bounce: split into two half-size copies.\nCopies can split once.
 msgid "DRIVER.avd_fragmented.description"
-msgstr "Au rebond contre un mur : se divise en deux copies de moitié moins grandes\nChaque copie peut se diviser une fois"
+msgstr ""
+"Chaque occurrence qui rebondit contre un mur se divise en deux\n"
+"copies moitié moins grandes, une fois seulement."
 
 #. Weapon driver / overclock card - name (avn_away)
 #. source: Away Message
@@ -5504,7 +6011,9 @@ msgstr "Message d'absence"
 #. Weapon driver / overclock card - description (avn_away)
 #. source: Add +1 Amount. Increase Speed +20%.\nIncrease Size +15%.
 msgid "DRIVER.avn_away.description"
-msgstr "Quantité +1. Vitesse +20 %\nTaille +15 %"
+msgstr ""
+"1 occurrence supplémentaire,\n"
+"Vitesse augmentée de 20 %, la taille de 15 %."
 
 #. Weapon driver / overclock card - name (avn_buddy)
 #. source: Buddy List
@@ -5514,7 +6023,9 @@ msgstr "Liste d'amis"
 #. Weapon driver / overclock card - description (avn_buddy)
 #. source: Add +2 Amount.\nIncrease Power +15%.
 msgid "DRIVER.avn_buddy.description"
-msgstr "Quantité +2\nPuissance +15 %"
+msgstr ""
+"2 occurrences supplémentaires,\n"
+"puissance augmentée de 15 %."
 
 #. Weapon driver / overclock card - name (blatand_pair)
 #. source: Paired Devices
@@ -5524,7 +6035,9 @@ msgstr "Appareils associés"
 #. Weapon driver / overclock card - description (blatand_pair)
 #. source: Add +1 Amount. Increase Power +25%.\nIncrease Speed +20%.
 msgid "DRIVER.blatand_pair.description"
-msgstr "Quantité +1. Puissance +25 %\nVitesse +20 %"
+msgstr ""
+"2 occurrences supplémentaires,\n"
+"puissance augmentée de 15 %, vitesse de 20 %."
 
 #. Weapon driver / overclock card - name (bubbles_soap)
 #. source: Soap
@@ -5534,7 +6047,9 @@ msgstr "Savon"
 #. Weapon driver / overclock card - description (bubbles_soap)
 #. source: Add +1 Amount.\nIncrease Size +40%.
 msgid "DRIVER.bubbles_soap.description"
-msgstr "Quantité +1\nTaille +40 %"
+msgstr ""
+"1 occurrence supplémentaire,\n"
+"taille augmentée de 40 %"
 
 #. Weapon driver / overclock card - name (bubbles_suds)
 #. source: Suds
@@ -5544,7 +6059,9 @@ msgstr "Mousse"
 #. Weapon driver / overclock card - description (bubbles_suds)
 #. source: On wall bounce: split into two half-size copies.\nCopies can split once.
 msgid "DRIVER.bubbles_suds.description"
-msgstr "Au rebond contre un mur : se divise en deux copies de moitié moins grandes\nChaque copie peut se diviser une fois"
+msgstr ""
+"Chaque occurrence qui rebondit contre un mur se divise en deux\n"
+"copies moitié moins grandes, une fois seulement."
 
 #. Weapon driver / overclock card - name (cdrive_seek)
 #. source: Seek
@@ -5554,7 +6071,9 @@ msgstr "Positionnement"
 #. Weapon driver / overclock card - description (cdrive_seek)
 #. source: Converts Repel to Lag.\nIncrease Speed +60%.
 msgid "DRIVER.cdrive_seek.description"
-msgstr "Convertit la répulsion en ralentissement\nVitesse +60 %"
+msgstr ""
+"Convertit la répulsion en ralentissement.\n"
+"Vitesse augmentée de 60 %."
 
 #. Weapon driver / overclock card - name (cdrive_cleanup)
 #. source: Disk Cleanup
@@ -5564,7 +6083,7 @@ msgstr "Nettoyage de disque"
 #. Weapon driver / overclock card - description (cdrive_cleanup)
 #. source: Slams target enemies on screen.
 msgid "DRIVER.cdrive_cleanup.description"
-msgstr "Écrase les ennemis ciblés à l’écran"
+msgstr "Écrase les ennemis ciblés à l'écran"
 
 #. Weapon driver / overclock card - name (cone_detour)
 #. source: Detour
@@ -5574,7 +6093,9 @@ msgstr "Déviation"
 #. Weapon driver / overclock card - description (cone_detour)
 #. source: Converts Heat to Lag. Increase Size +35%.\nIncrease Damage +15%.
 msgid "DRIVER.cone_detour.description"
-msgstr "Convertit la chaleur en ralentissement. Taille +35 %\nDégâts +15 %"
+msgstr ""
+"Convertit la chaleur en ralentissement.\n"
+"Taille augmentée de 35 %, dégâts de 15 %."
 
 #. Weapon driver / overclock card - name (cone_workzone)
 #. source: Work Zone
@@ -5584,7 +6105,9 @@ msgstr "Zone de travaux"
 #. Weapon driver / overclock card - description (cone_workzone)
 #. source: Add +1 Amount.\nIncrease Power +30%.
 msgid "DRIVER.cone_workzone.description"
-msgstr "Quantité +1\nPuissance +30 %"
+msgstr ""
+"1 occurrence supplémentaire,\n"
+"puissance augmentée de 30 %."
 
 #. Weapon driver / overclock card - name (cruiser_multitab)
 #. source: Browser Hijack
@@ -5594,17 +6117,19 @@ msgstr "Détournement de navigateur"
 #. Weapon driver / overclock card - description (cruiser_multitab)
 #. source: Converts Lag to Infect. Add +1 Amount.\nIncrease Power +25%.
 msgid "DRIVER.cruiser_multitab.description"
-msgstr "Convertit le ralentissement en infection. Quantité +1\nPuissance +25 %"
+msgstr ""
+"Convertit le ralentissement en infection.\n"
+"Une occurrence supplémentaire, puissance augmentée de 25 %."
 
 #. Weapon driver / overclock card - name (cruiser_popup)
 #. source: Popup Storm
 msgid "DRIVER.cruiser_popup.name"
-msgstr "Tempête de pop-ups"
+msgstr "Tempête de fenêtres intempestives"
 
 #. Weapon driver / overclock card - description (cruiser_popup)
 #. source: Tabs chase enemies until the attack ends.
 msgid "DRIVER.cruiser_popup.description"
-msgstr "Les onglets poursuivent les ennemis jusqu’à la fin de l’attaque"
+msgstr "Les onglets poursuivent les ennemis jusqu'à la fin de l'attaque"
 
 #. Weapon driver / overclock card - name (cut_cleave)
 #. source: Cleave
@@ -5614,7 +6139,9 @@ msgstr "Fendoir"
 #. Weapon driver / overclock card - description (cut_cleave)
 #. source: Converts Repel to Infect. Increase Size +80%.\nAdd -0.5 Amount.
 msgid "DRIVER.cut_cleave.description"
-msgstr "Convertit la répulsion en infection. Taille +80 %\nQuantité -0,5"
+msgstr ""
+"Convertit la répulsion en infection.\n"
+"Taille augmentée de 80 %, quantité réduite de 0,5."
 
 #. Weapon driver / overclock card - name (cut_papercut)
 #. source: Paper Cut
@@ -5624,22 +6151,26 @@ msgstr "Coupure de papier"
 #. Weapon driver / overclock card - description (cut_papercut)
 #. source: Add +2 Amount.\nIncrease Speed +25%.
 msgid "DRIVER.cut_papercut.description"
-msgstr "Quantité +2\nVitesse +25 %"
+msgstr ""
+"2 occurrences supplémentaires,\n"
+"vitesse augmentée de 25 %."
 
 #. Weapon driver / overclock card - name (email_cc)
 #. source: Flame Mail
 msgid "DRIVER.email_cc.name"
-msgstr "Mail incendiaire"
+msgstr "Courriel incendiaire"
 
 #. Weapon driver / overclock card - description (email_cc)
 #. source: Converts Infect to Heat. Add +1 Amount.\nIncrease Speed +35%.
 msgid "DRIVER.email_cc.description"
-msgstr "Convertit l’infection en chaleur. Quantité +1\nVitesse +35 %"
+msgstr ""
+"Convertit l'infection en chaleur. 1 occurrence\n"
+"supplémentaire, vitesse augmentée de 35 %."
 
 #. Weapon driver / overclock card - name (email_bounce)
 #. source: Undeliverable
 msgid "DRIVER.email_bounce.name"
-msgstr "Non distribuable"
+msgstr "Non délivré"
 
 #. Weapon driver / overclock card - description (email_bounce)
 #. source: When the last envelope bounces, start Refresh.
@@ -5649,22 +6180,24 @@ msgstr "La recharge commence au rebond de la dernière enveloppe"
 #. Weapon driver / overclock card - name (firewall_deny)
 #. source: Deny
 msgid "DRIVER.firewall_deny.name"
-msgstr "Refuser"
+msgstr "Règle de blocage"
 
 #. Weapon driver / overclock card - description (firewall_deny)
 #. source: Increase Power +50%. Add +1 Amount.
 msgid "DRIVER.firewall_deny.description"
-msgstr "Puissance +50 %. Quantité +1"
+msgstr ""
+"1 cercle supplémentaire,\n"
+"puissance augmentée de 50 %."
 
 #. Weapon driver / overclock card - name (firewall_stealth)
 #. source: Flameout
 msgid "DRIVER.firewall_stealth.name"
-msgstr "Extinction"
+msgstr "Furtivité"
 
 #. Weapon driver / overclock card - description (firewall_stealth)
 #. source: When the last flame dies, start Refresh.
 msgid "DRIVER.firewall_stealth.description"
-msgstr "La recharge commence quand la dernière flamme s’éteint"
+msgstr "La recharge commence quand la dernière flamme s'éteint"
 
 #. Weapon driver / overclock card - name (fontart_bold)
 #. source: Bold
@@ -5674,7 +6207,9 @@ msgstr "Gras"
 #. Weapon driver / overclock card - description (fontart_bold)
 #. source: Increase Size +60%. Increase Power +60%.\nReduce Amount -25%.
 msgid "DRIVER.fontart_bold.description"
-msgstr "Taille +60 %. Puissance +60 %\nQuantité -25 %"
+msgstr ""
+"Taille et puissance augmentées de 60 %,\n"
+"nombre d'occurrences réduit de trois-quarts."
 
 #. Weapon driver / overclock card - name (fontart_wordart)
 #. source: Outline
@@ -5684,7 +6219,9 @@ msgstr "Contour"
 #. Weapon driver / overclock card - description (fontart_wordart)
 #. source: Increase Size +40%.\nAdd +1 Amount.
 msgid "DRIVER.fontart_wordart.description"
-msgstr "Taille +40 %\nQuantité +1"
+msgstr ""
+"1 occurrence supplémentaire,\n"
+"taille augmentée de 40 %"
 
 #. Weapon driver / overclock card - name (fraps_benchmark)
 #. source: Benchmark
@@ -5694,17 +6231,21 @@ msgstr ""
 #. Weapon driver / overclock card - description (fraps_benchmark)
 #. source: Converts Repel to Heat. Increase Damage +25%.\nIncrease Speed +20%.
 msgid "DRIVER.fraps_benchmark.description"
-msgstr "Convertit la répulsion en chaleur. Dégâts +25 %\nVitesse +20 %"
+msgstr ""
+"Convertit la répulsion en chaleur.\n"
+"Dégâts augmentés de 25 %, vitesse de 20 %."
 
 #. Weapon driver / overclock card - name (fraps_vsync)
 #. source: VSync
 msgid "DRIVER.fraps_vsync.name"
-msgstr ""
+msgstr "Synchronisation verticale"
 
 #. Weapon driver / overclock card - description (fraps_vsync)
 #. source: FPS numbers bounce off walls.\nIncrease Size +20%.
 msgid "DRIVER.fraps_vsync.description"
-msgstr "Les nombres de FPS rebondissent contre les murs\nTaille +20 %"
+msgstr ""
+"Les nombres d'IPS rebondissent contre les murs et\n"
+"leur taille augmente de 20 %."
 
 #. Weapon driver / overclock card - name (hitmarkers_headhunter)
 #. source: Headhunter
@@ -5714,12 +6255,14 @@ msgstr "Chasseur de têtes"
 #. Weapon driver / overclock card - description (hitmarkers_headhunter)
 #. source: Increase execute chance. Converts Repel to Heat.\nReduce Damage -15%.
 msgid "DRIVER.hitmarkers_headhunter.description"
-msgstr "Augmente les probabilités d’exécution. Convertit la répulsion en chaleur\nDégâts -15 %"
+msgstr ""
+"Augmente les probabilités d'exécution et convertit la répulsion en chaleur.\n"
+"Dégâts réduits de 15 %."
 
 #. Weapon driver / overclock card - name (hitmarkers_killstreak)
 #. source: Killstreak
 msgid "DRIVER.hitmarkers_killstreak.name"
-msgstr "Série d’éliminations"
+msgstr "Série d'éliminations"
 
 #. Weapon driver / overclock card - description (hitmarkers_killstreak)
 #. source: Cleared enemies increase attack Speed in the next attack.
@@ -5734,7 +6277,9 @@ msgstr "Charge incendiaire"
 #. Weapon driver / overclock card - description (minesweeper_flag)
 #. source: Converts Repel to Heat. Add +1 Amount.\nIncrease Power +20%.
 msgid "DRIVER.minesweeper_flag.description"
-msgstr "Convertit la répulsion en chaleur. Quantité +1\nPuissance +20 %"
+msgstr ""
+"Convertit la répulsion en chaleur. 1 occurrence supplémentaire,\n"
+"puissance augmentée de 20 %."
 
 #. Weapon driver / overclock card - name (minesweeper_chord)
 #. source: Chord
@@ -5744,7 +6289,7 @@ msgstr "Clic combiné"
 #. Weapon driver / overclock card - description (minesweeper_chord)
 #. source: Mines stay until triggered.
 msgid "DRIVER.minesweeper_chord.description"
-msgstr "Les mines restent en place jusqu’à leur déclenchement"
+msgstr "Les mines restent en place jusqu'à leur déclenchement"
 
 #. Weapon driver / overclock card - name (modem_handshake)
 #. source: Feedback
@@ -5754,7 +6299,9 @@ msgstr "Larsen"
 #. Weapon driver / overclock card - description (modem_handshake)
 #. source: Converts Repel to Lag. Add +1 Amount.\nIncrease Size +25%.
 msgid "DRIVER.modem_handshake.description"
-msgstr "Convertit la répulsion en ralentissement. Quantité +1\nTaille +25 %"
+msgstr ""
+"Convertit la répulsion en ralentissement.\n"
+"1 occurrence supplémentaire, taille augmentée de 25 %."
 
 #. Weapon driver / overclock card - name (modem_broadband)
 #. source: Gain
@@ -5764,17 +6311,21 @@ msgstr ""
 #. Weapon driver / overclock card - description (modem_broadband)
 #. source: Increase Speed +50%.\nIncrease Damage +20%.
 msgid "DRIVER.modem_broadband.description"
-msgstr "Vitesse +50 %\nDégâts +20 %"
+msgstr ""
+"Vitesse augmentée de moitié\n"
+"et dégâts de 20 %."
 
 #. Weapon driver / overclock card - name (orchestra_fortissimo)
 #. source: Tab Overload
 msgid "DRIVER.orchestra_fortissimo.name"
-msgstr "Fortissimo"
+msgstr "Ouverture d'onglets Allegro Presto"
 
 #. Weapon driver / overclock card - description (orchestra_fortissimo)
 #. source: Converts Infect to Heat. Increase Damage +35%.\nIncrease Power +35%.
 msgid "DRIVER.orchestra_fortissimo.description"
-msgstr "Convertit l’infection en chaleur. Dégâts +35 %\nPuissance +35 %"
+msgstr ""
+"Convertit l'infection en chaleur. Dégâts augmentés de 35 %,\n"
+"puissance de 35 %."
 
 #. Weapon driver / overclock card - name (orchestra_taskkill)
 #. source: End Process
@@ -5784,27 +6335,31 @@ msgstr "Terminer le processus"
 #. Weapon driver / overclock card - description (orchestra_taskkill)
 #. source: Increase execute chance.
 msgid "DRIVER.orchestra_taskkill.description"
-msgstr "Augmente les probabilités d’exécution"
+msgstr "Augmente les probabilités d'exécution"
 
 #. Weapon driver / overclock card - name (paint_spill)
 #. source: Spill
 msgid "DRIVER.paint_spill.name"
-msgstr "Déversement"
+msgstr "Renversement"
 
 #. Weapon driver / overclock card - description (paint_spill)
 #. source: Increase Size +100%.\nReduce Damage -20%.
 msgid "DRIVER.paint_spill.description"
-msgstr "Taille +100 %\nDégâts -20 %"
+msgstr ""
+"La taille est doublée, mais\n"
+"les dégâts sont réduits de 20 %."
 
 #. Weapon driver / overclock card - name (paint_fill)
 #. source: Fill Bucket
 msgid "DRIVER.paint_fill.name"
-msgstr "Pot de peinture"
+msgstr "Remplissage de zone"
 
 #. Weapon driver / overclock card - description (paint_fill)
 #. source: Add +1 Amount.\nIncrease Power +40%.
 msgid "DRIVER.paint_fill.description"
-msgstr "Quantité +1\nPuissance +40 %"
+msgstr ""
+"1 occurrence supplémentaire,\n"
+"puissance augmentée de 40 %"
 
 #. Weapon driver / overclock card - name (pinball_tilted)
 #. source: Tilted
@@ -5814,7 +6369,9 @@ msgstr "Tilt"
 #. Weapon driver / overclock card - description (pinball_tilted)
 #. source: On wall bounce: Increase Size. Happens up to twice.\nReduce Size -30%.
 msgid "DRIVER.pinball_tilted.description"
-msgstr "Au rebond contre un mur : augmente la taille, jusqu’à deux fois\nTaille -30 %"
+msgstr ""
+"Taille désormais réduite de 30 %.\n"
+"Au rebond contre un mur, la taille augmente jusqu'à deux fois."
 
 #. Weapon driver / overclock card - name (quarantine_strict)
 #. source: Strict
@@ -5824,7 +6381,9 @@ msgstr ""
 #. Weapon driver / overclock card - description (quarantine_strict)
 #. source: Converts Repel to Infect.\nIncrease Power +70%.
 msgid "DRIVER.quarantine_strict.description"
-msgstr "Convertit la répulsion en infection\nPuissance +70 %"
+msgstr ""
+"Convertit la répulsion en infection.\n"
+"Puissance augmentée de 70 %."
 
 #. Weapon driver / overclock card - name (quarantine_heuristic)
 #. source: Heuristic
@@ -5834,7 +6393,7 @@ msgstr "Heuristique"
 #. Weapon driver / overclock card - description (quarantine_heuristic)
 #. source: Increase Damage +40%.\nIncrease Speed +20%.
 msgid "DRIVER.quarantine_heuristic.description"
-msgstr "Dégâts +40 %\nVitesse +20 %"
+msgstr "Dégâts augmentés de 40 %, vitesse de 20 %."
 
 #. Weapon driver / overclock card - name (satellite_dish)
 #. source: Microwave Dish
@@ -5844,7 +6403,9 @@ msgstr "Parabole micro-ondes"
 #. Weapon driver / overclock card - description (satellite_dish)
 #. source: Converts Lag to Heat. Increase Size +30%.\nIncrease Speed +15%.
 msgid "DRIVER.satellite_dish.description"
-msgstr "Convertit le ralentissement en chaleur. Taille +30 %\nVitesse +15 %"
+msgstr ""
+"Convertit le ralentissement en chaleur. Taille augmentée de 30 %,\n"
+"vitesse de 15 %."
 
 #. Weapon driver / overclock card - name (satellite_uplink)
 #. source: Uplink
@@ -5854,7 +6415,7 @@ msgstr "Liaison montante"
 #. Weapon driver / overclock card - description (satellite_uplink)
 #. source: Dishes follow you for their lifetime.
 msgid "DRIVER.satellite_uplink.description"
-msgstr "Les antennes vous suivent pendant toute leur durée de vie"
+msgstr "Les antennes vous suivent pendant toute leur durée de vie."
 
 #. Weapon driver / overclock card - name (scimitar_dragon)
 #. source: Weapon Poison
@@ -5864,7 +6425,9 @@ msgstr "Arme empoisonnée"
 #. Weapon driver / overclock card - description (scimitar_dragon)
 #. source: Converts Repel to Infect. Increase Size +50%.\nAdd +1 Amount.
 msgid "DRIVER.scimitar_dragon.description"
-msgstr "Convertit la répulsion en infection. Taille +50 %\nQuantité +1"
+msgstr ""
+"Convertit la répulsion en infection.\n"
+"1 occurrence supplémentaire,  taille augmentée de moitié."
 
 #. Weapon driver / overclock card - name (scimitar_dual)
 #. source: Dual Wield
@@ -5874,7 +6437,7 @@ msgstr "Ambidextre"
 #. Weapon driver / overclock card - description (scimitar_dual)
 #. source: Add +2 Amount.
 msgid "DRIVER.scimitar_dual.description"
-msgstr "Quantité +2"
+msgstr "2 occurrences supplémentaires."
 
 #. Weapon driver / overclock card - name (search_deep)
 #. source: Deep Search
@@ -5884,7 +6447,9 @@ msgstr "Recherche approfondie"
 #. Weapon driver / overclock card - description (search_deep)
 #. source: Converts Repel to Lag. Add +2 Amount.\nReduce Damage -20%.
 msgid "DRIVER.search_deep.description"
-msgstr "Convertit la répulsion en ralentissement. Quantité +2\nDégâts -20 %"
+msgstr ""
+"Convertit la répulsion en ralentissement.\n"
+"2 occurrences supplémentaires, dégâts réduits de 20 %."
 
 #. Weapon driver / overclock card - name (search_indexed)
 #. source: Find Next
@@ -5894,7 +6459,9 @@ msgstr "Rechercher le suivant"
 #. Weapon driver / overclock card - description (search_indexed)
 #. source: Increase Speed +30%.\nIncrease Refresh +20%.
 msgid "DRIVER.search_indexed.description"
-msgstr "Vitesse +30 %\nVitesse de recharge +20 %"
+msgstr ""
+"Vitesse augmentée de 30 %,\n"
+"vitesse de recharge de 20 %."
 
 #. Weapon driver / overclock card - name (sniper_scope)
 #. source: High Caliber
@@ -5904,17 +6471,21 @@ msgstr "Lunette de visée"
 #. Weapon driver / overclock card - description (sniper_scope)
 #. source: Multiply Damage 1.5x. Increase Power +30%.\nIncrease Refresh +25%.
 msgid "DRIVER.sniper_scope.description"
-msgstr "Dégâts ×1,5. Puissance +30 %\nVitesse de recharge +25 %"
+msgstr ""
+"Dégâts augmentés de moitié, puissance de 30 %,\n"
+"vitesse de recharge +25 %."
 
 #. Weapon driver / overclock card - name (sniper_oneshot)
 #. source: One Shot
 msgid "DRIVER.sniper_oneshot.name"
-msgstr "One shot"
+msgstr "Exécution en un coup"
 
 #. Weapon driver / overclock card - description (sniper_oneshot)
 #. source: Adds +7% execute chance.\nIncrease Damage +25%.
 msgid "DRIVER.sniper_oneshot.description"
-msgstr "Probabilités d’exécution +7 %\nDégâts +25 %"
+msgstr ""
+"Les probabilités d'exécution augmentent de 7 %,\n"
+"les dégâts de +25 %."
 
 #. Weapon driver / overclock card - name (solitaire_cheat)
 #. source: Cheat
@@ -5924,7 +6495,9 @@ msgstr "Triche"
 #. Weapon driver / overclock card - description (solitaire_cheat)
 #. source: Increase Damage +50%. Add +1 Amount.\nReduce Refresh -15%.
 msgid "DRIVER.solitaire_cheat.description"
-msgstr "Dégâts +50 %. Quantité +1\nVitesse de recharge -15 %"
+msgstr ""
+"1 occurrence supplémentaire. Dégâts augmentés de moitié.\n"
+"Vitesse de recharge réduite de 15 %."
 
 #. Scene label
 #. screens: spam_ad.tscn; trailer_ad.tscn
@@ -5979,12 +6552,12 @@ msgstr "La procédure peut maintenant reprendre."
 #. Scene label
 #. screens: download_ram_window.tscn
 msgid "RAM Downloader Professional (Legal)"
-msgstr "Télécharger RAM Gratuite (Légal)"
+msgstr "Téléchargeur de RAM Version Pro (Légal)"
 
 #. Scene label
 #. screens: download_ram_window.tscn
 msgid "Your RAM is now downloading..."
-msgstr "Votre RAM se télécharge..."
+msgstr "Votre RAM se télécharge de suite..."
 
 #. Scene label
 #. screens: keygen_window.tscn
@@ -5999,7 +6572,7 @@ msgstr "Générer une clé CD"
 #. Scene label
 #. screens: lem_upgrade_screen.tscn
 msgid "LemWire 4.7 - Pick Your Download"
-msgstr "LemWire 4.7 - Choisis ton téléchargement"
+msgstr "LemWire 4.7 - Choisissez votre téléchargement"
 
 #. Scene label
 #. screens: lem_window.tscn
@@ -6054,7 +6627,7 @@ msgstr "VOUS AVEZ ÉTÉ SÉLECTIONNÉ!!! BRAVO!!!"
 #. Scene label
 #. screens: spam_ad_6.tscn
 msgid "CHEAP PRINTER ONE CLICK AWAY"
-msgstr "IMPRIMANTE PAS CHÈRE À UN CLIC"
+msgstr "IMPRIMANTE PAS CHÈRE AU PROCHAIN CLIC"
 
 #. Scene label
 #. screens: spam_ad_7.tscn
@@ -6088,13 +6661,21 @@ msgstr "SHZip v2.03 (version d'évaluation)"
 
 #. Scene label
 #. screens: zip_window.tscn
-msgid "Extracting file:\ntemp_file_649743.zip from /.???"
-msgstr "Extraction du fichier :\ntemp_file_649743.zip depuis /.???"
+msgid ""
+"Extracting file:\n"
+"temp_file_649743.zip from /.???"
+msgstr ""
+"Extraction du fichier :\n"
+"fichier_tmp_649743.zip depuis /.???"
 
 #. Scene label
 #. screens: zip_window.tscn
-msgid "Estimated time left: 0m 00s (0.00 KB of 0.00 KB)\nProcessing rate: 0.00 KB/Sec"
-msgstr "Temps estimé: 0m 00s (0.00 Ko de 0.00 Ko)\nVitesse d'extraction: 0.00 Ko/sec"
+msgid ""
+"Estimated time left: 0m 00s (0.00 KB of 0.00 KB)\n"
+"Processing rate: 0.00 KB/Sec"
+msgstr ""
+"Temps estimé: 0m 00s (0.00 Ko de 0.00 Ko)\n"
+"Vitesse d'extraction: 0.00 Ko/sec"
 
 #. Scene label
 #. screens: zip_window.tscn
@@ -6104,17 +6685,17 @@ msgstr "La progression sera réinitialisée si vous quittez cette zone"
 #. Scene label
 #. screens: main.tscn
 msgid "All data has been collected."
-msgstr "Toutes les données ont été ramassées"
+msgstr "Toutes les données ont été collectées."
 
 #. Scene label
 #. screens: main.tscn
 msgid "Collecting any loose Coin."
-msgstr "Ramassage des pièces restantes"
+msgstr "Ramassage des pièces restantes..."
 
 #. Scene label
 #. screens: main.tscn
 msgid "Critical Health!"
-msgstr "PV critiques !"
+msgstr "Niveau de PV critique !"
 
 #. Scene label
 #. screens: starter_folder.tscn
@@ -6139,17 +6720,7 @@ msgstr "Armes..."
 #. Scene label
 #. screens: starter_folder.tscn
 msgid "Great, now just pick a weapon you want to start with."
-msgstr "Maintenant, Choisissez une première arme."
-
-#. Scene label
-#. screens: starter_folder.tscn
-msgid "Folder Evolution"
-msgstr "Évolution du dossier"
-
-#. Scene label
-#. screens: starter_folder.tscn
-msgid "Locked Weapons - Coming Soon"
-msgstr "Armes verrouillées — bientôt disponibles"
+msgstr "Maintenant, choisissez une première arme."
 
 #. Scene label
 #. screens: stat_list.tscn
@@ -6163,6 +6734,11 @@ msgstr ""
 
 #. Scene label
 #. screens: stat_list.tscn
+msgid "Tasks Completed - 0"
+msgstr "Tâches complétées - 0"
+
+#. Scene label
+#. screens: stat_list.tscn
 msgid "B"
 msgstr ""
 
@@ -6170,6 +6746,11 @@ msgstr ""
 #. screens: stat_list.tscn
 msgid "Installed Plugins"
 msgstr "Plugins installés"
+
+#. Scene label
+#. screens: stat_list.tscn
+msgid "C"
+msgstr ""
 
 #. Scene label
 #. screens: stat_upgrade_item.tscn
@@ -6180,26 +6761,6 @@ msgstr "Taille (Pare-feu)"
 #. screens: basic_window.tscn; window.tscn
 msgid "Antivirus Survivors 2003 Professional ©"
 msgstr "Antivirus Survivors 2003 Professionnel ©"
-
-#. Scene label
-#. screens: end_screen.tscn
-msgid "Victory!"
-msgstr "Victoire !"
-
-#. Scene label
-#. screens: end_screen.tscn
-msgid "You did it! I'm proud of you! I hope you had fun.\n\nHowever I am very sorry that this is such a boring and uninspired win screen. You deserve better and you will get better - in the full release.\n\nIn the meantime, enjoy trying some of the harder difficulties, go spend those Beanz on some upgrades and try out some different builds.\n\nIf you had fun during this demo be sure to give it a wishlist or follow on Steam - there's so much more to come!"
-msgstr "Tu as réussi ! Je suis fier de toi et j’espère que tu t’es bien amusé !\n\nJe suis désolé pour cet écran de victoire un peu ennuyeux et sans grande inspiration. Tu mérites mieux, et tu auras mieux dans la version complète.\n\nEn attendant, essaie les difficultés supérieures, dépense tes Beanz en améliorations et teste d’autres combinaisons.\n\nSi cette démo t’a plu, ajoute le jeu à ta liste de souhaits ou suis-le sur Steam : bien d’autres choses arrivent !"
-
-#. Scene label
-#. screens: end_screen.tscn
-msgid "Open Steam Page"
-msgstr "Ouvrir la page Steam"
-
-#. Scene label
-#. screens: end_screen.tscn
-msgid "Exit to Menu"
-msgstr "Retour au menu"
 
 #. Scene label
 #. screens: installer_window.tscn
@@ -6213,18 +6774,25 @@ msgstr "Préparation de l'installation..."
 
 #. Scene label
 #. screens: installer_window.tscn
-msgid "PluginInstaller is preparing to find all appropriate plugins for this application."
-msgstr "PluginInstaller recherche tous les pilotes compatibles avec cet ordinateur."
+msgid ""
+"PluginInstaller is preparing to find all appropriate plugins for this "
+"application."
+msgstr ""
+"PluginInstaller recherche tous les plugins appropriés pour cette application."
 
 #. Scene label
 #. screens: installer_window.tscn
 msgid "Checking Plugin Compatibility Layer..."
-msgstr "Vérification de la couche de compatibilité des plugins..."
+msgstr "Vérification de la compatibilité des plugins..."
 
 #. Scene label
 #. screens: installer_window.tscn
-msgid "Add +10 Max HP.\nHeal 20% of Max HP when opening a Safe Folder."
-msgstr "Ajoute +10 PV maxi.\nRegagne 20% des PV maxi en ouvrant un dossier sécurisé."
+msgid ""
+"Add +10 Max HP.\n"
+"Heal 20% of Max HP when opening a Safe Folder."
+msgstr ""
+"Ajoute +10 PV max.\n"
+"Regagne 20% des PV maxi en ouvrant un dossier sécurisé."
 
 #. Scene label
 #. screens: main_menu.tscn
@@ -6237,14 +6805,9 @@ msgid "Start Exploring"
 msgstr "Explorer"
 
 #. Scene label
-#. screens: main_menu.tscn
+#. screens: main_menu.tscn; meta_upgrades_menu.tscn
 msgid "Upgrades"
 msgstr "Améliorations"
-
-#. Scene label
-#. screens: main_menu.tscn
-msgid "Statistics"
-msgstr "Statistiques"
 
 #. Scene label
 #. screens: main_menu.tscn
@@ -6258,18 +6821,35 @@ msgstr "Paramètres"
 
 #. Scene label
 #. screens: main_menu.tscn
-msgid "coming soon\n- more weapons\n- more enemies\n- bosses\n- classes\n- wallpapers\n- weapon evos\n- and more"
-msgstr "Bientôt disponible\n- plus d’armes\n- plus d’ennemis\n- des boss\n- des classes\n- des fonds d’écran\n- des évolutions d’armes\n- et bien plus"
+msgid ""
+"coming soon\n"
+"- more weapons\n"
+"- more enemies\n"
+"- bosses\n"
+"- classes\n"
+"- wallpapers\n"
+"- weapon evos\n"
+"- and more"
+msgstr ""
+"Bientôt disponible\n"
+"- plus d'armes\n"
+"- plus d'ennemis\n"
+"- des boss\n"
+"- des classes\n"
+"- des fonds d'écran\n"
+"- des évolutions d'armes\n"
+"- et bien plus"
 
 #. Scene label
 #. screens: main_menu.tscn
-msgid "Thank you so much for playing. It means the world to me.\nenjoy and have a great day <3\nshaun"
-msgstr "Merci beaucoup d’avoir joué. Ça compte énormément pour moi.\nAmusez-vous bien et passez une belle journée <3\nshaun"
-
-#. Scene label
-#. screens: meta_upgrades_menu.tscn
-msgid "UpgradeManager 2003 rc2"
+msgid ""
+"Thank you so much for playing. It means the world to me.\n"
+"enjoy and have a great day <3\n"
+"shaun"
 msgstr ""
+"Merci beaucoup de jouer à ce jeu. Ça compte énormément pour moi.\n"
+"Amusez-vous bien et passez une belle journée <3\n"
+"shaun"
 
 #. Scene label
 #. screens: meta_upgrades_menu.tscn
@@ -6282,19 +6862,14 @@ msgid "This is"
 msgstr "Ceci est"
 
 #. Scene label
-#. screens: options_menu.tscn; pause_menu.tscn; torrent_window.tscn
-msgid "Options"
-msgstr ""
-
-#. Scene label
-#. screens: options_menu.tscn
-msgid "Back"
-msgstr "Retour"
-
-#. Scene label
 #. screens: pause_menu.tscn
 msgid "Resume"
 msgstr "Reprendre"
+
+#. Scene label
+#. screens: pause_menu.tscn; torrent_window.tscn
+msgid "Options"
+msgstr ""
 
 #. Scene label
 #. screens: pause_menu.tscn
@@ -6303,78 +6878,12 @@ msgstr "Quitter"
 
 #. Scene label
 #. screens: pause_menu.tscn
-msgid "Antivirus Survivors 2003 Professional\nShaun Hammond Business Solutions Ltd"
-msgstr "Antivirus Survivors 2003 Professionnel\nShaun Hammond Business Solutions Ltd"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Vsync:"
-msgstr "VSync :"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Toggle"
-msgstr "Basculer"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "FPS Cap:"
-msgstr "Limite de FPS :"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Cycle"
-msgstr "Changer"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Language:"
-msgstr "Langue :"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Window Mode:"
-msgstr "Mode d'affichage :"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Display Zoom:"
-msgstr "Zoom d'affichage :"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "-"
+msgid ""
+"Antivirus Survivors 2003 Professional\n"
+"Shaun Hammond Business Solutions Ltd"
 msgstr ""
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "+"
-msgstr ""
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Animation Speed:"
-msgstr "Vitesse d'animation :"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Master Volume:"
-msgstr "Volume principal :"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Music Volume:"
-msgstr "Volume de la musique :"
-
-#. Scene label
-#. screens: settings_menu.tscn
-msgid "Keygen Volume:"
-msgstr "Volume des keygens :"
-
-#. Scene label
-#. screens: shop_screen.tscn
-msgid "Upgrade Shop"
-msgstr "Boutique d'améliorations"
+"Antivirus Survivors 2003 Professionnel\n"
+"Shaun Hammond Business Solutions Ltd"
 
 #. Scene label
 #. screens: sound_button.tscn
@@ -6388,8 +6897,12 @@ msgstr "Temps de recharge de Search"
 
 #. Scene label
 #. screens: upgrade_button.tscn
-msgid "Increases Refresh Rate for Search by 20%.\nBut here's a second line also."
-msgstr "Augmente de 20 % la vitesse de recharge de Search\nEt voici une deuxième ligne"
+msgid ""
+"Increases Refresh Rate for Search by 20%.\n"
+"But here's a second line also."
+msgstr ""
+"Augmente de 20 % la vitesse de recharge de la recherche.\n"
+"Et voici une deuxième ligne, tiens."
 
 #. Scene label
 #. screens: torrent_window.tscn
@@ -6429,7 +6942,7 @@ msgstr "Vitesse"
 #. Scene label
 #. screens: torrent_window.tscn
 msgid "Downloads complete, click to continue..."
-msgstr "Téléchargements terminés, clique pour continuer..."
+msgstr "Téléchargements terminés, cliquez pour continuer..."
 
 #. Scene label
 #. screens: upgrade_screen.tscn
@@ -6454,3 +6967,85 @@ msgstr "Fenêtre"
 #. Scene label
 msgid "Antivirus Survivors 2003 Professional"
 msgstr "Antivirus Survivors 2003 Professionnel"
+
+#~ msgid "Folder Evolution"
+#~ msgstr "Évolution du dossier"
+
+#~ msgid "Locked Weapons - Coming Soon"
+#~ msgstr "Armes verrouillées — bientôt disponibles"
+
+#~ msgid "Victory!"
+#~ msgstr "Victoire !"
+
+#~ msgid ""
+#~ "You did it! I'm proud of you! I hope you had fun.\n"
+#~ "\n"
+#~ "However I am very sorry that this is such a boring and uninspired win "
+#~ "screen. You deserve better and you will get better - in the full release.\n"
+#~ "\n"
+#~ "In the meantime, enjoy trying some of the harder difficulties, go spend "
+#~ "those Beanz on some upgrades and try out some different builds.\n"
+#~ "\n"
+#~ "If you had fun during this demo be sure to give it a wishlist or follow on "
+#~ "Steam - there's so much more to come!"
+#~ msgstr ""
+#~ "Vous avez réussi ! Je suis fier de vous et j'espère que vous vous êtes "
+#~ "bien amusé·e !\n"
+#~ "\n"
+#~ "Je suis désolé pour cet écran de victoire un peu ennuyeux et sans grande "
+#~ "inspiration. Vous méritez mieux, et vous aurez mieux dans la version "
+#~ "complète.\n"
+#~ "\n"
+#~ "En attendant, essayez les difficultés supérieures, dépensez vos Beanz en "
+#~ "améliorations et testez d'autres combinaisons.\n"
+#~ "\n"
+#~ "Si cette démo vous a plu, ajoutez le jeu à votre liste de souhaits ou "
+#~ "suivez-le sur Steam : bien d'autres choses arrivent !"
+
+#~ msgid "Open Steam Page"
+#~ msgstr "Ouvrir la page Steam"
+
+#~ msgid "Exit to Menu"
+#~ msgstr "Retour au menu"
+
+#~ msgid "Statistics"
+#~ msgstr "Statistiques"
+
+#~ msgid "Back"
+#~ msgstr "Retour"
+
+#~ msgid "Vsync:"
+#~ msgstr "VSync :"
+
+#~ msgid "Toggle"
+#~ msgstr "Activer"
+
+#~ msgid "FPS Cap:"
+#~ msgstr "Limite d'IPS :"
+
+#~ msgid "Cycle"
+#~ msgstr "Changer"
+
+#~ msgid "Language:"
+#~ msgstr "Langue :"
+
+#~ msgid "Window Mode:"
+#~ msgstr "Mode d'affichage :"
+
+#~ msgid "Display Zoom:"
+#~ msgstr "Zoom d'affichage :"
+
+#~ msgid "Animation Speed:"
+#~ msgstr "Vitesse d'animation :"
+
+#~ msgid "Master Volume:"
+#~ msgstr "Volume principal :"
+
+#~ msgid "Music Volume:"
+#~ msgstr "Volume de la musique :"
+
+#~ msgid "Keygen Volume:"
+#~ msgstr "Volume des keygens :"
+
+#~ msgid "Upgrade Shop"
+#~ msgstr "Boutique d'améliorations"
