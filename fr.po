@@ -1525,7 +1525,7 @@ msgstr ""
 #. source: Shots land on the nearest enemy. 3% chance of a headshot.
 msgid "UPGRADE.weapon_hitmarkers.description"
 msgstr ""
-"Des tirs qui sont visés vers l'ennemi le plus proches. Probabilité de 3% d'un "
+"Des tirs qui sont visés vers l'ennemi le plus proche. Probabilité de 3% d'un "
 "tir à la tête."
 
 #. Upgrade card - name (weapon_paint)
