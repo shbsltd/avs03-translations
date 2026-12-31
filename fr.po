@@ -2473,7 +2473,7 @@ msgstr "Profil"
 #. source: Open .png files in a run to unlock more pictures.
 msgid "UI.personalise_locked_avatar"
 msgstr ""
-"Ouvre des fichiers .png pendant une session pour déverrouiller d'autres images"
+"Ouvrez des fichiers .png pendant une session pour déverrouiller d'autres images"
 
 #. Personalise window - apply button
 #. source: Apply
@@ -2916,7 +2916,7 @@ msgstr "Écrans bleus"
 #. Profile stats - deaths tooltip
 #. source: Times this profile has bluescreened.
 msgid "UI.stat_deaths_desc"
-msgstr "Nombre d'écrans bleurs sur ce profil"
+msgstr "Nombre d'écrans bleus sur ce profil"
 
 #. Profile stats - runs finished
 #. source: Runs
