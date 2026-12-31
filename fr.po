@@ -6763,11 +6763,9 @@ msgstr "Préparation de l'installation…"
 
 #. Scene label
 #. screens: installer_window.tscn
-msgid ""
-"PluginInstaller is preparing to find all appropriate plugins for this "
+msgid "PluginInstaller is preparing to find all appropriate plugins for this "
 "application."
-msgstr ""
-"PluginInstaller se prépare à rechercher tous les plugins appropriés pour cette application."
+msgstr "PluginInstaller se prépare à rechercher tous les plugins appropriés pour cette application."
 
 #. Scene label
 #. screens: installer_window.tscn
