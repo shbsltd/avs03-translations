@@ -1,10 +1,6 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Antivirus Survivors 2003\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: \n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -51,7 +47,7 @@ msgstr ""
 "Points de vie de base : -25 PV\n"
 "+8 perte de paquets\n"
 "Chance de base : +50 %\n"
-"Dégâts de base : -10%"
+"Dégâts de base : -10 %"
 
 #. Class select - name (vector)
 #. source: Vector
@@ -645,7 +641,7 @@ msgstr "Base de connaissances"
 #. Plugin - description (xp_file_open)
 #. source: Gain +5 EXP when opening a File.
 msgid "PLUGIN.xp_file_open.description"
-msgstr "5 EXP à chaque fichier ouvert."
+msgstr "5 EXP (multipliés par le taux de gain) à chaque fichier ouvert."
 
 #. Plugin - name (xp_gain_boost)
 #. source: EXP Gain Boost
@@ -913,7 +909,7 @@ msgstr "Utilisateur avec pouvoir"
 #. source: Special File capacity scales with Weapon Power.
 msgid "PLUGIN.power_user.description"
 msgstr ""
-"Capacité des applications de bureau proportionnelle par rapport aux dégâts "
+"Capacité des fichiers spéciaux proportionnelle par rapport aux dégâts "
 "d'armes."
 
 #. Plugin - name (extra_shop_offer)
@@ -1265,7 +1261,7 @@ msgstr "Augmente la force de l'effet de chaleur de {weapon} de {percent} %."
 #. source: Increases {weapon} Lag Stacks by +{percent}%.
 #. Keep placeholders unchanged: {weapon}, {percent}
 msgid "WEAPON_UPGRADE.power.lag.description"
-msgstr "Augmente la force de l'effet de délai de {weapon} de {percent} %."
+msgstr "Augmente la force de l'effet de ralentissement de {weapon} de {percent} %."
 
 #. Weapon upgrade card - infect stacks power description
 #. source: Increases {weapon} Infect Stacks by +{percent}%.
@@ -1413,7 +1409,7 @@ msgstr "Augmente le nombre maximum de PV de {percent} %."
 msgid "UPGRADE.upgrade_player_power_multi.description"
 msgstr ""
 "Augmente la force de répulsion, chaleur, infection et\n"
-"délai pour toutes les armes de {percent} %."
+"ralentissement pour toutes les armes de {percent} %."
 
 #. Upgrade card - description (upgrade_player_proc_speed)
 #. source: Increases file opening speed by +{percent}%.
@@ -1525,7 +1521,7 @@ msgstr ""
 #. source: Shots land on the nearest enemy. 3% chance of a headshot.
 msgid "UPGRADE.weapon_hitmarkers.description"
 msgstr ""
-"Des tirs qui sont visés vers l'ennemi le plus proche. Probabilité de 3% d'un "
+"Des tirs qui sont visés vers l'ennemi le plus proche. Probabilité de 3 % d'un "
 "tir à la tête."
 
 #. Upgrade card - name (weapon_paint)
@@ -1579,7 +1575,7 @@ msgstr ""
 #. source: Shoots a bouncing card that adds stacks of Infect to enemies.
 msgid "UPGRADE.weapon_solitaire.description"
 msgstr ""
-"Tire une carte rebondissante qui ajoute des cumuls d'infection aux ennemis."
+"Tire une carte rebondissante qui font cumuler les infections aux ennemis."
 
 #. Upgrade card - name (weapon_fraps)
 #. source: Frames
@@ -2042,7 +2038,7 @@ msgstr "Synchronisation verticale"
 #. Settings menu
 #. source: FPS Cap
 msgid "SETTINGS.fps_cap"
-msgstr "Limite de FPS"
+msgstr "Limite d'IPS"
 
 #. Settings menu
 #. source: CRT Filter
@@ -2202,9 +2198,9 @@ msgid "SETTINGS.rebind_title"
 msgstr "Réassigner : %s"
 
 #. Settings menu
-#. source: Waiting for input...
+#. source: Waiting for input…
 msgid "SETTINGS.rebind_prompt"
-msgstr "En attente d'une touche..."
+msgstr "En attente d'une touche…"
 
 #. Settings menu
 #. source: Primary
@@ -3605,7 +3601,7 @@ msgid "UI.shop_title"
 msgstr "Boutique"
 
 #. Shop screen - speech
-#. source: Purchase some upgrades! Please, I need Coin...
+#. source: Purchase some upgrades! Please, I need Coin…
 msgid "UI.shop_speech"
 msgstr ""
 "Achetez des améliorations !\n"
@@ -3656,7 +3652,7 @@ msgstr "%s a atteint niveau %d. Choisissez un pilote"
 #. Coin Collector notification
 #. source: Collecting coins
 msgid "UI.notif_coin_magnet"
-msgstr "Ramassage des pièces..."
+msgstr "Ramassage des pièces…"
 
 #. Stock auto-cashout notification with amount
 #. source: Investment withdrawn (%.2f)
@@ -3786,7 +3782,7 @@ msgid "UI.tutorial_5_body"
 msgstr ""
 "Le but du jeu est de survivre à 5 manches de 5 minutes.\n"
 "\n"
-"Atteins le {safe} à la fin de chaque manche pour passer à la suivante"
+"Atteignez le {safe} à la fin de chaque manche pour passer à la suivante"
 
 #. Tutorial page 6
 #. source: To survive:\nAvoid enemies, collect EXP and Coin, get upgrades, and open files.\n\nSome files have risks, some need keys, and some just give guaranteed rewards.\n\nYou will also have a Side Task in the top-right corner for each round that awards bonuses.
@@ -3846,9 +3842,9 @@ msgid "UI.installer_title"
 msgstr "Installation de la suite de plugins"
 
 #. Installer splash wait label
-#. source: Please wait...
+#. source: Please wait…
 msgid "UI.installer_please_wait"
-msgstr "Veuillez patienter..."
+msgstr "Veuillez patienter…"
 
 #. Cracked installer window title
 #. source: Cracked Plugin Setup
@@ -3893,9 +3889,9 @@ msgid "UI.vapidshare_parts"
 msgstr "%d fragm. / %d"
 
 #. Vapidshare window extracting status
-#. source: Extracting...
+#. source: Extracting…
 msgid "UI.vapidshare_extracting"
-msgstr "Extraction..."
+msgstr "Extraction…"
 
 #. Vapidshare window extract finished status
 #. source: Done
@@ -3998,7 +3994,7 @@ msgid "UI.you_won"
 msgstr "Victoire."
 
 #. Bluescreen body. {click} and {tab} are input icons
-#. source: A fatal exception has occurred and the system has been terminated to prevent corruption.\n\nCODE_HALTED: SYSTEM_COHERENCE_FAILURE\n\nIf this is the first time you've seen this termination screen, restart your system.\nIf this screen appears again, internal modules may have been compromised.\n\nPlease verify the integrity of your installed components. Unexpected behavior may\nindicate corrupted memory, invalid packet injection, or unauthorized script execution.\n\nIf the issue persists, perform a secure reboot or contact your system's internal administrator.\n\nTechnical Dump:\nSTOP: 0x0000000d (0xFF0000Fa, 0x00000023, 0x00000022, 0x820ea23b)\n\nBeginning forced shutdown...\nMemory cache flushed.\n\nPress {click} to continue. {tab} for stats
+#. source: A fatal exception has occurred and the system has been terminated to prevent corruption.\n\nCODE_HALTED: SYSTEM_COHERENCE_FAILURE\n\nIf this is the first time you've seen this termination screen, restart your system.\nIf this screen appears again, internal modules may have been compromised.\n\nPlease verify the integrity of your installed components. Unexpected behavior may\nindicate corrupted memory, invalid packet injection, or unauthorized script execution.\n\nIf the issue persists, perform a secure reboot or contact your system's internal administrator.\n\nTechnical Dump:\nSTOP: 0x0000000d (0xFF0000Fa, 0x00000023, 0x00000022, 0x820ea23b)\n\nBeginning forced shutdown…\nMemory cache flushed.\n\nPress {click} to continue. {tab} for stats
 #. Keep placeholders unchanged: {click}, {tab}
 msgid "UI.bluescreen_text"
 msgstr ""
@@ -4040,12 +4036,12 @@ msgstr "Reprendre la session"
 #. Pause menu quit tooltip when a run save exists
 #. source: Restore Point created at last opened Safe Folder.
 msgid "UI.pause_exit_saved"
-msgstr "Menu pause (Progression sauvée)"
+msgstr "Menu principal (Progression sauvée)"
 
 #. Pause menu quit tooltip when no run save exists
 #. source: Quit and lose this run's progress. Reach the next Safe Folder to create a Restore Point.
 msgid "UI.pause_exit_lost"
-msgstr "Menu pause (Progression perdue)"
+msgstr "Menu principal (Progression perdue. Atteignez\nun dossier sécurisé pour créer un point de restauration)"
 
 #. Safe folder hub restore point icon name
 #. source: Restore Point
@@ -4078,9 +4074,9 @@ msgid "UI.installer_skip_button"
 msgstr "Ignorer"
 
 #. Vapor window cache-validation status
-#. source: Validating cache files...
+#. source: Validating cache files…
 msgid "UI.vapor_cache"
-msgstr "Validation des fichiers du cache..."
+msgstr "Validation des fichiers du cache…"
 
 #. Clearzone archive window title
 #. source: Clearzone Archive
@@ -4190,10 +4186,10 @@ msgid "UI.stalled_count"
 msgstr "En attente (%d)"
 
 #. End screen exit bar close prompt
-#. source: Press {close} to reboot to main menu...
+#. source: Press {close} to reboot to main menu…
 #. Keep placeholders unchanged: {close}
 msgid "UI.end_screen_exit_prompt"
-msgstr "Appuyez sur {close} pour redémarrer vers le menu principal..."
+msgstr "Appuyez sur {close} pour redémarrer vers le menu principal…"
 
 #. HUD - health label
 #. source: HP: %d/%d
@@ -4441,7 +4437,7 @@ msgstr "Fichier {boss}"
 #. Keep placeholders unchanged: {boss}
 msgid "UI.unlock_boss_choice_desc"
 msgstr ""
-"Permet de choisir {boss} à la fin d'une session au lieu de Boss aléatoire"
+"Permet de choisir {boss} à la fin d'une session au lieu d'un boss aléatoire"
 
 #. Unlock requirement - land a hit of N damage
 #. source: Land a single hit of {amount} damage
@@ -4633,7 +4629,7 @@ msgstr "Fige tous les ennemis à l'écran."
 #. source: Clear {amount} enemies with Internet Cruiser
 #. Keep placeholders unchanged: {amount}
 msgid "UI.unlock_file_weehee_toolbar"
-msgstr "Élimiez {amount} ennemis avec Internet Cruiser"
+msgstr "Éliminer {amount} ennemis avec Internet Cruiser"
 
 #. UI (script-driven)
 #. source: Drops a toolbar and hits every enemy on screen.
@@ -4927,7 +4923,7 @@ msgstr "Fait tomber un fichier de combat derrière vous."
 #. source: %d Coin >>> %d Beanz
 #. Keep placeholders unchanged: %d
 msgid "UI.last_stop_beanz"
-msgstr "%d pièces deviennent %d Beanz."
+msgstr "%d pièces pour %d Beanz"
 
 #. Last Stop coin to Beanz tooltip
 #. source: Convert all remaining Coin into Beanz.
@@ -5229,19 +5225,19 @@ msgid "UI.ethanol_used"
 msgstr "Déjà utilisé dans ce dossier"
 
 #. Ethanol 130% idle panel title
-#. source: Ready to Distill...
+#. source: Ready to Distill…
 msgid "UI.ethanol_ready"
-msgstr "Prêt à distiller..."
+msgstr "Prêt à distiller…"
 
 #. Ethanol 130% copying panel title
-#. source: Copying Plugin...
+#. source: Copying Plugin…
 msgid "UI.ethanol_copying"
 msgstr "Copie du plugin…"
 
 #. Desktop icon tooltip when another Special File is already open
 #. source: Another Special File is open
 msgid "CLICKABLE.widget_busy"
-msgstr "Un autre fichier spécial est déjà ouvert"
+msgstr "Un autre fichier spécial est déjà ouvert."
 
 #. Desktop icon tooltip
 #. source: Double-Click to Open
@@ -5508,7 +5504,7 @@ msgstr ""
 #. Keep placeholders unchanged: {m}, {s}, {cur}, {max}, {rate}
 msgid "ZIP.progress"
 msgstr ""
-"Temps restant estimé : {m} m {s} s ({cur} Ko sur {max} Ko)\n"
+"Temps restant estimé : {m} min {s} s ({cur} Ko sur {max} Ko)\n"
 "Vitesse : {rate} Ko/s"
 
 #. Zip extractor window
@@ -5669,7 +5665,7 @@ msgstr "Tâches complétées - %d"
 #. UI (script-driven)
 #. source: No new tasks this run
 msgid "UI.win_tasks_empty"
-msgstr "Aucune nouvelle tâche cette session"
+msgstr "Aucune nouvelle tâche pour cette session"
 
 #. Safe Folder explorer - tree pane header
 #. source: Folders
@@ -5849,9 +5845,9 @@ msgstr "Chaque ennemi à l'écran s'arrête de réagir."
 #. Keep placeholders unchanged: {0}
 msgid "CLICKABLE.stop_responding_headline"
 msgstr ""
-"{0} objets ont rencontré un problème et doivent se figer.\n"
-"Nous vous prions de nous excuser pour le\n"
-"désagrément encouru."
+"{0} objets ont rencontré un problème et\n"
+"doivent se figer. Nous vous prions de\n"
+"nous excuser pour le désagrément encouru."
 
 #. Stop Responding window - lower paragraph
 #. source: If you were in the middle of something, the information you were working on might be lost.\n\nPlease tell us about this problem. An error report has been created.
@@ -5988,7 +5984,7 @@ msgstr "Meilleure trajectoire orbitale"
 #. source: On wall bounce: Increase Damage +50% and trigger a Blast.
 msgid "DRIVER.bumper.description"
 msgstr ""
-"Au rebond contre un mur, dégâts augmentés\n"
+"Au rebond contre un mur, dégâts augmentés "
 "de moitié et déclenchement d'une explosion"
 
 #. Weapon driver / overclock card - name (avd_fragmented)
@@ -6000,8 +5996,7 @@ msgstr "Fragmenté"
 #. source: On wall bounce: split into two half-size copies.\nCopies can split once.
 msgid "DRIVER.avd_fragmented.description"
 msgstr ""
-"Chaque occurrence qui rebondit contre un mur se divise en deux\n"
-"copies moitié moins grandes, une fois seulement."
+"Chaque occurrence qui rebondit contre un mur se divise en deux copies moitié moins grandes, une fois seulement."
 
 #. Weapon driver / overclock card - name (avn_away)
 #. source: Away Message
@@ -6060,8 +6055,7 @@ msgstr "Mousse"
 #. source: On wall bounce: split into two half-size copies.\nCopies can split once.
 msgid "DRIVER.bubbles_suds.description"
 msgstr ""
-"Chaque occurrence qui rebondit contre un mur se divise en deux\n"
-"copies moitié moins grandes, une fois seulement."
+"Chaque occurrence qui rebondit contre un mur se divise en deux copies moitié moins grandes, une fois seulement."
 
 #. Weapon driver / overclock card - name (cdrive_seek)
 #. source: Seek
@@ -6244,8 +6238,7 @@ msgstr "Synchronisation verticale"
 #. source: FPS numbers bounce off walls.\nIncrease Size +20%.
 msgid "DRIVER.fraps_vsync.description"
 msgstr ""
-"Les nombres d'IPS rebondissent contre les murs et\n"
-"leur taille augmente de 20 %."
+"Les nombres d'IPS rebondissent contre les murs et leur taille augmente de 20 %."
 
 #. Weapon driver / overclock card - name (hitmarkers_headhunter)
 #. source: Headhunter
@@ -6278,8 +6271,7 @@ msgstr "Charge incendiaire"
 #. source: Converts Repel to Heat. Add +1 Amount.\nIncrease Power +20%.
 msgid "DRIVER.minesweeper_flag.description"
 msgstr ""
-"Convertit la répulsion en chaleur. 1 occurrence supplémentaire,\n"
-"puissance augmentée de 20 %."
+"Convertit la répulsion en chaleur. 1 occurrence supplémentaire, puissance augmentée de 20 %."
 
 #. Weapon driver / overclock card - name (minesweeper_chord)
 #. source: Chord
@@ -6324,8 +6316,7 @@ msgstr "Ouverture d'onglets Allegro Presto"
 #. source: Converts Infect to Heat. Increase Damage +35%.\nIncrease Power +35%.
 msgid "DRIVER.orchestra_fortissimo.description"
 msgstr ""
-"Convertit l'infection en chaleur. Dégâts augmentés de 35 %,\n"
-"puissance de 35 %."
+"Convertit l'infection en chaleur. Dégâts augmentés de 35 %, puissance de 35 %."
 
 #. Weapon driver / overclock card - name (orchestra_taskkill)
 #. source: End Process
@@ -6404,8 +6395,7 @@ msgstr "Parabole micro-ondes"
 #. source: Converts Lag to Heat. Increase Size +30%.\nIncrease Speed +15%.
 msgid "DRIVER.satellite_dish.description"
 msgstr ""
-"Convertit le ralentissement en chaleur. Taille augmentée de 30 %,\n"
-"vitesse de 15 %."
+"Convertit le ralentissement en chaleur. Taille augmentée de 30 %, vitesse de 15 %."
 
 #. Weapon driver / overclock card - name (satellite_uplink)
 #. source: Uplink
@@ -6496,8 +6486,7 @@ msgstr "Triche"
 #. source: Increase Damage +50%. Add +1 Amount.\nReduce Refresh -15%.
 msgid "DRIVER.solitaire_cheat.description"
 msgstr ""
-"1 occurrence supplémentaire. Dégâts augmentés de moitié.\n"
-"Vitesse de recharge réduite de 15 %."
+"1 occurrence supplémentaire. Dégâts augmentés de moitié. Vitesse de recharge réduite de 15 %."
 
 #. Scene label
 #. screens: spam_ad.tscn; trailer_ad.tscn
@@ -6507,7 +6496,7 @@ msgstr "(1) ALERTE!!! CRITIQUE"
 #. Scene label
 #. screens: headshot_text.tscn
 msgid "Headshot!"
-msgstr ""
+msgstr "Tir à la tête !"
 
 #. Scene label
 #. screens: defrag_window.tscn
@@ -6532,7 +6521,7 @@ msgstr "Disque local (C:)"
 #. Scene label
 #. screens: defrag_window.tscn
 msgid "Defragmenting"
-msgstr "Défragmentation"
+msgstr "Défragmentation…"
 
 #. Scene label
 #. screens: defrag_window.tscn
@@ -6552,12 +6541,12 @@ msgstr "La procédure peut maintenant reprendre."
 #. Scene label
 #. screens: download_ram_window.tscn
 msgid "RAM Downloader Professional (Legal)"
-msgstr "Téléchargeur de RAM Version Pro (Légal)"
+msgstr "Téléchargeur de RAM Pro (Légal)"
 
 #. Scene label
 #. screens: download_ram_window.tscn
-msgid "Your RAM is now downloading..."
-msgstr "Votre RAM se télécharge de suite..."
+msgid "Your RAM is now downloading…"
+msgstr "Votre RAM se télécharge de suite…"
 
 #. Scene label
 #. screens: keygen_window.tscn
@@ -6602,7 +6591,7 @@ msgstr ""
 #. Scene label
 #. screens: lem_window.tscn
 msgid "Bitrate"
-msgstr "Débit"
+msgstr "Déb. bin."
 
 #. Scene label
 #. screens: spam_ad_2.tscn
@@ -6616,8 +6605,8 @@ msgstr "!!! !!  GAGNANT GAGNANT GAGANT!!! !!!"
 
 #. Scene label
 #. screens: spam_ad_4.tscn
-msgid "FREE AVDs CLI..."
-msgstr "CLIQUE pour AVD GRAT..."
+msgid "FREE AVDs CLI…"
+msgstr "CLIQUE pour AVD GRAT…"
 
 #. Scene label
 #. screens: spam_ad_5.tscn
@@ -6641,8 +6630,8 @@ msgstr "Hé, CRÉTIN!!"
 
 #. Scene label
 #. screens: spam_ad_9.tscn
-msgid "UH OHHHHHHHHH WARNING YOU MIG..."
-msgstr "OH OHHHHHHHHH ATTENTION VOUS POURR..."
+msgid "UH OHHHHHHHHH WARNING YOU MIG…"
+msgstr "OH OHHHHHHHHH ATTENTION VOUS POURR…"
 
 #. Scene label
 #. screens: spam_ad_10.tscn
@@ -6690,7 +6679,7 @@ msgstr "Toutes les données ont été collectées."
 #. Scene label
 #. screens: main.tscn
 msgid "Collecting any loose Coin."
-msgstr "Ramassage des pièces restantes..."
+msgstr "Ramassage des pièces restantes…"
 
 #. Scene label
 #. screens: main.tscn
@@ -6699,8 +6688,8 @@ msgstr "Niveau de PV critique !"
 
 #. Scene label
 #. screens: starter_folder.tscn
-msgid "Welcome..."
-msgstr "Bienvenue..."
+msgid "Welcome…"
+msgstr "Bienvenue…"
 
 #. Scene label
 #. screens: starter_folder.tscn
@@ -6714,8 +6703,8 @@ msgstr ""
 
 #. Scene label
 #. screens: starter_folder.tscn
-msgid "Weapons..."
-msgstr "Armes..."
+msgid "Weapons…"
+msgstr "Armes…"
 
 #. Scene label
 #. screens: starter_folder.tscn
@@ -6769,8 +6758,8 @@ msgstr ""
 
 #. Scene label
 #. screens: installer_window.tscn
-msgid "Preparing to Install..."
-msgstr "Préparation de l'installation..."
+msgid "Preparing to Install…"
+msgstr "Préparation de l'installation…"
 
 #. Scene label
 #. screens: installer_window.tscn
@@ -6778,12 +6767,12 @@ msgid ""
 "PluginInstaller is preparing to find all appropriate plugins for this "
 "application."
 msgstr ""
-"PluginInstaller recherche tous les plugins appropriés pour cette application."
+"PluginInstaller se prépare à rechercher tous les plugins appropriés pour cette application."
 
 #. Scene label
 #. screens: installer_window.tscn
-msgid "Checking Plugin Compatibility Layer..."
-msgstr "Vérification de la compatibilité des plugins..."
+msgid "Checking Plugin Compatibility Layer…"
+msgstr "Vérification de la compatibilité des plugins…"
 
 #. Scene label
 #. screens: installer_window.tscn
@@ -6792,7 +6781,7 @@ msgid ""
 "Heal 20% of Max HP when opening a Safe Folder."
 msgstr ""
 "Ajoute +10 PV max.\n"
-"Regagne 20% des PV maxi en ouvrant un dossier sécurisé."
+"Regagne 20 % des PV maxi en ouvrant un dossier sécurisé."
 
 #. Scene label
 #. screens: main_menu.tscn
@@ -6941,8 +6930,8 @@ msgstr "Vitesse"
 
 #. Scene label
 #. screens: torrent_window.tscn
-msgid "Downloads complete, click to continue..."
-msgstr "Téléchargements terminés, cliquez pour continuer..."
+msgid "Downloads complete, click to continue…"
+msgstr "Téléchargements terminés, cliquez pour continuer…"
 
 #. Scene label
 #. screens: upgrade_screen.tscn
