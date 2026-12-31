@@ -1,6 +1,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Antivirus Survivors 2003\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -62,7 +66,8 @@ msgstr ""
 "+15 perte de paquets\n"
 "Points de vie de base : -25 PV\n"
 "Dégâts : -10 %\n"
-"En cas de périphérique indisponible, la vitesse du curseur augmente de +25 %\n"
+"En cas de périphérique indisponible, la vitesse du curseur augmente de +25 "
+"%\n"
 "et l'endurance de +20 % pendant 4 secondes."
 
 #. Class select - name (breakpoint)
@@ -306,7 +311,8 @@ msgstr "Exécution automatique"
 #. Plugin - description (blast_on_file_open)
 #. source: 25% Chance to trigger a Blast when opening a File.
 msgid "PLUGIN.blast_on_file_open.description"
-msgstr "25 % de chances de déclencher une explosion à l'ouverture d'un fichier."
+msgstr ""
+"25 % de chances de déclencher une explosion à l'ouverture d'un fichier."
 
 #. Plugin - name (chance_defrag)
 #. source: Disk Cleanup
@@ -401,7 +407,8 @@ msgstr "Zone rouge"
 #. Plugin - description (damage_missing_hp)
 #. source: Increase Weapon Damage +1% per 1% missing HP.
 msgid "PLUGIN.damage_missing_hp.description"
-msgstr "Augmente les dégâts des armes de 1 % pour chaque point de vie manquant."
+msgstr ""
+"Augmente les dégâts des armes de 1 % pour chaque point de vie manquant."
 
 #. Plugin - name (damage_speed_crit)
 #. source: Performance Options
@@ -941,7 +948,8 @@ msgstr "Protocole I"
 #. source: The beginner difficulty. Earn 16 Beanz per Safe Folder opened + cleared enemies.
 msgid "PROTOCOL.protocol_1.description"
 msgstr ""
-"Difficulté pour débutants. Donne 16 Beanz pour chaque dossier sécurisé ouvert."
+"Difficulté pour débutants. Donne 16 Beanz pour chaque dossier sécurisé "
+"ouvert."
 
 #. Difficulty protocol - name (protocol_2)
 #. source: Protocol II
@@ -962,7 +970,8 @@ msgstr "Protocole III"
 #. Difficulty protocol - description (protocol_3)
 #. source: The tertiary difficulty. Earn 32 Beanz per Safe Folder opened + cleared enemies.
 msgid "PROTOCOL.protocol_3.description"
-msgstr "Difficulté avancée. Donne 32 Beanz pour chaque dossier sécurisé ouvert."
+msgstr ""
+"Difficulté avancée. Donne 32 Beanz pour chaque dossier sécurisé ouvert."
 
 #. Difficulty protocol - name (protocol_4)
 #. source: Protocol IV
@@ -1177,7 +1186,8 @@ msgstr "Vitesse des armes"
 #. Stat display - description (upgrade_player_weap_speed)
 #. source: Multiplies the speed that all weapons attack. (Exponential)
 msgid "STAT.upgrade_player_weap_speed.description"
-msgstr "Multiplie la vitesse d'attaque de toutes les armes. (Effet exponentiel)"
+msgstr ""
+"Multiplie la vitesse d'attaque de toutes les armes. (Effet exponentiel)"
 
 #. Weapon upgrade card - damage stat title
 #. source: {weapon} Damage
@@ -1261,7 +1271,8 @@ msgstr "Augmente la force de l'effet de chaleur de {weapon} de {percent} %."
 #. source: Increases {weapon} Lag Stacks by +{percent}%.
 #. Keep placeholders unchanged: {weapon}, {percent}
 msgid "WEAPON_UPGRADE.power.lag.description"
-msgstr "Augmente la force de l'effet de ralentissement de {weapon} de {percent} %."
+msgstr ""
+"Augmente la force de l'effet de ralentissement de {weapon} de {percent} %."
 
 #. Weapon upgrade card - infect stacks power description
 #. source: Increases {weapon} Infect Stacks by +{percent}%.
@@ -1433,7 +1444,8 @@ msgstr "Augmente la vitesse du pointeur de {percent} %."
 #. source: Adds +{percent}% chance of additional weapon spawns.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_weap_amount.description"
-msgstr "Ajoute {percent} % de probabilité d'apparition d'armes supplémentaires."
+msgstr ""
+"Ajoute {percent} % de probabilité d'apparition d'armes supplémentaires."
 
 #. Upgrade card - description (upgrade_player_weap_size)
 #. source: Increases weapon size multiplier by +{percent}%.
@@ -1445,7 +1457,8 @@ msgstr "Augmente le multiplicateur de taille d'armes de {percent} %."
 #. source: Increases weapon attack speed multiplier by +{percent}%.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_weap_speed.description"
-msgstr "Augmente le multiplicateur de vitesse d'attaque d'armes de {percent} %."
+msgstr ""
+"Augmente le multiplicateur de vitesse d'attaque d'armes de {percent} %."
 
 #. Upgrade card - name (weapon_avd)
 #. source: AVD Logo
@@ -1466,8 +1479,8 @@ msgstr "Bulles"
 #. source: Giant bubbles float around that add stacks of Infect to enemies.
 msgid "UPGRADE.weapon_bubbles.description"
 msgstr ""
-"Des bulles géantes flottent autour de vous et ajoutent des cumuls d'infection "
-"aux ennemis."
+"Des bulles géantes flottent autour de vous et ajoutent des cumuls "
+"d'infection aux ennemis."
 
 #. Upgrade card - name (weapon_cdrive)
 #. source: C: Drive
@@ -1521,8 +1534,8 @@ msgstr ""
 #. source: Shots land on the nearest enemy. 3% chance of a headshot.
 msgid "UPGRADE.weapon_hitmarkers.description"
 msgstr ""
-"Des tirs qui sont visés vers l'ennemi le plus proche. Probabilité de 3 % d'un "
-"tir à la tête."
+"Des tirs qui sont visés vers l'ennemi le plus proche. Probabilité de 3 % "
+"d'un tir à la tête."
 
 #. Upgrade card - name (weapon_paint)
 #. source: Paint
@@ -2173,8 +2186,8 @@ msgstr "Vitesse du curseur dans les menus, au stick ou au clavier."
 #. source: Control your cursor with the mouse in Safe Folders. Battle Folders always use WASD or the left stick.
 msgid "SETTINGS.admin_cursor_tip"
 msgstr ""
-"Contrôle le pointeur avec la souris dans les dossiers sécurisés. Les dossiers "
-"de combat utilisent toujours les touches directionelles."
+"Contrôle le pointeur avec la souris dans les dossiers sécurisés. Les "
+"dossiers de combat utilisent toujours les touches directionelles."
 
 #. Settings menu
 #. source: Vibrate the controller when taking damage.
@@ -2198,7 +2211,7 @@ msgid "SETTINGS.rebind_title"
 msgstr "Réassigner : %s"
 
 #. Settings menu
-#. source: Waiting for input…
+#. source: Waiting for input...
 msgid "SETTINGS.rebind_prompt"
 msgstr "En attente d'une touche…"
 
@@ -2473,7 +2486,8 @@ msgstr "Profil"
 #. source: Open .png files in a run to unlock more pictures.
 msgid "UI.personalise_locked_avatar"
 msgstr ""
-"Ouvrez des fichiers .png pendant une session pour déverrouiller d'autres images"
+"Ouvrez des fichiers .png pendant une session pour déverrouiller d'autres "
+"images"
 
 #. Personalise window - apply button
 #. source: Apply
@@ -2808,8 +2822,8 @@ msgstr "Catégories"
 #. source: Your run records live in these sheet. Switch to Tasks for unlocks.
 msgid "UI.task_virry_stats"
 msgstr ""
-"Retrouvez ici vos statistiques de session. Passez à l'onglet Tâches pour voir "
-"les éléments à déverrouiller"
+"Retrouvez ici vos statistiques de session. Passez à l'onglet Tâches pour "
+"voir les éléments à déverrouiller"
 
 #. Virry blurb - weapons tasks
 #. source: Finish a weapon task, then purchase it in Add/Remove Unlocks.
@@ -2837,15 +2851,15 @@ msgstr ""
 #. source: Weapon Drivers upgrade a weapon's with unique additions. When unlocked reach levels 8, 16 and 24 to obtain them.
 msgid "UI.task_virry_drivers"
 msgstr ""
-"Les pilotes améliorent les armes de façon unique et se déverrouillent lorsque "
-"l'arme atteint les niveaux 8, 16 ou 24."
+"Les pilotes améliorent les armes de façon unique et se déverrouillent "
+"lorsque l'arme atteint les niveaux 8, 16 ou 24."
 
 #. Virry blurb - files tasks
 #. source: Safe Files, Battle Files, and Special Files. Unlock them, then purchase them in Add/Remove Unlocks.
 msgid "UI.task_virry_files"
 msgstr ""
-"Déverrouillez des fichiers sécurisés, de combat et spéciaux, puis achetez-les "
-"dans « Ajout/Suppression de contenu »."
+"Déverrouillez des fichiers sécurisés, de combat et spéciaux, puis achetez-"
+"les dans « Ajout/Suppression de contenu »."
 
 #. Virry blurb - theme tasks
 #. source: Themes dress up the desktop. When unlocked they can be applied in the Personalise menu.
@@ -3274,8 +3288,8 @@ msgstr "Ajout/Suppression de contenus"
 #. source: Unlock new weapons to start with and choose during runs.
 msgid "UI.features_store_intro_weapons"
 msgstr ""
-"Déverrouillez de nouvelles armes pour commencer une session avec elles et les "
-"choisir en cours de partie"
+"Déverrouillez de nouvelles armes pour commencer une session avec elles et "
+"les choisir en cours de partie"
 
 #. Add/Remove Unlocks - cursors tab intro
 #. source: Unlock new Cursor Classes to start with.
@@ -3601,7 +3615,7 @@ msgid "UI.shop_title"
 msgstr "Boutique"
 
 #. Shop screen - speech
-#. source: Purchase some upgrades! Please, I need Coin…
+#. source: Purchase some upgrades! Please, I need Coin...
 msgid "UI.shop_speech"
 msgstr ""
 "Achetez des améliorations !\n"
@@ -3685,8 +3699,8 @@ msgstr "Pas assez de clés CD :("
 #. source: Your first of four weapons for the run. You'll pick more as you level up.
 msgid "UI.starter_help_weapons"
 msgstr ""
-"Votre première arme sur quatre pour cette session. Vous en choisirez d'autres "
-"en gagnant des niveaux"
+"Votre première arme sur quatre pour cette session. Vous en choisirez "
+"d'autres en gagnant des niveaux"
 
 #. Starter folder cursor class category help
 #. source: Cursor Classes set your base stats. All upgrades multiply on top of those.
@@ -3772,8 +3786,8 @@ msgstr ""
 "À chaque niveau, vous pouvez aussi choisir des améliorations pour vos armes "
 "ou votre pointeur\n"
 "\n"
-"Quand une arme atteint certains niveaux, vous débloquez des {drivers} qui lui "
-"apportent des améliorations uniques"
+"Quand une arme atteint certains niveaux, vous débloquez des {drivers} qui "
+"lui apportent des améliorations uniques"
 
 #. Tutorial page 5 - {safe}
 #. source: The objective of the game is to survive.\n\nThere are 5 rounds of 5 minutes. Get to the {safe} at the end of each round to move on.
@@ -3807,8 +3821,8 @@ msgstr ""
 "\n"
 "Terminez des tâches pour obtenir davantage de Beanz\n"
 "\n"
-"Dépensez-les en classes de pointeur, armes, améliorations, plugins, fichiers, "
-"objets {vapor} et bien plus !"
+"Dépensez-les en classes de pointeur, armes, améliorations, plugins, "
+"fichiers, objets {vapor} et bien plus !"
 
 #. Tutorial page 8
 #. source: That's everything for now!\n\nPick your first weapon, play, survive, and have fun :)
@@ -3842,7 +3856,7 @@ msgid "UI.installer_title"
 msgstr "Installation de la suite de plugins"
 
 #. Installer splash wait label
-#. source: Please wait…
+#. source: Please wait...
 msgid "UI.installer_please_wait"
 msgstr "Veuillez patienter…"
 
@@ -3889,7 +3903,7 @@ msgid "UI.vapidshare_parts"
 msgstr "%d fragm. / %d"
 
 #. Vapidshare window extracting status
-#. source: Extracting…
+#. source: Extracting...
 msgid "UI.vapidshare_extracting"
 msgstr "Extraction…"
 
@@ -3994,7 +4008,7 @@ msgid "UI.you_won"
 msgstr "Victoire."
 
 #. Bluescreen body. {click} and {tab} are input icons
-#. source: A fatal exception has occurred and the system has been terminated to prevent corruption.\n\nCODE_HALTED: SYSTEM_COHERENCE_FAILURE\n\nIf this is the first time you've seen this termination screen, restart your system.\nIf this screen appears again, internal modules may have been compromised.\n\nPlease verify the integrity of your installed components. Unexpected behavior may\nindicate corrupted memory, invalid packet injection, or unauthorized script execution.\n\nIf the issue persists, perform a secure reboot or contact your system's internal administrator.\n\nTechnical Dump:\nSTOP: 0x0000000d (0xFF0000Fa, 0x00000023, 0x00000022, 0x820ea23b)\n\nBeginning forced shutdown…\nMemory cache flushed.\n\nPress {click} to continue. {tab} for stats
+#. source: A fatal exception has occurred and the system has been terminated to prevent corruption.\n\nCODE_HALTED: SYSTEM_COHERENCE_FAILURE\n\nIf this is the first time you've seen this termination screen, restart your system.\nIf this screen appears again, internal modules may have been compromised.\n\nPlease verify the integrity of your installed components. Unexpected behavior may\nindicate corrupted memory, invalid packet injection, or unauthorized script execution.\n\nIf the issue persists, perform a secure reboot or contact your system's internal administrator.\n\nTechnical Dump:\nSTOP: 0x0000000d (0xFF0000Fa, 0x00000023, 0x00000022, 0x820ea23b)\n\nBeginning forced shutdown...\nMemory cache flushed.\n\nPress {click} to continue. {tab} for stats
 #. Keep placeholders unchanged: {click}, {tab}
 msgid "UI.bluescreen_text"
 msgstr ""
@@ -4041,7 +4055,9 @@ msgstr "Menu principal (Progression sauvée)"
 #. Pause menu quit tooltip when no run save exists
 #. source: Quit and lose this run's progress. Reach the next Safe Folder to create a Restore Point.
 msgid "UI.pause_exit_lost"
-msgstr "Menu principal (Progression perdue. Atteignez\nun dossier sécurisé pour créer un point de restauration)"
+msgstr ""
+"Menu principal (Progression perdue. Atteignez\n"
+"un dossier sécurisé pour créer un point de restauration)"
 
 #. Safe folder hub restore point icon name
 #. source: Restore Point
@@ -4074,7 +4090,7 @@ msgid "UI.installer_skip_button"
 msgstr "Ignorer"
 
 #. Vapor window cache-validation status
-#. source: Validating cache files…
+#. source: Validating cache files...
 msgid "UI.vapor_cache"
 msgstr "Validation des fichiers du cache…"
 
@@ -4134,8 +4150,8 @@ msgstr "Télécharger"
 #. source: Another part is downloading. Get Vapidshare Pro for simultaneous downloads.
 msgid "CLICKABLE.vapid_part_busy"
 msgstr ""
-"Un autre fragment est en cours de téléchargement. Achetez Vapidshare Pro pour "
-"télécharger plusieurs fichiers."
+"Un autre fragment est en cours de téléchargement. Achetez Vapidshare Pro "
+"pour télécharger plusieurs fichiers."
 
 #. Shop / upgrade screen - reroll button
 #. source: Reroll: %.2f Coin
@@ -4186,7 +4202,7 @@ msgid "UI.stalled_count"
 msgstr "En attente (%d)"
 
 #. End screen exit bar close prompt
-#. source: Press {close} to reboot to main menu…
+#. source: Press {close} to reboot to main menu...
 #. Keep placeholders unchanged: {close}
 msgid "UI.end_screen_exit_prompt"
 msgstr "Appuyez sur {close} pour redémarrer vers le menu principal…"
@@ -4494,7 +4510,8 @@ msgstr ""
 #. source: Commit crimes for coin while dodging the heat.
 msgid "UI.unlock_widget_crime_desc"
 msgstr ""
-"Commettez des crimes pour gagner des pièces tout en évitant les coups de chaud"
+"Commettez des crimes pour gagner des pièces tout en évitant les coups de "
+"chaud"
 
 #. UI (script-driven)
 #. source: Criminal
@@ -4854,11 +4871,11 @@ msgstr "Colère de Natasha"
 #. source: Every standard Policy at once. Enemies are faster, tougher, and more numerous. Halve current HP each Battle Folder. No extra weapons, Keygens, or rerolls. Void is 2x. Escape timer is halved.
 msgid "POLICY.default_domain_policy.description"
 msgstr ""
-"Toutes les stratégies standard à la fois. Les ennemis sont plus rapides, plus "
-"résistants et plus nombreux. Les PV actuels sont divisés par deux dans chaque "
-"dossier de combat. Pas d'armes supplémentaires, de Keygen ni de nouveaux "
-"tirages. Le vide inflige deux fois plus de dégâts. Le temps pour s'échapper "
-"est divisé par deux"
+"Toutes les stratégies standard à la fois. Les ennemis sont plus rapides, "
+"plus résistants et plus nombreux. Les PV actuels sont divisés par deux dans "
+"chaque dossier de combat. Pas d'armes supplémentaires, de Keygen ni de "
+"nouveaux tirages. Le vide inflige deux fois plus de dégâts. Le temps pour "
+"s'échapper est divisé par deux"
 
 #. Policy complete unlock requirement template
 #. source: Complete any protocol using {policy}
@@ -5049,8 +5066,8 @@ msgstr "Réparation immédiate"
 #. source: Upgrading makes Health Check files in battle drop more hearts.
 msgid "UI.health_check_pro_file_blurb"
 msgstr ""
-"Une fois améliorés, les fichiers de diagnostic de santé donnent plus de cœurs "
-"en combat"
+"Une fois améliorés, les fichiers de diagnostic de santé donnent plus de "
+"cœurs en combat"
 
 #. Health Check Pro current heart range
 #. source: Now: {min}–{max} HP
@@ -5225,12 +5242,12 @@ msgid "UI.ethanol_used"
 msgstr "Déjà utilisé dans ce dossier"
 
 #. Ethanol 130% idle panel title
-#. source: Ready to Distill…
+#. source: Ready to Distill...
 msgid "UI.ethanol_ready"
 msgstr "Prêt à distiller…"
 
 #. Ethanol 130% copying panel title
-#. source: Copying Plugin…
+#. source: Copying Plugin...
 msgid "UI.ethanol_copying"
 msgstr "Copie du plugin…"
 
@@ -5984,8 +6001,8 @@ msgstr "Meilleure trajectoire orbitale"
 #. source: On wall bounce: Increase Damage +50% and trigger a Blast.
 msgid "DRIVER.bumper.description"
 msgstr ""
-"Au rebond contre un mur, dégâts augmentés "
-"de moitié et déclenchement d'une explosion"
+"Au rebond contre un mur, dégâts augmentés de moitié et déclenchement d'une "
+"explosion"
 
 #. Weapon driver / overclock card - name (avd_fragmented)
 #. source: Fragmented
@@ -5996,7 +6013,8 @@ msgstr "Fragmenté"
 #. source: On wall bounce: split into two half-size copies.\nCopies can split once.
 msgid "DRIVER.avd_fragmented.description"
 msgstr ""
-"Chaque occurrence qui rebondit contre un mur se divise en deux copies moitié moins grandes, une fois seulement."
+"Chaque occurrence qui rebondit contre un mur se divise en deux copies moitié "
+"moins grandes, une fois seulement."
 
 #. Weapon driver / overclock card - name (avn_away)
 #. source: Away Message
@@ -6055,7 +6073,8 @@ msgstr "Mousse"
 #. source: On wall bounce: split into two half-size copies.\nCopies can split once.
 msgid "DRIVER.bubbles_suds.description"
 msgstr ""
-"Chaque occurrence qui rebondit contre un mur se divise en deux copies moitié moins grandes, une fois seulement."
+"Chaque occurrence qui rebondit contre un mur se divise en deux copies moitié "
+"moins grandes, une fois seulement."
 
 #. Weapon driver / overclock card - name (cdrive_seek)
 #. source: Seek
@@ -6238,7 +6257,8 @@ msgstr "Synchronisation verticale"
 #. source: FPS numbers bounce off walls.\nIncrease Size +20%.
 msgid "DRIVER.fraps_vsync.description"
 msgstr ""
-"Les nombres d'IPS rebondissent contre les murs et leur taille augmente de 20 %."
+"Les nombres d'IPS rebondissent contre les murs et leur taille augmente de 20 "
+"%."
 
 #. Weapon driver / overclock card - name (hitmarkers_headhunter)
 #. source: Headhunter
@@ -6271,7 +6291,8 @@ msgstr "Charge incendiaire"
 #. source: Converts Repel to Heat. Add +1 Amount.\nIncrease Power +20%.
 msgid "DRIVER.minesweeper_flag.description"
 msgstr ""
-"Convertit la répulsion en chaleur. 1 occurrence supplémentaire, puissance augmentée de 20 %."
+"Convertit la répulsion en chaleur. 1 occurrence supplémentaire, puissance "
+"augmentée de 20 %."
 
 #. Weapon driver / overclock card - name (minesweeper_chord)
 #. source: Chord
@@ -6316,7 +6337,8 @@ msgstr "Ouverture d'onglets Allegro Presto"
 #. source: Converts Infect to Heat. Increase Damage +35%.\nIncrease Power +35%.
 msgid "DRIVER.orchestra_fortissimo.description"
 msgstr ""
-"Convertit l'infection en chaleur. Dégâts augmentés de 35 %, puissance de 35 %."
+"Convertit l'infection en chaleur. Dégâts augmentés de 35 %, puissance de 35 "
+"%."
 
 #. Weapon driver / overclock card - name (orchestra_taskkill)
 #. source: End Process
@@ -6395,7 +6417,8 @@ msgstr "Parabole micro-ondes"
 #. source: Converts Lag to Heat. Increase Size +30%.\nIncrease Speed +15%.
 msgid "DRIVER.satellite_dish.description"
 msgstr ""
-"Convertit le ralentissement en chaleur. Taille augmentée de 30 %, vitesse de 15 %."
+"Convertit le ralentissement en chaleur. Taille augmentée de 30 %, vitesse de "
+"15 %."
 
 #. Weapon driver / overclock card - name (satellite_uplink)
 #. source: Uplink
@@ -6486,7 +6509,8 @@ msgstr "Triche"
 #. source: Increase Damage +50%. Add +1 Amount.\nReduce Refresh -15%.
 msgid "DRIVER.solitaire_cheat.description"
 msgstr ""
-"1 occurrence supplémentaire. Dégâts augmentés de moitié. Vitesse de recharge réduite de 15 %."
+"1 occurrence supplémentaire. Dégâts augmentés de moitié. Vitesse de recharge "
+"réduite de 15 %."
 
 #. Scene label
 #. screens: spam_ad.tscn; trailer_ad.tscn
@@ -6545,7 +6569,7 @@ msgstr "Téléchargeur de RAM Pro (Légal)"
 
 #. Scene label
 #. screens: download_ram_window.tscn
-msgid "Your RAM is now downloading…"
+msgid "Your RAM is now downloading..."
 msgstr "Votre RAM se télécharge de suite…"
 
 #. Scene label
@@ -6605,7 +6629,7 @@ msgstr "!!! !!  GAGNANT GAGNANT GAGANT!!! !!!"
 
 #. Scene label
 #. screens: spam_ad_4.tscn
-msgid "FREE AVDs CLI…"
+msgid "FREE AVDs CLI..."
 msgstr "CLIQUE pour AVD GRAT…"
 
 #. Scene label
@@ -6630,7 +6654,7 @@ msgstr "Hé, CRÉTIN!!"
 
 #. Scene label
 #. screens: spam_ad_9.tscn
-msgid "UH OHHHHHHHHH WARNING YOU MIG…"
+msgid "UH OHHHHHHHHH WARNING YOU MIG..."
 msgstr "OH OHHHHHHHHH ATTENTION VOUS POURR…"
 
 #. Scene label
@@ -6688,7 +6712,7 @@ msgstr "Niveau de PV critique !"
 
 #. Scene label
 #. screens: starter_folder.tscn
-msgid "Welcome…"
+msgid "Welcome..."
 msgstr "Bienvenue…"
 
 #. Scene label
@@ -6703,7 +6727,7 @@ msgstr ""
 
 #. Scene label
 #. screens: starter_folder.tscn
-msgid "Weapons…"
+msgid "Weapons..."
 msgstr "Armes…"
 
 #. Scene label
@@ -6758,18 +6782,21 @@ msgstr ""
 
 #. Scene label
 #. screens: installer_window.tscn
-msgid "Preparing to Install…"
+msgid "Preparing to Install..."
 msgstr "Préparation de l'installation…"
 
 #. Scene label
 #. screens: installer_window.tscn
-msgid "PluginInstaller is preparing to find all appropriate plugins for this "
+msgid ""
+"PluginInstaller is preparing to find all appropriate plugins for this "
 "application."
-msgstr "PluginInstaller se prépare à rechercher tous les plugins appropriés pour cette application."
+msgstr ""
+"PluginInstaller se prépare à rechercher tous les plugins appropriés pour "
+"cette application."
 
 #. Scene label
 #. screens: installer_window.tscn
-msgid "Checking Plugin Compatibility Layer…"
+msgid "Checking Plugin Compatibility Layer..."
 msgstr "Vérification de la compatibilité des plugins…"
 
 #. Scene label
@@ -6928,7 +6955,7 @@ msgstr "Vitesse"
 
 #. Scene label
 #. screens: torrent_window.tscn
-msgid "Downloads complete, click to continue…"
+msgid "Downloads complete, click to continue..."
 msgstr "Téléchargements terminés, cliquez pour continuer…"
 
 #. Scene label
@@ -6968,13 +6995,14 @@ msgstr "Antivirus Survivors 2003 Professionnel"
 #~ "You did it! I'm proud of you! I hope you had fun.\n"
 #~ "\n"
 #~ "However I am very sorry that this is such a boring and uninspired win "
-#~ "screen. You deserve better and you will get better - in the full release.\n"
+#~ "screen. You deserve better and you will get better - in the full "
+#~ "release.\n"
 #~ "\n"
 #~ "In the meantime, enjoy trying some of the harder difficulties, go spend "
 #~ "those Beanz on some upgrades and try out some different builds.\n"
 #~ "\n"
-#~ "If you had fun during this demo be sure to give it a wishlist or follow on "
-#~ "Steam - there's so much more to come!"
+#~ "If you had fun during this demo be sure to give it a wishlist or follow "
+#~ "on Steam - there's so much more to come!"
 #~ msgstr ""
 #~ "Vous avez réussi ! Je suis fier de vous et j'espère que vous vous êtes "
 #~ "bien amusé·e !\n"
