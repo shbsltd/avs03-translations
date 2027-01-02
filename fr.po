@@ -637,8 +637,7 @@ msgstr "Rapport d'erreurs"
 #. source: Increase enemy EXP Drop Chance +20%.
 msgid "PLUGIN.xp_drop_boost.description"
 msgstr ""
-"Augmente la chance d'obtenir EXP auprès des ennemis\n"
-"de 20 %."
+"Augmente la chance d'obtenir de l'EXP auprès des ennemis de 20 %."
 
 #. Plugin - name (xp_file_open)
 #. source: Knowledge Base
@@ -1366,7 +1365,7 @@ msgstr ""
 #. source: Increases crit hit damage by +{percent}%.
 #. Keep placeholders unchanged: {percent}
 msgid "UPGRADE.upgrade_player_crit_damage_multi.description"
-msgstr "Augmente les dégâts critique de {percent} %."
+msgstr "Augmente les dégâts critiques de {percent} %."
 
 #. Upgrade card - description (upgrade_player_damage_multi)
 #. source: Increases weapon damage multiplier by +{percent}%.
@@ -4056,8 +4055,7 @@ msgstr "Menu principal (Progression sauvée)"
 #. source: Quit and lose this run's progress. Reach the next Safe Folder to create a Restore Point.
 msgid "UI.pause_exit_lost"
 msgstr ""
-"Menu principal (Progression perdue. Atteignez\n"
-"un dossier sécurisé pour créer un point de restauration)"
+"Menu principal (Progression perdue.\nAtteignez un dossier sécurisé pour créer un point de restauration)"
 
 #. Safe folder hub restore point icon name
 #. source: Restore Point
